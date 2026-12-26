@@ -1,7 +1,12 @@
-export function PhoenixAmbient() {
+import { cn } from "@/lib/utils"
+
+export function PhoenixAmbient({ className }: { className?: string }) {
   return (
     <div
-      className="pointer-events-none fixed right-3 bottom-6 z-20 hidden w-44 select-none xl:block 2xl:right-8 2xl:w-52"
+      className={cn(
+        "pointer-events-none relative w-32 select-none sm:w-36",
+        className
+      )}
       aria-hidden="true"
     >
       {/* Subtle breathing aura beneath the phoenix */}

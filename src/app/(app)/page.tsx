@@ -3,6 +3,7 @@ import Link from "next/link"
 import { ArrowUpRight, FileText, GitMerge, Mail, MapPin } from "lucide-react"
 
 import { GithubIcon, LinkedinIcon } from "@/components/brand-icons"
+import { PhoenixAmbient } from "@/components/phoenix-ambient"
 import { RepoAvatar } from "@/components/repo-avatar"
 import { QtMarkIsometric } from "@/features/portfolio/components/qt-mark-isometric"
 import type { ProfilePage, WithContext } from "schema-dts"
@@ -60,6 +61,7 @@ export default function HomePage() {
         {/* Interactive 3D Isometric Hero + Profile Header */}
         <SectionPanel className="screen-line-top-none overflow-x-clip">
           <div className="screen-line-bottom relative overflow-hidden px-3 pt-2 pb-0 sm:px-6 sm:pt-3">
+            <PhoenixAmbient className="absolute top-3 left-3 z-10 hidden sm:block lg:top-5 lg:left-4" />
             <QtMarkIsometric />
           </div>
 

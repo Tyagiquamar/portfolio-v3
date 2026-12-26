@@ -1,4 +1,3 @@
-import { PhoenixAmbient } from "@/components/phoenix-ambient"
 import { SiteFooterV3 } from "@/components/site-footer-v3"
 import { SiteHeader } from "@/components/site-header"
 
@@ -9,7 +8,6 @@ export default function AppLayout({ children }: { children: React.ReactNode }) {
       <main className="flex-1 max-w-screen overflow-x-clip px-2">
         {children}
       </main>
-      <PhoenixAmbient />
       <SiteFooterV3 />
     </div>
   )
