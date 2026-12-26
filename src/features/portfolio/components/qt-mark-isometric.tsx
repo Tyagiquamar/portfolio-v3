@@ -87,18 +87,6 @@ function buildBoxPaths(box: BoxSpec, zTop: number) {
   }
 }
 
-const ANGLE_VERTEX = iso(11.4, 0, DEPTH)
-const ANGLE_RADIUS = 56
-const ANGLE_START = { x: ANGLE_VERTEX[0] + ANGLE_RADIUS, y: ANGLE_VERTEX[1] }
-const ANGLE_END = {
-  x: ANGLE_VERTEX[0] + ANGLE_RADIUS * COS30,
-  y: ANGLE_VERTEX[1] + ANGLE_RADIUS * SIN30,
-}
-const ANGLE_LABEL = {
-  x: ANGLE_VERTEX[0] + (ANGLE_RADIUS + 18) * Math.cos(Math.PI / 12),
-  y: ANGLE_VERTEX[1] + (ANGLE_RADIUS + 18) * Math.sin(Math.PI / 12),
-}
-
 export function QtMarkIsometric() {
   const id = useId()
   const patternId = `qt-iso-pattern-${id}`
@@ -267,33 +255,6 @@ export function QtMarkIsometric() {
             transition={transition}
           />
         ))}
-      </g>
-
-      {/* 30° CAD angle annotation */}
-      <g
-        className="pointer-events-none text-muted-foreground/60 max-sm:hidden"
-        fill="none"
-        stroke="currentColor"
-        strokeWidth="1"
-      >
-        <path
-          d={`M${ANGLE_VERTEX[0]} ${ANGLE_VERTEX[1]} H${ANGLE_START.x + 10}`}
-        />
-        <path
-          d={`M${ANGLE_START.x} ${ANGLE_START.y} A${ANGLE_RADIUS} ${ANGLE_RADIUS} 0 0 1 ${ANGLE_END.x} ${ANGLE_END.y}`}
-        />
-        <text
-          x={ANGLE_LABEL.x}
-          y={ANGLE_LABEL.y}
-          fill="currentColor"
-          stroke="none"
-          fontSize="11"
-          fontFamily="var(--font-mono)"
-          textAnchor="middle"
-          dominantBaseline="central"
-        >
-          30°
-        </text>
       </g>
     </motion.svg>
   )

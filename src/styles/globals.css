@@ -701,3 +701,130 @@
 #carbonads #carbon-responsive .carbon-poweredby {
   @apply text-xs text-muted-foreground/80 opacity-100;
 }
+
+/* Dranzer-inspired ambient phoenix (silent, non-interactive, desktop-only) */
+@keyframes phoenix-breathe {
+  0%,
+  100% {
+    transform: translateY(0px) scale(1, 1) rotate(0deg);
+    filter: drop-shadow(0 0 12px rgba(220, 38, 38, 0.22));
+  }
+  25% {
+    transform: translateY(-4px) scale(1.018, 0.992) rotate(-0.6deg);
+    filter: drop-shadow(0 0 18px rgba(239, 68, 68, 0.34));
+  }
+  50% {
+    transform: translateY(-7px) scale(1.028, 1.012) rotate(0.4deg);
+    filter: drop-shadow(0 0 24px rgba(245, 158, 11, 0.28));
+  }
+  75% {
+    transform: translateY(-3px) scale(1.012, 1.005) rotate(-0.3deg);
+    filter: drop-shadow(0 0 16px rgba(220, 38, 38, 0.28));
+  }
+}
+
+@keyframes phoenix-aura-pulse {
+  0%,
+  100% {
+    opacity: 0.22;
+    transform: scale(0.94);
+  }
+  50% {
+    opacity: 0.42;
+    transform: scale(1.06);
+  }
+}
+
+@keyframes phoenix-blink {
+  0%,
+  90%,
+  96%,
+  100% {
+    opacity: 0.85;
+    transform: scaleY(1);
+  }
+  92%,
+  94% {
+    opacity: 0;
+    transform: scaleY(0.1);
+  }
+}
+
+@keyframes phoenix-feather-drift {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, -10px, 0) rotate(-14deg);
+  }
+  15% {
+    opacity: 0.85;
+  }
+  50% {
+    transform: translate3d(18px, 60px, 0) rotate(16deg);
+  }
+  85% {
+    opacity: 0.5;
+  }
+  100% {
+    opacity: 0;
+    transform: translate3d(-12px, 130px, 0) rotate(-22deg);
+  }
+}
+
+.phoenix-body {
+  animation: phoenix-breathe 7.5s ease-in-out infinite;
+  transform-origin: center 55%;
+  will-change: transform, filter;
+}
+
+.phoenix-aura {
+  background: radial-gradient(
+    circle,
+    rgba(220, 38, 38, 0.35) 0%,
+    rgba(245, 158, 11, 0.16) 45%,
+    transparent 72%
+  );
+  filter: blur(18px);
+  animation: phoenix-aura-pulse 6s ease-in-out infinite;
+}
+
+.phoenix-eye-blink {
+  box-shadow: 0 0 6px 2px rgba(251, 191, 36, 0.75);
+  animation: phoenix-blink 6.8s ease-in-out infinite;
+}
+
+.phoenix-feather {
+  position: absolute;
+  filter: drop-shadow(0 0 5px rgba(239, 68, 68, 0.55));
+  animation: phoenix-feather-drift 9.5s ease-in-out infinite;
+  will-change: transform, opacity;
+}
+
+.phoenix-feather-1 {
+  top: 38%;
+  left: 22%;
+  animation-duration: 10.5s;
+  animation-delay: 0s;
+}
+
+.phoenix-feather-2 {
+  top: 46%;
+  right: 18%;
+  animation-duration: 12s;
+  animation-delay: 3.4s;
+}
+
+.phoenix-feather-3 {
+  top: 62%;
+  left: 44%;
+  animation-duration: 11s;
+  animation-delay: 6.7s;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .phoenix-body,
+  .phoenix-aura,
+  .phoenix-eye-blink,
+  .phoenix-feather {
+    animation: none;
+  }
+}
