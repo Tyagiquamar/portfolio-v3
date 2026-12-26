@@ -1,0 +1,141 @@
+---
+title: Testimonials Marquee
+description: Scrolling marquee to showcase user testimonials.
+image: https://assets.chanhdai.com/images/blog/testimonials-marquee.webp?t=1779078388
+createdAt: 2025-11-02
+updatedAt: 2025-03-27
+---
+
+<ComponentPreviewIframe name="testimonials-marquee-demo" />
+
+<DocDependencies name="testimonials-marquee" />
+
+## Features
+
+- Continuous scrolling marquee with fade edges.
+- Single and multiple row layouts.
+- Composable with the Testimonial component.
+
+## Use cases
+
+- Social proof band on a landing page.
+- Scrolling reviews above a pricing or sign-up section.
+- Wall of love with more quotes than fit on screen.
+
+## Installation
+
+<CodeTabs>
+
+<TabsListInstallType />
+
+<TabsContent value="cli">
+
+```bash
+npx shadcn@latest add @ncdai/testimonials-marquee
+```
+
+</TabsContent>
+
+<TabsContent value="prompt">
+
+<InstallPrompt name="testimonials-marquee" />
+
+</TabsContent>
+
+<TabsContent value="manual">
+
+<Steps>
+
+<Step>Install the following dependencies</Step>
+
+```bash
+npm install cn react-fast-marquee
+```
+
+<Step>Add a cn helper</Step>
+
+<ComponentSource src="src/registry/lib/utils.ts" title="lib/utils.ts" />
+
+<Step>Copy and paste the following code into your project</Step>
+
+<ComponentSource name="testimonial" title="components/testimonial.tsx" />
+
+<ComponentSource
+  src="src/components/kibo-ui/marquee/index.tsx"
+  title="components/kibo-ui/marquee/index.tsx"
+/>
+
+<Step>Update the import paths to match your project setup</Step>
+
+</Steps>
+
+</TabsContent>
+
+</CodeTabs>
+
+## Usage
+
+```tsx
+import {
+  Marquee,
+  MarqueeContent,
+  MarqueeFade,
+  MarqueeItem,
+} from "@/components/kibo-ui/marquee"
+import { Testimonial, TestimonialQuote } from "@/components/testimonial"
+```
+
+```tsx
+<Marquee>
+  <MarqueeFade side="left" />
+  <MarqueeFade side="right" />
+  <MarqueeContent>
+    <MarqueeItem>
+      <Testimonial>
+        <TestimonialQuote>
+          Seriously, this is one of the best portfolio templates I’ve ever seen.
+        </TestimonialQuote>
+      </Testimonial>
+    </MarqueeItem>
+  </MarqueeContent>
+</Marquee>
+```
+
+## Composition
+
+Use the following composition to build a `Testimonials Marquee`
+
+```text
+Marquee
+├── MarqueeFade
+└── MarqueeContent
+    └── MarqueeItem
+        └── Testimonial
+            ├── TestimonialQuote
+            └── TestimonialAuthor
+                ├── TestimonialAvatar
+                │   ├── TestimonialAvatarImg
+                │   └── TestimonialAvatarRing
+                ├── TestimonialAuthorName
+                │   └── TestimonialVerifiedBadge
+                └── TestimonialAuthorTagline
+```
+
+## API reference
+
+- [Marquee](https://www.kibo-ui.com/components/marquee)
+- [React FAST Marquee](https://www.react-fast-marquee.com)
+
+## Examples
+
+### Single row
+
+<ComponentPreviewIframe name="testimonials-marquee-demo" />
+
+### Multiple rows
+
+<ComponentPreviewIframe name="testimonials-marquee-demo-02" />
+
+## Credits
+
+- [Kibo UI](https://www.kibo-ui.com/components/marquee)
