@@ -702,36 +702,60 @@
   @apply text-xs text-muted-foreground/80 opacity-100;
 }
 
-/* Ambient monochrome phoenix (silent, non-interactive) */
-@keyframes phoenix-breathe {
+/* Dranzer phoenix: shining obsidian black in light mode, crimson-gold in dark mode */
+@keyframes phoenix-breathe-light {
   0%,
   100% {
     transform: translateY(0px) scale(1, 1) rotate(0deg);
-    filter: drop-shadow(0 0 8px rgba(161, 161, 170, 0.14));
+    filter: drop-shadow(0 2px 10px rgba(9, 9, 11, 0.28))
+      drop-shadow(0 0 3px rgba(255, 255, 255, 0.65));
   }
   25% {
     transform: translateY(-3px) scale(1.012, 0.996) rotate(-0.4deg);
-    filter: drop-shadow(0 0 12px rgba(161, 161, 170, 0.2));
+    filter: drop-shadow(0 4px 14px rgba(9, 9, 11, 0.34))
+      drop-shadow(0 0 5px rgba(255, 255, 255, 0.8));
   }
   50% {
     transform: translateY(-5px) scale(1.018, 1.008) rotate(0.3deg);
-    filter: drop-shadow(0 0 14px rgba(212, 212, 216, 0.22));
+    filter: drop-shadow(0 6px 18px rgba(9, 9, 11, 0.38))
+      drop-shadow(0 0 7px rgba(228, 228, 231, 0.85));
   }
   75% {
     transform: translateY(-2px) scale(1.008, 1.002) rotate(-0.2deg);
-    filter: drop-shadow(0 0 10px rgba(161, 161, 170, 0.16));
+    filter: drop-shadow(0 3px 12px rgba(9, 9, 11, 0.3))
+      drop-shadow(0 0 4px rgba(255, 255, 255, 0.7));
+  }
+}
+
+@keyframes phoenix-breathe-dark {
+  0%,
+  100% {
+    transform: translateY(0px) scale(1, 1) rotate(0deg);
+    filter: drop-shadow(0 0 10px rgba(220, 38, 38, 0.22));
+  }
+  25% {
+    transform: translateY(-3px) scale(1.012, 0.996) rotate(-0.4deg);
+    filter: drop-shadow(0 0 15px rgba(239, 68, 68, 0.32));
+  }
+  50% {
+    transform: translateY(-5px) scale(1.018, 1.008) rotate(0.3deg);
+    filter: drop-shadow(0 0 20px rgba(245, 158, 11, 0.26));
+  }
+  75% {
+    transform: translateY(-2px) scale(1.008, 1.002) rotate(-0.2deg);
+    filter: drop-shadow(0 0 14px rgba(220, 38, 38, 0.26));
   }
 }
 
 @keyframes phoenix-aura-pulse {
   0%,
   100% {
-    opacity: 0.14;
+    opacity: 0.16;
     transform: scale(0.95);
   }
   50% {
-    opacity: 0.26;
-    transform: scale(1.04);
+    opacity: 0.32;
+    transform: scale(1.05);
   }
 }
 
@@ -771,20 +795,33 @@
 }
 
 .phoenix-body {
-  animation: phoenix-breathe 7.5s ease-in-out infinite;
+  animation: phoenix-breathe-light 7.5s ease-in-out infinite;
   transform-origin: center 55%;
   will-change: transform, filter;
+}
+
+.dark .phoenix-body {
+  animation-name: phoenix-breathe-dark;
 }
 
 .phoenix-aura {
   background: radial-gradient(
     circle,
-    rgba(161, 161, 170, 0.22) 0%,
+    rgba(24, 24, 27, 0.18) 0%,
     rgba(113, 113, 122, 0.08) 45%,
     transparent 72%
   );
   filter: blur(18px);
   animation: phoenix-aura-pulse 6s ease-in-out infinite;
+}
+
+.dark .phoenix-aura {
+  background: radial-gradient(
+    circle,
+    rgba(220, 38, 38, 0.34) 0%,
+    rgba(245, 158, 11, 0.16) 45%,
+    transparent 72%
+  );
 }
 
 .phoenix-eye-blink {
@@ -794,9 +831,13 @@
 
 .phoenix-feather {
   position: absolute;
-  filter: drop-shadow(0 0 4px rgba(161, 161, 170, 0.35));
+  filter: drop-shadow(0 1px 4px rgba(9, 9, 11, 0.35));
   animation: phoenix-feather-drift 9.5s ease-in-out infinite;
   will-change: transform, opacity;
+}
+
+.dark .phoenix-feather {
+  filter: drop-shadow(0 0 5px rgba(239, 68, 68, 0.55));
 }
 
 .phoenix-feather-1 {
