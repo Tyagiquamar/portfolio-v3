@@ -120,7 +120,7 @@ export function PhoenixAmbient({ className }: { className?: string }) {
           width={208}
           height={208}
           draggable={false}
-          className="h-auto w-full object-contain opacity-95 grayscale brightness-[0.22] contrast-[2.2] dark:opacity-95 dark:grayscale-0 dark:brightness-100 dark:contrast-100"
+          className="h-auto w-full object-contain opacity-95 grayscale brightness-[0.78] contrast-[1.75] dark:opacity-95 dark:grayscale-0 dark:brightness-100 dark:contrast-100"
         />
         {/* Occasional eye glimmer */}
         <span className="phoenix-eye-blink absolute top-[12.2%] left-[45.2%] hidden size-1 rounded-full bg-amber-300/90 dark:block" />
