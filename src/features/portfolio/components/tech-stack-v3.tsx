@@ -1,7 +1,7 @@
 "use client"
 
 import { useState } from "react"
-import { Cloud, Network } from "lucide-react"
+import { AppWindow, Database, Globe, Network, Radio } from "lucide-react"
 
 const ICON_SLUGS: Record<string, string> = {
   Go: "go",
@@ -9,11 +9,8 @@ const ICON_SLUGS: Record<string, string> = {
   JavaScript: "javascript",
   Python: "python",
   "C++": "cplusplus",
-  SQL: "postgresql",
   "Node.js": "nodedotjs",
   Express: "express",
-  "REST APIs": "openapiinitiative",
-  WebSockets: "socketdotio",
   "Event-driven systems": "apachekafka",
   PostgreSQL: "postgresql",
   MySQL: "mysql",
@@ -34,31 +31,56 @@ const ICON_SLUGS: Record<string, string> = {
   "Rust (systems & OSS PRs)": "rust",
   "Solidity / Foundry": "solidity",
   "Low-latency market-data pipelines": "cplusplus",
-  "GPUI native desktop apps": "rust",
+}
+
+function FilledCloudIcon() {
+  return (
+    <svg
+      viewBox="0 0 24 24"
+      fill="currentColor"
+      aria-hidden="true"
+      className="size-3.5 shrink-0 text-zinc-500 dark:text-zinc-200/85"
+    >
+      <path d="M6.5 19h11a4.5 4.5 0 0 0 .9-8.91A6 6 0 0 0 6.72 8.2 4 4 0 0 0 6.5 19Z" />
+    </svg>
+  )
 }
 
 function TechBadge({ label }: { label: string }) {
   const [failed, setFailed] = useState(false)
   const slug = ICON_SLUGS[label]
 
+  let icon: React.ReactNode = null
+  if (label === "gRPC") {
+    icon = <Network className="size-3.5 shrink-0 text-zinc-500 dark:text-zinc-200/85" />
+  } else if (label === "AWS") {
+    icon = <FilledCloudIcon />
+  } else if (label === "SQL") {
+    icon = <Database className="size-3.5 shrink-0 text-zinc-500 dark:text-zinc-200/85" />
+  } else if (label === "GPUI native desktop apps") {
+    icon = <AppWindow className="size-3.5 shrink-0 text-zinc-500 dark:text-zinc-200/85" />
+  } else if (label === "REST APIs") {
+    icon = <Globe className="size-3.5 shrink-0 text-zinc-500 dark:text-zinc-200/85" />
+  } else if (label === "WebSockets") {
+    icon = <Radio className="size-3.5 shrink-0 text-zinc-500 dark:text-zinc-200/85" />
+  } else if (slug && !failed) {
+    icon = (
+      <img
+        src={`https://cdn.simpleicons.org/${slug}/71717a`}
+        alt=""
+        width={14}
+        height={14}
+        loading="eager"
+        referrerPolicy="no-referrer"
+        onError={() => setFailed(true)}
+        className="size-3.5 shrink-0 dark:brightness-0 dark:invert dark:opacity-85"
+      />
+    )
+  }
+
   return (
     <span className="inline-flex items-center gap-1.5 rounded-sm border border-line bg-muted/40 px-2 py-1 text-xs font-medium text-foreground">
-      {label === "gRPC" ? (
-        <Network className="size-3.5 shrink-0 text-muted-foreground" />
-      ) : label === "AWS" ? (
-        <Cloud className="size-3.5 shrink-0 text-muted-foreground" />
-      ) : slug && !failed ? (
-        <img
-          src={`https://cdn.simpleicons.org/${slug}/71717a`}
-          alt=""
-          width={14}
-          height={14}
-          loading="eager"
-          referrerPolicy="no-referrer"
-          onError={() => setFailed(true)}
-          className="size-3.5 shrink-0 dark:brightness-0 dark:invert dark:opacity-85"
-        />
-      ) : null}
+      {icon}
       <span>{label}</span>
     </span>
   )

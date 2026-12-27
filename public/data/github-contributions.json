@@ -13,16 +13,16 @@
   },
   "categories": [
     {
-      "name": "Other engineering",
-      "count": 112
-    },
-    {
       "name": "Databases",
       "count": 95
     },
     {
       "name": "Distributed systems",
       "count": 51
+    },
+    {
+      "name": "Web & Runtime Infrastructure",
+      "count": 50
     },
     {
       "name": "AI and observability",
@@ -35,6 +35,10 @@
     {
       "name": "Exchange and brokerage infrastructure",
       "count": 36
+    },
+    {
+      "name": "Developer Tooling & CLI",
+      "count": 30
     },
     {
       "name": "DeFi and blockchain",
@@ -51,6 +55,14 @@
     {
       "name": "Backend frameworks",
       "count": 18
+    },
+    {
+      "name": "Databases & Storage",
+      "count": 17
+    },
+    {
+      "name": "Other",
+      "count": 15
     }
   ],
   "languages": [
@@ -274,7 +286,7 @@
       "language": "Rust",
       "description": "Development at the speed of light",
       "stars": 25629,
-      "category": "Other engineering",
+      "category": "Databases & Storage",
       "mergedCount": 5,
       "openCount": 4,
       "latestAt": "2026-12-16T20:57:22Z",
@@ -298,7 +310,7 @@
       "language": "Go",
       "description": "The task manager you actually own.",
       "stars": 6484,
-      "category": "Other engineering",
+      "category": "Web & Runtime Infrastructure",
       "mergedCount": 5,
       "openCount": 1,
       "latestAt": "2026-12-02T00:35:03Z",
@@ -322,7 +334,7 @@
       "language": "Python",
       "description": "A portfolio tracking, analytics, accounting and management application that protects your privacy",
       "stars": 4119,
-      "category": "Other engineering",
+      "category": "Web & Runtime Infrastructure",
       "mergedCount": 5,
       "openCount": 0,
       "latestAt": "2026-12-09T15:51:29Z",
@@ -370,7 +382,7 @@
       "language": "TypeScript",
       "description": "🧑‍🚀 Authentication and authorization infrastructure for SaaS and AI apps, built on OIDC and OAuth 2.1 with multi-tenancy, SSO, and RBAC.",
       "stars": 15087,
-      "category": "Other engineering",
+      "category": "Web & Runtime Infrastructure",
       "mergedCount": 4,
       "openCount": 0,
       "latestAt": "2026-12-10T04:36:13Z",
@@ -442,7 +454,7 @@
       "language": "TypeScript",
       "description": "Rate limiting library for serverless runtimes",
       "stars": 2058,
-      "category": "Other engineering",
+      "category": "Databases & Storage",
       "mergedCount": 4,
       "openCount": 3,
       "latestAt": "2026-12-02T13:18:07Z",
@@ -502,7 +514,7 @@
       "language": "TypeScript",
       "description": "",
       "stars": 0,
-      "category": "Other engineering",
+      "category": "Web & Runtime Infrastructure",
       "mergedCount": 4,
       "openCount": 0,
       "latestAt": "2026-05-24T17:10:50Z",
@@ -550,7 +562,7 @@
       "language": "TypeScript",
       "description": "Open-source status page, incident response and uptime monitoring",
       "stars": 9333,
-      "category": "Other engineering",
+      "category": "Web & Runtime Infrastructure",
       "mergedCount": 3,
       "openCount": 4,
       "latestAt": "2026-12-05T09:48:15Z",
@@ -646,7 +658,7 @@
       "language": "HTML",
       "description": "",
       "stars": 43,
-      "category": "Other engineering",
+      "category": "Web & Runtime Infrastructure",
       "mergedCount": 3,
       "openCount": 0,
       "latestAt": "2022-09-30T21:03:52Z",
@@ -658,7 +670,7 @@
       "language": "JavaScript",
       "description": "Reusable Arkade Regtest infrastructure for E2E testing",
       "stars": 0,
-      "category": "Other engineering",
+      "category": "Developer Tooling & CLI",
       "mergedCount": 3,
       "openCount": 0,
       "latestAt": "2026-12-02T14:58:49Z",
@@ -670,7 +682,7 @@
       "language": "TypeScript",
       "description": "",
       "stars": 0,
-      "category": "Other engineering",
+      "category": "Web & Runtime Infrastructure",
       "mergedCount": 3,
       "openCount": 0,
       "latestAt": "2026-08-13T05:34:51Z",
@@ -718,7 +730,7 @@
       "language": "Python",
       "description": "The authentication glue you need.",
       "stars": 26782,
-      "category": "Other engineering",
+      "category": "Web & Runtime Infrastructure",
       "mergedCount": 2,
       "openCount": 1,
       "latestAt": "2026-12-26T13:30:56Z",
@@ -730,7 +742,7 @@
       "language": "C++",
       "description": "A modern formatting library",
       "stars": 26034,
-      "category": "Other engineering",
+      "category": "Developer Tooling & CLI",
       "mergedCount": 2,
       "openCount": 0,
       "latestAt": "2026-12-06T17:21:20Z",
@@ -850,7 +862,7 @@
       "language": "C++",
       "description": "Lightweight C++ command line option parser",
       "stars": 4829,
-      "category": "Other engineering",
+      "category": "Developer Tooling & CLI",
       "mergedCount": 2,
       "openCount": 0,
       "latestAt": "2026-10-28T20:44:12Z",
@@ -862,7 +874,7 @@
       "language": "C++",
       "description": "C++ tensors with broadcasting and lazy computing",
       "stars": 3778,
-      "category": "Other engineering",
+      "category": "Web & Runtime Infrastructure",
       "mergedCount": 2,
       "openCount": 1,
       "latestAt": "2026-12-03T20:43:23Z",
@@ -874,7 +886,7 @@
       "language": "Go",
       "description": "Metering and Billing for AI, API and DevOps. Collect and aggregate millions of usage events in real-time and enable usage-based billing.",
       "stars": 2509,
-      "category": "Other engineering",
+      "category": "Web & Runtime Infrastructure",
       "mergedCount": 2,
       "openCount": 3,
       "latestAt": "2026-12-08T04:52:24Z",
@@ -898,7 +910,7 @@
       "language": "Python",
       "description": "Network Source of Truth & Network Automation Platform",
       "stars": 1669,
-      "category": "Other engineering",
+      "category": "Web & Runtime Infrastructure",
       "mergedCount": 2,
       "openCount": 1,
       "latestAt": "2026-12-12T06:36:41Z",
@@ -910,7 +922,7 @@
       "language": "C++",
       "description": "",
       "stars": 1420,
-      "category": "Other engineering",
+      "category": "Web & Runtime Infrastructure",
       "mergedCount": 2,
       "openCount": 1,
       "latestAt": "2026-12-16T16:08:44Z",
@@ -958,7 +970,7 @@
       "language": "Rust",
       "description": "High-performance, time-indexed object storage for robotics and industrial IoT",
       "stars": 592,
-      "category": "Other engineering",
+      "category": "Databases & Storage",
       "mergedCount": 2,
       "openCount": 0,
       "latestAt": "2026-11-18T14:11:01Z",
@@ -1018,7 +1030,7 @@
       "language": "Python",
       "description": "Universal components for differentiable scientific computing. :package:",
       "stars": 147,
-      "category": "Other engineering",
+      "category": "Web & Runtime Infrastructure",
       "mergedCount": 2,
       "openCount": 0,
       "latestAt": "2026-12-09T11:28:56Z",
@@ -1030,7 +1042,7 @@
       "language": "Rust",
       "description": "",
       "stars": 120,
-      "category": "Other engineering",
+      "category": "Web & Runtime Infrastructure",
       "mergedCount": 2,
       "openCount": 1,
       "latestAt": "2026-12-23T05:45:53Z",
@@ -1054,7 +1066,7 @@
       "language": "JavaScript",
       "description": "Free offline-first open source POS and billing software for retail and restaurants. AGPL-3.0-only source; packages include separately licensed components.",
       "stars": 63,
-      "category": "Other engineering",
+      "category": "Web & Runtime Infrastructure",
       "mergedCount": 2,
       "openCount": 3,
       "latestAt": "2026-12-02T05:13:02Z",
@@ -1066,7 +1078,7 @@
       "language": "Rust",
       "description": "All shared logic for Bitkit Native",
       "stars": 5,
-      "category": "Other engineering",
+      "category": "Databases & Storage",
       "mergedCount": 2,
       "openCount": 0,
       "latestAt": "2026-11-09T10:48:19Z",
@@ -1114,7 +1126,7 @@
       "language": "Unknown",
       "description": "",
       "stars": 0,
-      "category": "Other engineering",
+      "category": "Web & Runtime Infrastructure",
       "mergedCount": 2,
       "openCount": 0,
       "latestAt": "2026-10-19T14:39:01Z",
@@ -1126,7 +1138,7 @@
       "language": "Unknown",
       "description": "",
       "stars": 0,
-      "category": "Other engineering",
+      "category": "Developer Tooling & CLI",
       "mergedCount": 2,
       "openCount": 0,
       "latestAt": "2026-10-18T00:28:54Z",
@@ -1138,7 +1150,7 @@
       "language": "Unknown",
       "description": "",
       "stars": 0,
-      "category": "Other engineering",
+      "category": "Developer Tooling & CLI",
       "mergedCount": 2,
       "openCount": 0,
       "latestAt": "2026-10-02T08:42:58Z",
@@ -1162,7 +1174,7 @@
       "language": "Unknown",
       "description": "",
       "stars": 0,
-      "category": "Other engineering",
+      "category": "Developer Tooling & CLI",
       "mergedCount": 2,
       "openCount": 0,
       "latestAt": "2026-08-26T01:57:07Z",
@@ -1174,7 +1186,7 @@
       "language": "Unknown",
       "description": "",
       "stars": 0,
-      "category": "Other engineering",
+      "category": "Other",
       "mergedCount": 2,
       "openCount": 0,
       "latestAt": "2022-10-01T07:56:29Z",
@@ -1234,7 +1246,7 @@
       "language": "JavaScript",
       "description": "Connect APIs, remarkably fast.  Free for developers.",
       "stars": 11818,
-      "category": "Other engineering",
+      "category": "Web & Runtime Infrastructure",
       "mergedCount": 1,
       "openCount": 2,
       "latestAt": "2026-12-01T23:39:46Z",
@@ -1270,7 +1282,7 @@
       "language": "C++",
       "description": "A C++ library for interacting with JSON.",
       "stars": 8918,
-      "category": "Other engineering",
+      "category": "Developer Tooling & CLI",
       "mergedCount": 1,
       "openCount": 1,
       "latestAt": "2026-12-22T15:45:19Z",
@@ -1306,7 +1318,7 @@
       "language": "Go",
       "description": "Application lifecycle orchestration",
       "stars": 3869,
-      "category": "Other engineering",
+      "category": "Web & Runtime Infrastructure",
       "mergedCount": 1,
       "openCount": 1,
       "latestAt": "2026-12-01T20:01:42Z",
@@ -1402,7 +1414,7 @@
       "language": "Go",
       "description": "Open Source Infrastructure for the Financial Internet",
       "stars": 534,
-      "category": "Other engineering",
+      "category": "Databases & Storage",
       "mergedCount": 1,
       "openCount": 2,
       "latestAt": "2026-11-26T07:00:45Z",
@@ -1462,7 +1474,7 @@
       "language": "TypeScript",
       "description": "Generate TypeScript bindings for Move contracts",
       "stars": 49,
-      "category": "Other engineering",
+      "category": "Web & Runtime Infrastructure",
       "mergedCount": 1,
       "openCount": 1,
       "latestAt": "2026-11-30T08:21:59Z",
@@ -1510,7 +1522,7 @@
       "language": "Unknown",
       "description": "",
       "stars": 0,
-      "category": "Other engineering",
+      "category": "Databases & Storage",
       "mergedCount": 1,
       "openCount": 1,
       "latestAt": "2026-12-26T11:52:48Z",
@@ -1522,7 +1534,7 @@
       "language": "Unknown",
       "description": "",
       "stars": 0,
-      "category": "Other engineering",
+      "category": "Other",
       "mergedCount": 1,
       "openCount": 1,
       "latestAt": "2026-12-24T12:24:23Z",
@@ -1546,7 +1558,7 @@
       "language": "Unknown",
       "description": "",
       "stars": 0,
-      "category": "Other engineering",
+      "category": "Web & Runtime Infrastructure",
       "mergedCount": 1,
       "openCount": 1,
       "latestAt": "2026-12-23T03:21:13Z",
@@ -1570,7 +1582,7 @@
       "language": "Unknown",
       "description": "",
       "stars": 0,
-      "category": "Other engineering",
+      "category": "Databases & Storage",
       "mergedCount": 1,
       "openCount": 0,
       "latestAt": "2026-12-21T22:11:27Z",
@@ -1582,7 +1594,7 @@
       "language": "Unknown",
       "description": "",
       "stars": 0,
-      "category": "Other engineering",
+      "category": "Developer Tooling & CLI",
       "mergedCount": 1,
       "openCount": 0,
       "latestAt": "2026-12-14T07:54:15Z",
@@ -1594,7 +1606,7 @@
       "language": "Unknown",
       "description": "",
       "stars": 0,
-      "category": "Other engineering",
+      "category": "Databases & Storage",
       "mergedCount": 1,
       "openCount": 0,
       "latestAt": "2026-12-13T17:34:59Z",
@@ -1630,7 +1642,7 @@
       "language": "Unknown",
       "description": "",
       "stars": 0,
-      "category": "Other engineering",
+      "category": "Web & Runtime Infrastructure",
       "mergedCount": 1,
       "openCount": 0,
       "latestAt": "2026-12-11T23:20:06Z",
@@ -1666,7 +1678,7 @@
       "language": "Unknown",
       "description": "",
       "stars": 0,
-      "category": "Other engineering",
+      "category": "Web & Runtime Infrastructure",
       "mergedCount": 1,
       "openCount": 0,
       "latestAt": "2026-12-10T08:48:01Z",
@@ -1690,7 +1702,7 @@
       "language": "Unknown",
       "description": "",
       "stars": 0,
-      "category": "Other engineering",
+      "category": "Databases & Storage",
       "mergedCount": 1,
       "openCount": 1,
       "latestAt": "2026-12-06T13:28:15Z",
@@ -1702,7 +1714,7 @@
       "language": "Unknown",
       "description": "",
       "stars": 0,
-      "category": "Other engineering",
+      "category": "Other",
       "mergedCount": 1,
       "openCount": 1,
       "latestAt": "2026-12-04T16:21:43Z",
@@ -1714,7 +1726,7 @@
       "language": "Unknown",
       "description": "",
       "stars": 0,
-      "category": "Other engineering",
+      "category": "Web & Runtime Infrastructure",
       "mergedCount": 1,
       "openCount": 0,
       "latestAt": "2026-12-02T21:44:32Z",
@@ -1726,7 +1738,7 @@
       "language": "Unknown",
       "description": "",
       "stars": 0,
-      "category": "Other engineering",
+      "category": "Developer Tooling & CLI",
       "mergedCount": 1,
       "openCount": 1,
       "latestAt": "2026-12-02T12:47:58Z",
@@ -1750,7 +1762,7 @@
       "language": "Unknown",
       "description": "",
       "stars": 0,
-      "category": "Other engineering",
+      "category": "Databases & Storage",
       "mergedCount": 1,
       "openCount": 1,
       "latestAt": "2026-12-02T03:46:02Z",
@@ -1762,7 +1774,7 @@
       "language": "Unknown",
       "description": "",
       "stars": 0,
-      "category": "Other engineering",
+      "category": "Other",
       "mergedCount": 1,
       "openCount": 1,
       "latestAt": "2026-12-02T02:54:25Z",
@@ -1786,7 +1798,7 @@
       "language": "Unknown",
       "description": "",
       "stars": 0,
-      "category": "Other engineering",
+      "category": "Other",
       "mergedCount": 1,
       "openCount": 1,
       "latestAt": "2026-11-20T23:17:01Z",
@@ -1822,7 +1834,7 @@
       "language": "Unknown",
       "description": "",
       "stars": 0,
-      "category": "Other engineering",
+      "category": "Web & Runtime Infrastructure",
       "mergedCount": 1,
       "openCount": 0,
       "latestAt": "2026-11-04T11:01:55Z",
@@ -1846,7 +1858,7 @@
       "language": "Unknown",
       "description": "",
       "stars": 0,
-      "category": "Other engineering",
+      "category": "Developer Tooling & CLI",
       "mergedCount": 1,
       "openCount": 0,
       "latestAt": "2026-10-30T05:08:35Z",
@@ -1870,7 +1882,7 @@
       "language": "Unknown",
       "description": "",
       "stars": 0,
-      "category": "Other engineering",
+      "category": "Developer Tooling & CLI",
       "mergedCount": 1,
       "openCount": 0,
       "latestAt": "2026-10-23T04:29:24Z",
@@ -1882,7 +1894,7 @@
       "language": "Unknown",
       "description": "",
       "stars": 0,
-      "category": "Other engineering",
+      "category": "Developer Tooling & CLI",
       "mergedCount": 1,
       "openCount": 0,
       "latestAt": "2026-10-22T07:01:30Z",
@@ -1894,7 +1906,7 @@
       "language": "Unknown",
       "description": "",
       "stars": 0,
-      "category": "Other engineering",
+      "category": "Developer Tooling & CLI",
       "mergedCount": 1,
       "openCount": 0,
       "latestAt": "2026-10-17T16:14:16Z",
@@ -1918,7 +1930,7 @@
       "language": "Unknown",
       "description": "",
       "stars": 0,
-      "category": "Other engineering",
+      "category": "Other",
       "mergedCount": 1,
       "openCount": 0,
       "latestAt": "2026-10-12T12:42:37Z",
@@ -1930,7 +1942,7 @@
       "language": "Unknown",
       "description": "",
       "stars": 0,
-      "category": "Other engineering",
+      "category": "Developer Tooling & CLI",
       "mergedCount": 1,
       "openCount": 0,
       "latestAt": "2026-10-09T15:16:20Z",
@@ -1942,7 +1954,7 @@
       "language": "Unknown",
       "description": "",
       "stars": 0,
-      "category": "Other engineering",
+      "category": "Other",
       "mergedCount": 1,
       "openCount": 0,
       "latestAt": "2026-10-07T05:38:24Z",
@@ -1966,7 +1978,7 @@
       "language": "Unknown",
       "description": "",
       "stars": 0,
-      "category": "Other engineering",
+      "category": "Developer Tooling & CLI",
       "mergedCount": 1,
       "openCount": 0,
       "latestAt": "2026-10-02T03:49:33Z",
@@ -1978,7 +1990,7 @@
       "language": "Unknown",
       "description": "",
       "stars": 0,
-      "category": "Other engineering",
+      "category": "Web & Runtime Infrastructure",
       "mergedCount": 1,
       "openCount": 0,
       "latestAt": "2026-09-29T21:32:54Z",
@@ -1990,7 +2002,7 @@
       "language": "Unknown",
       "description": "",
       "stars": 0,
-      "category": "Other engineering",
+      "category": "Databases & Storage",
       "mergedCount": 1,
       "openCount": 0,
       "latestAt": "2026-09-24T16:34:58Z",
@@ -2014,7 +2026,7 @@
       "language": "Unknown",
       "description": "",
       "stars": 0,
-      "category": "Other engineering",
+      "category": "Web & Runtime Infrastructure",
       "mergedCount": 1,
       "openCount": 0,
       "latestAt": "2026-09-23T14:40:55Z",
@@ -2026,7 +2038,7 @@
       "language": "Unknown",
       "description": "",
       "stars": 0,
-      "category": "Other engineering",
+      "category": "Databases & Storage",
       "mergedCount": 1,
       "openCount": 0,
       "latestAt": "2026-09-23T09:09:29Z",
@@ -2050,7 +2062,7 @@
       "language": "Unknown",
       "description": "",
       "stars": 0,
-      "category": "Other engineering",
+      "category": "Other",
       "mergedCount": 1,
       "openCount": 0,
       "latestAt": "2026-09-22T20:53:06Z",
@@ -2074,7 +2086,7 @@
       "language": "Unknown",
       "description": "",
       "stars": 0,
-      "category": "Other engineering",
+      "category": "Other",
       "mergedCount": 1,
       "openCount": 0,
       "latestAt": "2026-09-20T10:03:19Z",
@@ -2098,7 +2110,7 @@
       "language": "Unknown",
       "description": "",
       "stars": 0,
-      "category": "Other engineering",
+      "category": "Web & Runtime Infrastructure",
       "mergedCount": 1,
       "openCount": 0,
       "latestAt": "2026-09-16T11:13:11Z",
@@ -2110,7 +2122,7 @@
       "language": "Unknown",
       "description": "",
       "stars": 0,
-      "category": "Other engineering",
+      "category": "Other",
       "mergedCount": 1,
       "openCount": 0,
       "latestAt": "2026-09-10T13:56:03Z",
@@ -2146,7 +2158,7 @@
       "language": "Unknown",
       "description": "",
       "stars": 0,
-      "category": "Other engineering",
+      "category": "Developer Tooling & CLI",
       "mergedCount": 1,
       "openCount": 0,
       "latestAt": "2026-08-25T15:20:38Z",
@@ -2158,7 +2170,7 @@
       "language": "Unknown",
       "description": "",
       "stars": 0,
-      "category": "Other engineering",
+      "category": "Other",
       "mergedCount": 1,
       "openCount": 0,
       "latestAt": "2026-06-08T08:49:39Z",
@@ -2170,7 +2182,7 @@
       "language": "Unknown",
       "description": "",
       "stars": 0,
-      "category": "Other engineering",
+      "category": "Other",
       "mergedCount": 1,
       "openCount": 0,
       "latestAt": "2025-08-03T18:40:15Z",
@@ -2182,7 +2194,7 @@
       "language": "Unknown",
       "description": "",
       "stars": 0,
-      "category": "Other engineering",
+      "category": "Web & Runtime Infrastructure",
       "mergedCount": 1,
       "openCount": 0,
       "latestAt": "2022-10-05T14:14:23Z",
@@ -2206,7 +2218,7 @@
       "language": "Unknown",
       "description": "",
       "stars": 0,
-      "category": "Other engineering",
+      "category": "Other",
       "mergedCount": 1,
       "openCount": 0,
       "latestAt": "2022-09-30T20:50:50Z",
@@ -2218,7 +2230,7 @@
       "language": "Unknown",
       "description": "",
       "stars": 0,
-      "category": "Other engineering",
+      "category": "Other",
       "mergedCount": 1,
       "openCount": 0,
       "latestAt": "2022-09-30T20:39:53Z",
@@ -2230,7 +2242,7 @@
       "language": "Go",
       "description": "ZITADEL - Identity infrastructure, simplified for you.",
       "stars": 15917,
-      "category": "Other engineering",
+      "category": "Other",
       "mergedCount": 0,
       "openCount": 3,
       "latestAt": "2026-11-28T17:52:00Z",
@@ -2326,7 +2338,7 @@
       "language": "Lua",
       "description": "",
       "stars": 3,
-      "category": "Other engineering",
+      "category": "Other",
       "mergedCount": 0,
       "openCount": 4,
       "latestAt": "2026-12-03T06:58:42Z",
@@ -2362,7 +2374,7 @@
       "language": "Unknown",
       "description": "",
       "stars": 0,
-      "category": "Other engineering",
+      "category": "Other",
       "mergedCount": 0,
       "openCount": 1,
       "latestAt": "2026-12-25T13:09:28Z",
@@ -2482,7 +2494,7 @@
       "language": "Unknown",
       "description": "",
       "stars": 0,
-      "category": "Other engineering",
+      "category": "Databases & Storage",
       "mergedCount": 0,
       "openCount": 1,
       "latestAt": "2026-12-23T13:47:44Z",
@@ -2590,7 +2602,7 @@
       "language": "Unknown",
       "description": "",
       "stars": 0,
-      "category": "Other engineering",
+      "category": "Other",
       "mergedCount": 0,
       "openCount": 1,
       "latestAt": "2026-12-20T01:06:40Z",
@@ -2602,7 +2614,7 @@
       "language": "Unknown",
       "description": "",
       "stars": 0,
-      "category": "Other engineering",
+      "category": "Developer Tooling & CLI",
       "mergedCount": 0,
       "openCount": 1,
       "latestAt": "2026-12-19T22:26:14Z",
@@ -2638,7 +2650,7 @@
       "language": "Unknown",
       "description": "",
       "stars": 0,
-      "category": "Other engineering",
+      "category": "Web & Runtime Infrastructure",
       "mergedCount": 0,
       "openCount": 1,
       "latestAt": "2026-12-17T05:15:10Z",
@@ -2650,7 +2662,7 @@
       "language": "Unknown",
       "description": "",
       "stars": 0,
-      "category": "Other engineering",
+      "category": "Other",
       "mergedCount": 0,
       "openCount": 1,
       "latestAt": "2026-12-16T14:31:36Z",
@@ -2734,7 +2746,7 @@
       "language": "Unknown",
       "description": "",
       "stars": 0,
-      "category": "Other engineering",
+      "category": "Web & Runtime Infrastructure",
       "mergedCount": 0,
       "openCount": 1,
       "latestAt": "2026-12-14T15:54:07Z",
@@ -2782,7 +2794,7 @@
       "language": "Unknown",
       "description": "",
       "stars": 0,
-      "category": "Other engineering",
+      "category": "Other",
       "mergedCount": 0,
       "openCount": 1,
       "latestAt": "2026-12-12T09:47:46Z",
@@ -2806,7 +2818,7 @@
       "language": "Unknown",
       "description": "",
       "stars": 0,
-      "category": "Other engineering",
+      "category": "Other",
       "mergedCount": 0,
       "openCount": 1,
       "latestAt": "2026-12-12T00:25:13Z",
@@ -2818,7 +2830,7 @@
       "language": "Unknown",
       "description": "",
       "stars": 0,
-      "category": "Other engineering",
+      "category": "Web & Runtime Infrastructure",
       "mergedCount": 0,
       "openCount": 1,
       "latestAt": "2026-12-11T11:25:06Z",
@@ -2830,7 +2842,7 @@
       "language": "Unknown",
       "description": "",
       "stars": 0,
-      "category": "Other engineering",
+      "category": "Web & Runtime Infrastructure",
       "mergedCount": 0,
       "openCount": 1,
       "latestAt": "2026-12-11T06:09:17Z",
@@ -2890,7 +2902,7 @@
       "language": "Unknown",
       "description": "",
       "stars": 0,
-      "category": "Other engineering",
+      "category": "Web & Runtime Infrastructure",
       "mergedCount": 0,
       "openCount": 1,
       "latestAt": "2026-12-08T06:21:33Z",
@@ -2902,7 +2914,7 @@
       "language": "Unknown",
       "description": "",
       "stars": 0,
-      "category": "Other engineering",
+      "category": "Other",
       "mergedCount": 0,
       "openCount": 1,
       "latestAt": "2026-12-08T06:17:47Z",
@@ -2914,7 +2926,7 @@
       "language": "Unknown",
       "description": "",
       "stars": 0,
-      "category": "Other engineering",
+      "category": "Developer Tooling & CLI",
       "mergedCount": 0,
       "openCount": 1,
       "latestAt": "2026-12-08T06:17:34Z",
@@ -2950,7 +2962,7 @@
       "language": "Unknown",
       "description": "",
       "stars": 0,
-      "category": "Other engineering",
+      "category": "Other",
       "mergedCount": 0,
       "openCount": 1,
       "latestAt": "2026-12-07T22:52:39Z",
@@ -2974,7 +2986,7 @@
       "language": "Unknown",
       "description": "",
       "stars": 0,
-      "category": "Other engineering",
+      "category": "Web & Runtime Infrastructure",
       "mergedCount": 0,
       "openCount": 1,
       "latestAt": "2026-12-05T07:19:11Z",
@@ -2986,7 +2998,7 @@
       "language": "Unknown",
       "description": "",
       "stars": 0,
-      "category": "Other engineering",
+      "category": "Other",
       "mergedCount": 0,
       "openCount": 1,
       "latestAt": "2026-12-05T05:35:45Z",
@@ -2998,7 +3010,7 @@
       "language": "Unknown",
       "description": "",
       "stars": 0,
-      "category": "Other engineering",
+      "category": "Other",
       "mergedCount": 0,
       "openCount": 1,
       "latestAt": "2026-12-05T05:28:39Z",
@@ -3010,7 +3022,7 @@
       "language": "Unknown",
       "description": "",
       "stars": 0,
-      "category": "Other engineering",
+      "category": "Databases & Storage",
       "mergedCount": 0,
       "openCount": 1,
       "latestAt": "2026-12-04T17:47:19Z",
@@ -3058,7 +3070,7 @@
       "language": "Unknown",
       "description": "",
       "stars": 0,
-      "category": "Other engineering",
+      "category": "Developer Tooling & CLI",
       "mergedCount": 0,
       "openCount": 1,
       "latestAt": "2026-12-03T08:39:43Z",
@@ -3106,7 +3118,7 @@
       "language": "Unknown",
       "description": "",
       "stars": 0,
-      "category": "Other engineering",
+      "category": "Web & Runtime Infrastructure",
       "mergedCount": 0,
       "openCount": 1,
       "latestAt": "2026-12-01T12:02:16Z",
@@ -3142,7 +3154,7 @@
       "language": "Unknown",
       "description": "",
       "stars": 0,
-      "category": "Other engineering",
+      "category": "Web & Runtime Infrastructure",
       "mergedCount": 0,
       "openCount": 1,
       "latestAt": "2026-11-29T10:04:49Z",
@@ -3166,7 +3178,7 @@
       "language": "Unknown",
       "description": "",
       "stars": 0,
-      "category": "Other engineering",
+      "category": "Web & Runtime Infrastructure",
       "mergedCount": 0,
       "openCount": 1,
       "latestAt": "2026-11-28T12:44:15Z",
@@ -3178,7 +3190,7 @@
       "language": "Unknown",
       "description": "",
       "stars": 0,
-      "category": "Other engineering",
+      "category": "Web & Runtime Infrastructure",
       "mergedCount": 0,
       "openCount": 1,
       "latestAt": "2026-11-27T10:45:01Z",
@@ -3190,7 +3202,7 @@
       "language": "Unknown",
       "description": "",
       "stars": 0,
-      "category": "Other engineering",
+      "category": "Databases & Storage",
       "mergedCount": 0,
       "openCount": 1,
       "latestAt": "2026-11-25T21:13:02Z",
@@ -3214,7 +3226,7 @@
       "language": "Unknown",
       "description": "",
       "stars": 0,
-      "category": "Other engineering",
+      "category": "Other",
       "mergedCount": 0,
       "openCount": 1,
       "latestAt": "2026-11-24T13:01:06Z",
@@ -3226,7 +3238,7 @@
       "language": "Unknown",
       "description": "",
       "stars": 0,
-      "category": "Other engineering",
+      "category": "Other",
       "mergedCount": 0,
       "openCount": 1,
       "latestAt": "2026-11-24T09:25:04Z",
@@ -3250,7 +3262,7 @@
       "language": "Unknown",
       "description": "",
       "stars": 0,
-      "category": "Other engineering",
+      "category": "Developer Tooling & CLI",
       "mergedCount": 0,
       "openCount": 1,
       "latestAt": "2026-11-21T18:01:52Z",
@@ -3262,7 +3274,7 @@
       "language": "Unknown",
       "description": "",
       "stars": 0,
-      "category": "Other engineering",
+      "category": "Web & Runtime Infrastructure",
       "mergedCount": 0,
       "openCount": 1,
       "latestAt": "2026-11-21T17:33:56Z",
@@ -3322,7 +3334,7 @@
       "language": "Unknown",
       "description": "",
       "stars": 0,
-      "category": "Other engineering",
+      "category": "Web & Runtime Infrastructure",
       "mergedCount": 0,
       "openCount": 1,
       "latestAt": "2026-11-20T12:06:05Z",
@@ -3334,7 +3346,7 @@
       "language": "Unknown",
       "description": "",
       "stars": 0,
-      "category": "Other engineering",
+      "category": "Other",
       "mergedCount": 0,
       "openCount": 1,
       "latestAt": "2026-11-20T11:58:32Z",
@@ -3358,7 +3370,7 @@
       "language": "Unknown",
       "description": "",
       "stars": 0,
-      "category": "Other engineering",
+      "category": "Databases & Storage",
       "mergedCount": 0,
       "openCount": 1,
       "latestAt": "2026-11-19T13:17:09Z",
@@ -3394,7 +3406,7 @@
       "language": "Unknown",
       "description": "",
       "stars": 0,
-      "category": "Other engineering",
+      "category": "Web & Runtime Infrastructure",
       "mergedCount": 0,
       "openCount": 1,
       "latestAt": "2026-11-19T12:23:54Z",
@@ -3406,7 +3418,7 @@
       "language": "Unknown",
       "description": "",
       "stars": 0,
-      "category": "Other engineering",
+      "category": "Web & Runtime Infrastructure",
       "mergedCount": 0,
       "openCount": 1,
       "latestAt": "2026-11-19T12:16:49Z",
@@ -3418,7 +3430,7 @@
       "language": "Unknown",
       "description": "",
       "stars": 0,
-      "category": "Other engineering",
+      "category": "Developer Tooling & CLI",
       "mergedCount": 0,
       "openCount": 1,
       "latestAt": "2026-11-19T12:16:14Z",
@@ -3442,7 +3454,7 @@
       "language": "Unknown",
       "description": "",
       "stars": 0,
-      "category": "Other engineering",
+      "category": "Web & Runtime Infrastructure",
       "mergedCount": 0,
       "openCount": 1,
       "latestAt": "2026-11-19T05:08:18Z",
@@ -3466,7 +3478,7 @@
       "language": "Unknown",
       "description": "",
       "stars": 0,
-      "category": "Other engineering",
+      "category": "Other",
       "mergedCount": 0,
       "openCount": 1,
       "latestAt": "2026-11-16T10:02:58Z",
@@ -3508,7 +3520,7 @@
       "language": "Python",
       "repoDescription": "The authentication glue you need.",
       "stars": 26782,
-      "category": "Other engineering"
+      "category": "Web & Runtime Infrastructure"
     },
     {
       "id": 7289324574,
@@ -3616,7 +3628,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Other engineering"
+      "category": "Databases & Storage"
     },
     {
       "id": 7289252369,
@@ -3850,7 +3862,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Other engineering"
+      "category": "Other"
     },
     {
       "id": 7269719661,
@@ -4138,7 +4150,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Other engineering"
+      "category": "Other"
     },
     {
       "id": 7245598954,
@@ -4678,7 +4690,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Other engineering"
+      "category": "Databases & Storage"
     },
     {
       "id": 7215627604,
@@ -4786,7 +4798,7 @@
       "language": "Rust",
       "repoDescription": "",
       "stars": 120,
-      "category": "Other engineering"
+      "category": "Web & Runtime Infrastructure"
     },
     {
       "id": 5584977727,
@@ -4804,7 +4816,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Other engineering"
+      "category": "Web & Runtime Infrastructure"
     },
     {
       "id": 7056586931,
@@ -4948,7 +4960,7 @@
       "language": "C++",
       "repoDescription": "A C++ library for interacting with JSON.",
       "stars": 8918,
-      "category": "Other engineering"
+      "category": "Developer Tooling & CLI"
     },
     {
       "id": 5396842164,
@@ -5002,7 +5014,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Other engineering"
+      "category": "Databases & Storage"
     },
     {
       "id": 6639837310,
@@ -5146,7 +5158,7 @@
       "language": "TypeScript",
       "repoDescription": "TinaCMS is the leading open-source headless CMS that supports Markdown and Visual Editing. Your content is stored in your own GitHub repo 🦙 ❤️",
       "stars": 13916,
-      "category": "Other engineering"
+      "category": "Databases & Storage"
     },
     {
       "id": 6309546771,
@@ -5182,7 +5194,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Other engineering"
+      "category": "Other"
     },
     {
       "id": 5662127328,
@@ -5200,7 +5212,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Other engineering"
+      "category": "Developer Tooling & CLI"
     },
     {
       "id": 6185552263,
@@ -5416,7 +5428,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Other engineering"
+      "category": "Web & Runtime Infrastructure"
     },
     {
       "id": 7070241939,
@@ -5614,7 +5626,7 @@
       "language": "Rust",
       "repoDescription": "Development at the speed of light",
       "stars": 25629,
-      "category": "Other engineering"
+      "category": "Databases & Storage"
     },
     {
       "id": 7058337137,
@@ -5704,7 +5716,7 @@
       "language": "C++",
       "repoDescription": "",
       "stars": 1420,
-      "category": "Other engineering"
+      "category": "Web & Runtime Infrastructure"
     },
     {
       "id": 6828683270,
@@ -5794,7 +5806,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Other engineering"
+      "category": "Other"
     },
     {
       "id": 6976421291,
@@ -5902,7 +5914,7 @@
       "language": "TypeScript",
       "repoDescription": "The official JavaScript (Node) library for the ElevenLabs API.",
       "stars": 457,
-      "category": "Other engineering"
+      "category": "Web & Runtime Infrastructure"
     },
     {
       "id": 5441465095,
@@ -6046,7 +6058,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Other engineering"
+      "category": "Web & Runtime Infrastructure"
     },
     {
       "id": 6998920315,
@@ -6082,7 +6094,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Other engineering"
+      "category": "Developer Tooling & CLI"
     },
     {
       "id": 6737856409,
@@ -6136,7 +6148,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Other engineering"
+      "category": "Databases & Storage"
     },
     {
       "id": 6845885793,
@@ -6316,7 +6328,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Other engineering"
+      "category": "Other"
     },
     {
       "id": 6864293252,
@@ -6370,7 +6382,7 @@
       "language": "Python",
       "repoDescription": "Network Source of Truth & Network Automation Platform",
       "stars": 1669,
-      "category": "Other engineering"
+      "category": "Web & Runtime Infrastructure"
     },
     {
       "id": 6736021446,
@@ -6406,7 +6418,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Other engineering"
+      "category": "Other"
     },
     {
       "id": 6698630273,
@@ -6442,7 +6454,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Other engineering"
+      "category": "Web & Runtime Infrastructure"
     },
     {
       "id": 6862914217,
@@ -6550,7 +6562,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Other engineering"
+      "category": "Web & Runtime Infrastructure"
     },
     {
       "id": 6510993732,
@@ -6568,7 +6580,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Other engineering"
+      "category": "Web & Runtime Infrastructure"
     },
     {
       "id": 6937626282,
@@ -6604,7 +6616,7 @@
       "language": "Rust",
       "repoDescription": "",
       "stars": 120,
-      "category": "Other engineering"
+      "category": "Web & Runtime Infrastructure"
     },
     {
       "id": 6921666384,
@@ -6658,7 +6670,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Other engineering"
+      "category": "Web & Runtime Infrastructure"
     },
     {
       "id": 6022857654,
@@ -6694,7 +6706,7 @@
       "language": "TypeScript",
       "repoDescription": "🧑‍🚀 Authentication and authorization infrastructure for SaaS and AI apps, built on OIDC and OAuth 2.1 with multi-tenancy, SSO, and RBAC.",
       "stars": 15087,
-      "category": "Other engineering"
+      "category": "Web & Runtime Infrastructure"
     },
     {
       "id": 6845807911,
@@ -6730,7 +6742,7 @@
       "language": "Python",
       "repoDescription": "A portfolio tracking, analytics, accounting and management application that protects your privacy",
       "stars": 4119,
-      "category": "Other engineering"
+      "category": "Web & Runtime Infrastructure"
     },
     {
       "id": 5595005580,
@@ -6766,7 +6778,7 @@
       "language": "Python",
       "repoDescription": "Universal components for differentiable scientific computing. :package:",
       "stars": 147,
-      "category": "Other engineering"
+      "category": "Web & Runtime Infrastructure"
     },
     {
       "id": 6733774169,
@@ -6964,7 +6976,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Other engineering"
+      "category": "Web & Runtime Infrastructure"
     },
     {
       "id": 6864202180,
@@ -6982,7 +6994,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Other engineering"
+      "category": "Other"
     },
     {
       "id": 6864198736,
@@ -7000,7 +7012,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Other engineering"
+      "category": "Developer Tooling & CLI"
     },
     {
       "id": 6846949708,
@@ -7054,7 +7066,7 @@
       "language": "Go",
       "repoDescription": "Metering and Billing for AI, API and DevOps. Collect and aggregate millions of usage events in real-time and enable usage-based billing.",
       "stars": 2509,
-      "category": "Other engineering"
+      "category": "Web & Runtime Infrastructure"
     },
     {
       "id": 5413130474,
@@ -7072,7 +7084,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Other engineering"
+      "category": "Other"
     },
     {
       "id": 6735883768,
@@ -7252,7 +7264,7 @@
       "language": "C++",
       "repoDescription": "A modern formatting library",
       "stars": 26034,
-      "category": "Other engineering"
+      "category": "Developer Tooling & CLI"
     },
     {
       "id": 6828434847,
@@ -7306,7 +7318,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Other engineering"
+      "category": "Databases & Storage"
     },
     {
       "id": 6487368798,
@@ -7450,7 +7462,7 @@
       "language": "TypeScript",
       "repoDescription": "Open-source status page, incident response and uptime monitoring",
       "stars": 9333,
-      "category": "Other engineering"
+      "category": "Web & Runtime Infrastructure"
     },
     {
       "id": 6269342562,
@@ -7504,7 +7516,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Other engineering"
+      "category": "Web & Runtime Infrastructure"
     },
     {
       "id": 6807232255,
@@ -7522,7 +7534,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Other engineering"
+      "category": "Other"
     },
     {
       "id": 6807202175,
@@ -7540,7 +7552,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Other engineering"
+      "category": "Other"
     },
     {
       "id": 6738337129,
@@ -7594,7 +7606,7 @@
       "language": "Python",
       "repoDescription": "Network Source of Truth & Network Automation Platform",
       "stars": 1669,
-      "category": "Other engineering"
+      "category": "Web & Runtime Infrastructure"
     },
     {
       "id": 5527571764,
@@ -7612,7 +7624,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Other engineering"
+      "category": "Databases & Storage"
     },
     {
       "id": 6692795239,
@@ -7630,7 +7642,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Other engineering"
+      "category": "Other"
     },
     {
       "id": 6626800502,
@@ -7774,7 +7786,7 @@
       "language": "C++",
       "repoDescription": "C++ tensors with broadcasting and lazy computing",
       "stars": 3778,
-      "category": "Other engineering"
+      "category": "Web & Runtime Infrastructure"
     },
     {
       "id": 6744711231,
@@ -7918,7 +7930,7 @@
       "language": "Rust",
       "repoDescription": "Development at the speed of light",
       "stars": 25629,
-      "category": "Other engineering"
+      "category": "Databases & Storage"
     },
     {
       "id": 6511949137,
@@ -7936,7 +7948,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Other engineering"
+      "category": "Developer Tooling & CLI"
     },
     {
       "id": 6290562042,
@@ -8026,7 +8038,7 @@
       "language": "Lua",
       "repoDescription": "",
       "stars": 3,
-      "category": "Other engineering"
+      "category": "Other"
     },
     {
       "id": 5998699562,
@@ -8044,7 +8056,7 @@
       "language": "Lua",
       "repoDescription": "",
       "stars": 3,
-      "category": "Other engineering"
+      "category": "Web & Runtime Infrastructure"
     },
     {
       "id": 5998069034,
@@ -8062,7 +8074,7 @@
       "language": "Lua",
       "repoDescription": "",
       "stars": 3,
-      "category": "Other engineering"
+      "category": "Other"
     },
     {
       "id": 5997582222,
@@ -8080,7 +8092,7 @@
       "language": "Lua",
       "repoDescription": "",
       "stars": 3,
-      "category": "Other engineering"
+      "category": "Other"
     },
     {
       "id": 6489310071,
@@ -8170,7 +8182,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Other engineering"
+      "category": "Web & Runtime Infrastructure"
     },
     {
       "id": 6729389166,
@@ -8278,7 +8290,7 @@
       "language": "JavaScript",
       "repoDescription": "Reusable Arkade Regtest infrastructure for E2E testing",
       "stars": 0,
-      "category": "Other engineering"
+      "category": "Developer Tooling & CLI"
     },
     {
       "id": 6639827118,
@@ -8296,7 +8308,7 @@
       "language": "JavaScript",
       "repoDescription": "Reusable Arkade Regtest infrastructure for E2E testing",
       "stars": 0,
-      "category": "Other engineering"
+      "category": "Developer Tooling & CLI"
     },
     {
       "id": 6610168031,
@@ -8314,7 +8326,7 @@
       "language": "TypeScript",
       "repoDescription": "Rate limiting library for serverless runtimes",
       "stars": 2058,
-      "category": "Other engineering"
+      "category": "Databases & Storage"
     },
     {
       "id": 6745095563,
@@ -8332,7 +8344,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Other engineering"
+      "category": "Developer Tooling & CLI"
     },
     {
       "id": 6734266461,
@@ -8440,7 +8452,7 @@
       "language": "JavaScript",
       "repoDescription": "Free offline-first open source POS and billing software for retail and restaurants. AGPL-3.0-only source; packages include separately licensed components.",
       "stars": 63,
-      "category": "Other engineering"
+      "category": "Web & Runtime Infrastructure"
     },
     {
       "id": 6329588235,
@@ -8476,7 +8488,7 @@
       "language": "TypeScript",
       "repoDescription": "Bring projects, wikis, and teams together with AI. AppFlowy is the AI collaborative workspace where you achieve more without losing control of your data. The leading open source Notion alternative.",
       "stars": 370,
-      "category": "Other engineering"
+      "category": "Web & Runtime Infrastructure"
     },
     {
       "id": 6736850553,
@@ -8530,7 +8542,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Other engineering"
+      "category": "Databases & Storage"
     },
     {
       "id": 6736226839,
@@ -8566,7 +8578,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Other engineering"
+      "category": "Other"
     },
     {
       "id": 6734251751,
@@ -8602,7 +8614,7 @@
       "language": "Go",
       "repoDescription": "The task manager you actually own.",
       "stars": 6484,
-      "category": "Other engineering"
+      "category": "Web & Runtime Infrastructure"
     },
     {
       "id": 6148654601,
@@ -8674,7 +8686,7 @@
       "language": "JavaScript",
       "repoDescription": "Connect APIs, remarkably fast.  Free for developers.",
       "stars": 11818,
-      "category": "Other engineering"
+      "category": "Web & Runtime Infrastructure"
     },
     {
       "id": 6732903858,
@@ -8782,7 +8794,7 @@
       "language": "Go",
       "repoDescription": "Application lifecycle orchestration",
       "stars": 3869,
-      "category": "Other engineering"
+      "category": "Web & Runtime Infrastructure"
     },
     {
       "id": 6488325195,
@@ -8800,7 +8812,7 @@
       "language": "Rust",
       "repoDescription": "Development at the speed of light",
       "stars": 25629,
-      "category": "Other engineering"
+      "category": "Databases & Storage"
     },
     {
       "id": 6609808483,
@@ -8890,7 +8902,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Other engineering"
+      "category": "Web & Runtime Infrastructure"
     },
     {
       "id": 6639922828,
@@ -9088,7 +9100,7 @@
       "language": "C",
       "repoDescription": "Zstandard - Fast real-time compression algorithm",
       "stars": 28574,
-      "category": "Other engineering"
+      "category": "Developer Tooling & CLI"
     },
     {
       "id": 6690920258,
@@ -9106,7 +9118,7 @@
       "language": "JavaScript",
       "repoDescription": "Connect APIs, remarkably fast.  Free for developers.",
       "stars": 11818,
-      "category": "Other engineering"
+      "category": "Web & Runtime Infrastructure"
     },
     {
       "id": 6692015379,
@@ -9142,7 +9154,7 @@
       "language": "TypeScript",
       "repoDescription": "Generate TypeScript bindings for Move contracts",
       "stars": 49,
-      "category": "Other engineering"
+      "category": "Web & Runtime Infrastructure"
     },
     {
       "id": 6196255626,
@@ -9178,7 +9190,7 @@
       "language": "TypeScript",
       "repoDescription": "🧑‍🚀 Authentication and authorization infrastructure for SaaS and AI apps, built on OIDC and OAuth 2.1 with multi-tenancy, SSO, and RBAC.",
       "stars": 15087,
-      "category": "Other engineering"
+      "category": "Web & Runtime Infrastructure"
     },
     {
       "id": 6677721066,
@@ -9214,7 +9226,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Other engineering"
+      "category": "Web & Runtime Infrastructure"
     },
     {
       "id": 6393614246,
@@ -9232,7 +9244,7 @@
       "language": "Go",
       "repoDescription": "Metering and Billing for AI, API and DevOps. Collect and aggregate millions of usage events in real-time and enable usage-based billing.",
       "stars": 2509,
-      "category": "Other engineering"
+      "category": "Web & Runtime Infrastructure"
     },
     {
       "id": 6487519835,
@@ -9304,7 +9316,7 @@
       "language": "Go",
       "repoDescription": "ZITADEL - Identity infrastructure, simplified for you.",
       "stars": 15917,
-      "category": "Other engineering"
+      "category": "Other"
     },
     {
       "id": 6441665671,
@@ -9394,7 +9406,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Other engineering"
+      "category": "Web & Runtime Infrastructure"
     },
     {
       "id": 6329589319,
@@ -9466,7 +9478,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Other engineering"
+      "category": "Web & Runtime Infrastructure"
     },
     {
       "id": 6609837523,
@@ -9538,7 +9550,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Other engineering"
+      "category": "Web & Runtime Infrastructure"
     },
     {
       "id": 6621716541,
@@ -9736,7 +9748,7 @@
       "language": "Rust",
       "repoDescription": "Development at the speed of light",
       "stars": 25629,
-      "category": "Other engineering"
+      "category": "Databases & Storage"
     },
     {
       "id": 6487429305,
@@ -9826,7 +9838,7 @@
       "language": "TypeScript",
       "repoDescription": "The Open Source Firebase Alternative with GraphQL.",
       "stars": 9419,
-      "category": "Other engineering"
+      "category": "Web & Runtime Infrastructure"
     },
     {
       "id": 5912123698,
@@ -9880,7 +9892,7 @@
       "language": "Go",
       "repoDescription": "Open Source Infrastructure for the Financial Internet",
       "stars": 534,
-      "category": "Other engineering"
+      "category": "Databases & Storage"
     },
     {
       "id": 6620942899,
@@ -9898,7 +9910,7 @@
       "language": "TypeScript",
       "repoDescription": "Open-source status page, incident response and uptime monitoring",
       "stars": 9333,
-      "category": "Other engineering"
+      "category": "Web & Runtime Infrastructure"
     },
     {
       "id": 6179969196,
@@ -9916,7 +9928,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Other engineering"
+      "category": "Databases & Storage"
     },
     {
       "id": 6179996421,
@@ -9934,7 +9946,7 @@
       "language": "TypeScript",
       "repoDescription": "Open-source status page, incident response and uptime monitoring",
       "stars": 9333,
-      "category": "Other engineering"
+      "category": "Web & Runtime Infrastructure"
     },
     {
       "id": 6306102818,
@@ -9970,7 +9982,7 @@
       "language": "TypeScript",
       "repoDescription": "Rate limiting library for serverless runtimes",
       "stars": 2058,
-      "category": "Other engineering"
+      "category": "Web & Runtime Infrastructure"
     },
     {
       "id": 6488172090,
@@ -9988,7 +10000,7 @@
       "language": "TypeScript",
       "repoDescription": "Open-source status page, incident response and uptime monitoring",
       "stars": 9333,
-      "category": "Other engineering"
+      "category": "Web & Runtime Infrastructure"
     },
     {
       "id": 6609936199,
@@ -10060,7 +10072,7 @@
       "language": "TypeScript",
       "repoDescription": "Rate limiting library for serverless runtimes",
       "stars": 2058,
-      "category": "Other engineering"
+      "category": "Web & Runtime Infrastructure"
     },
     {
       "id": 5912123660,
@@ -10132,7 +10144,7 @@
       "language": "Go",
       "repoDescription": "Application lifecycle orchestration",
       "stars": 3869,
-      "category": "Other engineering"
+      "category": "Web & Runtime Infrastructure"
     },
     {
       "id": 5572345579,
@@ -10168,7 +10180,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Other engineering"
+      "category": "Other"
     },
     {
       "id": 6543343417,
@@ -10186,7 +10198,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Other engineering"
+      "category": "Other"
     },
     {
       "id": 6269461806,
@@ -10222,7 +10234,7 @@
       "language": "JavaScript",
       "repoDescription": "Free offline-first open source POS and billing software for retail and restaurants. AGPL-3.0-only source; packages include separately licensed components.",
       "stars": 63,
-      "category": "Other engineering"
+      "category": "Web & Runtime Infrastructure"
     },
     {
       "id": 6487862650,
@@ -10240,7 +10252,7 @@
       "language": "TypeScript",
       "repoDescription": "Rate limiting library for serverless runtimes",
       "stars": 2058,
-      "category": "Other engineering"
+      "category": "Web & Runtime Infrastructure"
     },
     {
       "id": 5596887689,
@@ -10330,7 +10342,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Other engineering"
+      "category": "Developer Tooling & CLI"
     },
     {
       "id": 6532160413,
@@ -10348,7 +10360,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Other engineering"
+      "category": "Web & Runtime Infrastructure"
     },
     {
       "id": 5460209152,
@@ -10420,7 +10432,7 @@
       "language": "JavaScript",
       "repoDescription": "Free offline-first open source POS and billing software for retail and restaurants. AGPL-3.0-only source; packages include separately licensed components.",
       "stars": 63,
-      "category": "Other engineering"
+      "category": "Web & Runtime Infrastructure"
     },
     {
       "id": 6464374613,
@@ -10438,7 +10450,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Other engineering"
+      "category": "Other"
     },
     {
       "id": 6487518318,
@@ -10546,7 +10558,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Other engineering"
+      "category": "Web & Runtime Infrastructure"
     },
     {
       "id": 6510960018,
@@ -10564,7 +10576,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Other engineering"
+      "category": "Other"
     },
     {
       "id": 6486109776,
@@ -10618,7 +10630,7 @@
       "language": "TypeScript",
       "repoDescription": "Generate TypeScript bindings for Move contracts",
       "stars": 49,
-      "category": "Other engineering"
+      "category": "Web & Runtime Infrastructure"
     },
     {
       "id": 6490453922,
@@ -10636,7 +10648,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Other engineering"
+      "category": "Databases & Storage"
     },
     {
       "id": 6490398464,
@@ -10690,7 +10702,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Other engineering"
+      "category": "Web & Runtime Infrastructure"
     },
     {
       "id": 6489373510,
@@ -10708,7 +10720,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Other engineering"
+      "category": "Web & Runtime Infrastructure"
     },
     {
       "id": 6489362992,
@@ -10726,7 +10738,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Other engineering"
+      "category": "Developer Tooling & CLI"
     },
     {
       "id": 6486292574,
@@ -10852,7 +10864,7 @@
       "language": "TypeScript",
       "repoDescription": "Rate limiting library for serverless runtimes",
       "stars": 2058,
-      "category": "Other engineering"
+      "category": "Databases & Storage"
     },
     {
       "id": 5324140099,
@@ -10888,7 +10900,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Other engineering"
+      "category": "Web & Runtime Infrastructure"
     },
     {
       "id": 5376840889,
@@ -11014,7 +11026,7 @@
       "language": "Rust",
       "repoDescription": "High-performance, time-indexed object storage for robotics and industrial IoT",
       "stars": 592,
-      "category": "Other engineering"
+      "category": "Databases & Storage"
     },
     {
       "id": 6444913487,
@@ -11068,7 +11080,7 @@
       "language": "TypeScript",
       "repoDescription": "The official JavaScript (Node) library for the ElevenLabs API.",
       "stars": 457,
-      "category": "Other engineering"
+      "category": "Web & Runtime Infrastructure"
     },
     {
       "id": 6465121425,
@@ -11104,7 +11116,7 @@
       "language": "TypeScript",
       "repoDescription": "The Open Source Firebase Alternative with GraphQL.",
       "stars": 9419,
-      "category": "Other engineering"
+      "category": "Web & Runtime Infrastructure"
     },
     {
       "id": 6444331237,
@@ -11320,7 +11332,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Other engineering"
+      "category": "Web & Runtime Infrastructure"
     },
     {
       "id": 6441736765,
@@ -11428,7 +11440,7 @@
       "language": "Go",
       "repoDescription": "ZITADEL - Identity infrastructure, simplified for you.",
       "stars": 15917,
-      "category": "Other engineering"
+      "category": "Web & Runtime Infrastructure"
     },
     {
       "id": 6057585465,
@@ -11536,7 +11548,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Other engineering"
+      "category": "Other"
     },
     {
       "id": 6291378458,
@@ -11626,7 +11638,7 @@
       "language": "C++",
       "repoDescription": "A modern formatting library",
       "stars": 26034,
-      "category": "Other engineering"
+      "category": "Developer Tooling & CLI"
     },
     {
       "id": 5490833846,
@@ -11680,7 +11692,7 @@
       "language": "Go",
       "repoDescription": "The task manager you actually own.",
       "stars": 6484,
-      "category": "Other engineering"
+      "category": "Databases & Storage"
     },
     {
       "id": 6269318447,
@@ -11698,7 +11710,7 @@
       "language": "Python",
       "repoDescription": "A portfolio tracking, analytics, accounting and management application that protects your privacy",
       "stars": 4119,
-      "category": "Other engineering"
+      "category": "Web & Runtime Infrastructure"
     },
     {
       "id": 6055696783,
@@ -11752,7 +11764,7 @@
       "language": "Rust",
       "repoDescription": "High-performance, time-indexed object storage for robotics and industrial IoT",
       "stars": 592,
-      "category": "Other engineering"
+      "category": "Databases & Storage"
     },
     {
       "id": 6183593802,
@@ -11914,7 +11926,7 @@
       "language": "C",
       "repoDescription": "Zstandard - Fast real-time compression algorithm",
       "stars": 28574,
-      "category": "Other engineering"
+      "category": "Developer Tooling & CLI"
     },
     {
       "id": 6292064345,
@@ -12238,7 +12250,7 @@
       "language": "Rust",
       "repoDescription": "All shared logic for Bitkit Native",
       "stars": 5,
-      "category": "Other engineering"
+      "category": "Databases & Storage"
     },
     {
       "id": 6079958221,
@@ -12256,7 +12268,7 @@
       "language": "Python",
       "repoDescription": "Universal components for differentiable scientific computing. :package:",
       "stars": 147,
-      "category": "Other engineering"
+      "category": "Developer Tooling & CLI"
     },
     {
       "id": 6267997593,
@@ -12274,7 +12286,7 @@
       "language": "Python",
       "repoDescription": "A portfolio tracking, analytics, accounting and management application that protects your privacy",
       "stars": 4119,
-      "category": "Other engineering"
+      "category": "Web & Runtime Infrastructure"
     },
     {
       "id": 5974992118,
@@ -12436,7 +12448,7 @@
       "language": "TypeScript",
       "repoDescription": "Open-source status page, incident response and uptime monitoring",
       "stars": 9333,
-      "category": "Other engineering"
+      "category": "Web & Runtime Infrastructure"
     },
     {
       "id": 6196986405,
@@ -12472,7 +12484,7 @@
       "language": "TypeScript",
       "repoDescription": "TinaCMS is the leading open-source headless CMS that supports Markdown and Visual Editing. Your content is stored in your own GitHub repo 🦙 ❤️",
       "stars": 13916,
-      "category": "Other engineering"
+      "category": "Databases & Storage"
     },
     {
       "id": 6221084172,
@@ -12562,7 +12574,7 @@
       "language": "Go",
       "repoDescription": "Metering and Billing for AI, API and DevOps. Collect and aggregate millions of usage events in real-time and enable usage-based billing.",
       "stars": 2509,
-      "category": "Other engineering"
+      "category": "Web & Runtime Infrastructure"
     },
     {
       "id": 5502158257,
@@ -12580,7 +12592,7 @@
       "language": "TypeScript",
       "repoDescription": "Bring projects, wikis, and teams together with AI. AppFlowy is the AI collaborative workspace where you achieve more without losing control of your data. The leading open source Notion alternative.",
       "stars": 370,
-      "category": "Other engineering"
+      "category": "Web & Runtime Infrastructure"
     },
     {
       "id": 5990195330,
@@ -12670,7 +12682,7 @@
       "language": "Rust",
       "repoDescription": "All shared logic for Bitkit Native",
       "stars": 5,
-      "category": "Other engineering"
+      "category": "Databases & Storage"
     },
     {
       "id": 6104773723,
@@ -12688,7 +12700,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Other engineering"
+      "category": "Web & Runtime Infrastructure"
     },
     {
       "id": 6182595980,
@@ -13030,7 +13042,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Other engineering"
+      "category": "Developer Tooling & CLI"
     },
     {
       "id": 5989488248,
@@ -13120,7 +13132,7 @@
       "language": "TypeScript",
       "repoDescription": "The Open Source Firebase Alternative with GraphQL.",
       "stars": 9419,
-      "category": "Other engineering"
+      "category": "Web & Runtime Infrastructure"
     },
     {
       "id": 6076100354,
@@ -13174,7 +13186,7 @@
       "language": "C++",
       "repoDescription": "Lightweight C++ command line option parser",
       "stars": 4829,
-      "category": "Other engineering"
+      "category": "Developer Tooling & CLI"
     },
     {
       "id": 6058687879,
@@ -13210,7 +13222,7 @@
       "language": "Go",
       "repoDescription": "Open Source Infrastructure for the Financial Internet",
       "stars": 534,
-      "category": "Other engineering"
+      "category": "Web & Runtime Infrastructure"
     },
     {
       "id": 5999758046,
@@ -13318,7 +13330,7 @@
       "language": "C++",
       "repoDescription": "",
       "stars": 1420,
-      "category": "Other engineering"
+      "category": "Developer Tooling & CLI"
     },
     {
       "id": 6059939058,
@@ -13444,7 +13456,7 @@
       "language": "C++",
       "repoDescription": "A C++ library for interacting with JSON.",
       "stars": 8918,
-      "category": "Other engineering"
+      "category": "Developer Tooling & CLI"
     },
     {
       "id": 6034795867,
@@ -13696,7 +13708,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Other engineering"
+      "category": "Developer Tooling & CLI"
     },
     {
       "id": 5990068547,
@@ -13822,7 +13834,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Other engineering"
+      "category": "Developer Tooling & CLI"
     },
     {
       "id": 5912093207,
@@ -13930,7 +13942,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Other engineering"
+      "category": "Other"
     },
     {
       "id": 5813366321,
@@ -13948,7 +13960,7 @@
       "language": "C++",
       "repoDescription": "C++ tensors with broadcasting and lazy computing",
       "stars": 3778,
-      "category": "Other engineering"
+      "category": "Developer Tooling & CLI"
     },
     {
       "id": 5701005925,
@@ -13966,7 +13978,7 @@
       "language": "C++",
       "repoDescription": "C++ tensors with broadcasting and lazy computing",
       "stars": 3778,
-      "category": "Other engineering"
+      "category": "Developer Tooling & CLI"
     },
     {
       "id": 5912015955,
@@ -14002,7 +14014,7 @@
       "language": "Go",
       "repoDescription": "The task manager you actually own.",
       "stars": 6484,
-      "category": "Other engineering"
+      "category": "Web & Runtime Infrastructure"
     },
     {
       "id": 5692834782,
@@ -14020,7 +14032,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Other engineering"
+      "category": "Web & Runtime Infrastructure"
     },
     {
       "id": 5917248124,
@@ -14056,7 +14068,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Other engineering"
+      "category": "Developer Tooling & CLI"
     },
     {
       "id": 5701093656,
@@ -14074,7 +14086,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Other engineering"
+      "category": "Developer Tooling & CLI"
     },
     {
       "id": 5676156884,
@@ -14128,7 +14140,7 @@
       "language": "Go",
       "repoDescription": "The task manager you actually own.",
       "stars": 6484,
-      "category": "Other engineering"
+      "category": "Web & Runtime Infrastructure"
     },
     {
       "id": 5780540377,
@@ -14146,7 +14158,7 @@
       "language": "Go",
       "repoDescription": "The task manager you actually own.",
       "stars": 6484,
-      "category": "Other engineering"
+      "category": "Web & Runtime Infrastructure"
     },
     {
       "id": 5810191093,
@@ -14290,7 +14302,7 @@
       "language": "JavaScript",
       "repoDescription": "Connect APIs, remarkably fast.  Free for developers.",
       "stars": 11818,
-      "category": "Other engineering"
+      "category": "Web & Runtime Infrastructure"
     },
     {
       "id": 5811959401,
@@ -14308,7 +14320,7 @@
       "language": "JavaScript",
       "repoDescription": "Free offline-first open source POS and billing software for retail and restaurants. AGPL-3.0-only source; packages include separately licensed components.",
       "stars": 63,
-      "category": "Other engineering"
+      "category": "Web & Runtime Infrastructure"
     },
     {
       "id": 5458667798,
@@ -14434,7 +14446,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Other engineering"
+      "category": "Other"
     },
     {
       "id": 5781470273,
@@ -14596,7 +14608,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Other engineering"
+      "category": "Developer Tooling & CLI"
     },
     {
       "id": 5497161449,
@@ -14812,7 +14824,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Other engineering"
+      "category": "Other"
     },
     {
       "id": 5650723702,
@@ -14848,7 +14860,7 @@
       "language": "C++",
       "repoDescription": "",
       "stars": 1420,
-      "category": "Other engineering"
+      "category": "Developer Tooling & CLI"
     },
     {
       "id": 5665457063,
@@ -14866,7 +14878,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Other engineering"
+      "category": "Developer Tooling & CLI"
     },
     {
       "id": 5716094224,
@@ -14920,7 +14932,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Other engineering"
+      "category": "Other"
     },
     {
       "id": 5652212445,
@@ -14992,7 +15004,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Other engineering"
+      "category": "Databases & Storage"
     },
     {
       "id": 5692802408,
@@ -15046,7 +15058,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Other engineering"
+      "category": "Developer Tooling & CLI"
     },
     {
       "id": 5675883316,
@@ -15136,7 +15148,7 @@
       "language": "Rust",
       "repoDescription": "",
       "stars": 120,
-      "category": "Other engineering"
+      "category": "Web & Runtime Infrastructure"
     },
     {
       "id": 5652185933,
@@ -15172,7 +15184,7 @@
       "language": "Python",
       "repoDescription": "Network Source of Truth & Network Automation Platform",
       "stars": 1669,
-      "category": "Other engineering"
+      "category": "Web & Runtime Infrastructure"
     },
     {
       "id": 5660569226,
@@ -15190,7 +15202,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Other engineering"
+      "category": "Developer Tooling & CLI"
     },
     {
       "id": 5346308176,
@@ -15208,7 +15220,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Other engineering"
+      "category": "Developer Tooling & CLI"
     },
     {
       "id": 5651734012,
@@ -15244,7 +15256,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Other engineering"
+      "category": "Developer Tooling & CLI"
     },
     {
       "id": 5652231464,
@@ -15262,7 +15274,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Other engineering"
+      "category": "Developer Tooling & CLI"
     },
     {
       "id": 5592373011,
@@ -15316,7 +15328,7 @@
       "language": "Go",
       "repoDescription": "The task manager you actually own.",
       "stars": 6484,
-      "category": "Other engineering"
+      "category": "Web & Runtime Infrastructure"
     },
     {
       "id": 5358037201,
@@ -15352,7 +15364,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Other engineering"
+      "category": "Web & Runtime Infrastructure"
     },
     {
       "id": 5557309379,
@@ -15370,7 +15382,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Other engineering"
+      "category": "Web & Runtime Infrastructure"
     },
     {
       "id": 5357131553,
@@ -15442,7 +15454,7 @@
       "language": "TypeScript",
       "repoDescription": "TinaCMS is the leading open-source headless CMS that supports Markdown and Visual Editing. Your content is stored in your own GitHub repo 🦙 ❤️",
       "stars": 13916,
-      "category": "Other engineering"
+      "category": "Databases & Storage"
     },
     {
       "id": 5592653015,
@@ -15532,7 +15544,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Other engineering"
+      "category": "Databases & Storage"
     },
     {
       "id": 5503378131,
@@ -15604,7 +15616,7 @@
       "language": "TypeScript",
       "repoDescription": "TinaCMS is the leading open-source headless CMS that supports Markdown and Visual Editing. Your content is stored in your own GitHub repo 🦙 ❤️",
       "stars": 13916,
-      "category": "Other engineering"
+      "category": "Databases & Storage"
     },
     {
       "id": 5459772339,
@@ -15640,7 +15652,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Other engineering"
+      "category": "Other"
     },
     {
       "id": 5496970382,
@@ -15658,7 +15670,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Other engineering"
+      "category": "Web & Runtime Infrastructure"
     },
     {
       "id": 5549985806,
@@ -15676,7 +15688,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Other engineering"
+      "category": "Databases & Storage"
     },
     {
       "id": 5460296047,
@@ -15748,7 +15760,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Other engineering"
+      "category": "Other"
     },
     {
       "id": 5528203338,
@@ -15874,7 +15886,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Other engineering"
+      "category": "Other"
     },
     {
       "id": 5488335111,
@@ -15892,7 +15904,7 @@
       "language": "TypeScript",
       "repoDescription": "🧑‍🚀 Authentication and authorization infrastructure for SaaS and AI apps, built on OIDC and OAuth 2.1 with multi-tenancy, SSO, and RBAC.",
       "stars": 15087,
-      "category": "Other engineering"
+      "category": "Web & Runtime Infrastructure"
     },
     {
       "id": 5389436744,
@@ -15910,7 +15922,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Other engineering"
+      "category": "Other"
     },
     {
       "id": 5346778602,
@@ -16000,7 +16012,7 @@
       "language": "TypeScript",
       "repoDescription": "Rate limiting library for serverless runtimes",
       "stars": 2058,
-      "category": "Other engineering"
+      "category": "Web & Runtime Infrastructure"
     },
     {
       "id": 5358585713,
@@ -16018,7 +16030,7 @@
       "language": "TypeScript",
       "repoDescription": "Rate limiting library for serverless runtimes",
       "stars": 2058,
-      "category": "Other engineering"
+      "category": "Databases & Storage"
     },
     {
       "id": 5371260143,
@@ -16108,7 +16120,7 @@
       "language": "TypeScript",
       "repoDescription": "🧑‍🚀 Authentication and authorization infrastructure for SaaS and AI apps, built on OIDC and OAuth 2.1 with multi-tenancy, SSO, and RBAC.",
       "stars": 15087,
-      "category": "Other engineering"
+      "category": "Web & Runtime Infrastructure"
     },
     {
       "id": 5449387456,
@@ -16144,7 +16156,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Other engineering"
+      "category": "Web & Runtime Infrastructure"
     },
     {
       "id": 5350991796,
@@ -16288,7 +16300,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Other engineering"
+      "category": "Developer Tooling & CLI"
     },
     {
       "id": 5441083264,
@@ -16324,7 +16336,7 @@
       "language": "Python",
       "repoDescription": "The authentication glue you need.",
       "stars": 26782,
-      "category": "Other engineering"
+      "category": "Web & Runtime Infrastructure"
     },
     {
       "id": 5364408524,
@@ -16486,7 +16498,7 @@
       "language": "JavaScript",
       "repoDescription": "Reusable Arkade Regtest infrastructure for E2E testing",
       "stars": 0,
-      "category": "Other engineering"
+      "category": "Developer Tooling & CLI"
     },
     {
       "id": 5310457121,
@@ -16504,7 +16516,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Other engineering"
+      "category": "Other"
     },
     {
       "id": 5310549675,
@@ -16918,7 +16930,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Other engineering"
+      "category": "Databases & Storage"
     },
     {
       "id": 5245042928,
@@ -16972,7 +16984,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Other engineering"
+      "category": "Developer Tooling & CLI"
     },
     {
       "id": 5247995521,
@@ -16990,7 +17002,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Other engineering"
+      "category": "Developer Tooling & CLI"
     },
     {
       "id": 5246793945,
@@ -17008,7 +17020,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Other engineering"
+      "category": "Developer Tooling & CLI"
     },
     {
       "id": 4710255983,
@@ -17026,7 +17038,7 @@
       "language": "TypeScript",
       "repoDescription": "",
       "stars": 0,
-      "category": "Other engineering"
+      "category": "Web & Runtime Infrastructure"
     },
     {
       "id": 4611352691,
@@ -17044,7 +17056,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Other engineering"
+      "category": "Other"
     },
     {
       "id": 4510576425,
@@ -17062,7 +17074,7 @@
       "language": "TypeScript",
       "repoDescription": "",
       "stars": 0,
-      "category": "Other engineering"
+      "category": "Web & Runtime Infrastructure"
     },
     {
       "id": 4510575556,
@@ -17080,7 +17092,7 @@
       "language": "TypeScript",
       "repoDescription": "",
       "stars": 0,
-      "category": "Other engineering"
+      "category": "Web & Runtime Infrastructure"
     },
     {
       "id": 4341230778,
@@ -17098,7 +17110,7 @@
       "language": "TypeScript",
       "repoDescription": "",
       "stars": 0,
-      "category": "Other engineering"
+      "category": "Web & Runtime Infrastructure"
     },
     {
       "id": 4347481622,
@@ -17134,7 +17146,7 @@
       "language": "TypeScript",
       "repoDescription": "",
       "stars": 0,
-      "category": "Other engineering"
+      "category": "Web & Runtime Infrastructure"
     },
     {
       "id": 4330600619,
@@ -17152,7 +17164,7 @@
       "language": "TypeScript",
       "repoDescription": "",
       "stars": 0,
-      "category": "Other engineering"
+      "category": "Web & Runtime Infrastructure"
     },
     {
       "id": 3287156878,
@@ -17170,7 +17182,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Other engineering"
+      "category": "Other"
     },
     {
       "id": 1397795321,
@@ -17188,7 +17200,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Other engineering"
+      "category": "Web & Runtime Infrastructure"
     },
     {
       "id": 1392966153,
@@ -17224,7 +17236,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Other engineering"
+      "category": "Other"
     },
     {
       "id": 1393046532,
@@ -17242,7 +17254,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Other engineering"
+      "category": "Other"
     },
     {
       "id": 1393022427,
@@ -17260,7 +17272,7 @@
       "language": "HTML",
       "repoDescription": "",
       "stars": 43,
-      "category": "Other engineering"
+      "category": "Web & Runtime Infrastructure"
     },
     {
       "id": 1393018878,
@@ -17278,7 +17290,7 @@
       "language": "HTML",
       "repoDescription": "",
       "stars": 43,
-      "category": "Other engineering"
+      "category": "Web & Runtime Infrastructure"
     },
     {
       "id": 1393009087,
@@ -17296,7 +17308,7 @@
       "language": "HTML",
       "repoDescription": "",
       "stars": 43,
-      "category": "Other engineering"
+      "category": "Web & Runtime Infrastructure"
     },
     {
       "id": 1393005817,
@@ -17314,7 +17326,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Other engineering"
+      "category": "Other"
     },
     {
       "id": 1392979715,
@@ -17332,7 +17344,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Other engineering"
+      "category": "Other"
     }
   ]
 }

@@ -45,7 +45,10 @@ export function ProjectsAccordion({
                     alt={`${project.title} preview`}
                     width={36}
                     height={36}
-                    className="size-9 shrink-0 rounded-sm border border-line bg-muted/30 object-cover"
+                    className={cn(
+                      "size-9 shrink-0 rounded-sm border border-line bg-zinc-950 object-cover",
+                      thumb.endsWith(".svg") && "contrast-125"
+                    )}
                   />
                 ) : (
                   <div className="flex size-9 shrink-0 items-center justify-center rounded-sm border border-line bg-muted/40 text-muted-foreground">
@@ -178,12 +181,15 @@ export function ProjectsAccordion({
                   {thumb && (
                     <Link
                       href={`/projects/${project.slug}`}
-                      className="block shrink-0 overflow-hidden rounded-sm border border-line bg-background transition-opacity hover:opacity-90 sm:w-44"
+                      className="block shrink-0 overflow-hidden rounded-sm border border-line bg-zinc-950 transition-opacity hover:opacity-90 sm:w-44"
                     >
                       <img
                         src={thumb}
                         alt={`${project.title} screenshot`}
-                        className="h-28 w-full object-cover"
+                        className={cn(
+                          "h-28 w-full object-cover",
+                          thumb.endsWith(".svg") && "contrast-125"
+                        )}
                       />
                     </Link>
                   )}

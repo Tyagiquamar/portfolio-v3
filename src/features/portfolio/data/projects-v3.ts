@@ -38,6 +38,7 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
     tech: ["Rust", "Axum", "TypeScript", "Fastify", "Next.js", "Solidity", "Foundry", "Docker"],
     githubUrl: "https://github.com/Tyagiquamar/liquidityforge",
     featured: true,
+    architectureImage: "/images/liquidityforge-architecture.svg",
     overview:
       "LiquidityForge is a portfolio-grade DeFi liquidity discovery, swap routing, and simulation monorepo structured cleanly around Docker Compose. Phase 1 runs end-to-end against deterministic offline pool fixtures labeled SYNTHETIC_DEMO (not live chain data).",
     problem:
@@ -258,6 +259,7 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
     tech: ["Rust", "GPUI", "Bollard", "Docker API"],
     githubUrl: "https://github.com/Tyagiquamar/oxidedock",
     featured: false,
+    architectureImage: "/images/oxidedock-architecture.svg",
     overview:
       "OxideDock is a Phase 1 vertical slice for a native container desktop application powered by GPUI and the Docker/Podman-compatible engine API via Bollard.",
     problem:

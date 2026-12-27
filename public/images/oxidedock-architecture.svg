@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" fill="none">
+  <rect width="640" height="320" fill="#09090b"/>
+  <rect x="20" y="20" width="600" height="280" rx="6" stroke="#27272a" stroke-width="1.5"/>
+  <text x="40" y="52" fill="#a1a1aa" font-family="monospace" font-size="11" letter-spacing="1.5">OXIDEDOCK · NATIVE GPUI ARCHITECTURE</text>
+  <rect x="44" y="96" width="160" height="92" rx="4" fill="#18181b" stroke="#a1a1aa" stroke-width="1.5"/>
+  <text x="124" y="136" text-anchor="middle" fill="#fafafa" font-family="monospace" font-size="13" font-weight="600">GPUI Desktop</text>
+  <text x="124" y="156" text-anchor="middle" fill="#a1a1aa" font-family="monospace" font-size="10">GPU-Rendered Rust UI</text>
+  <line x1="204" y1="142" x2="240" y2="142" stroke="#71717a" stroke-width="1.5"/>
+  <polygon points="240,137 250,142 240,147" fill="#71717a"/>
+  <rect x="250" y="96" width="150" height="92" rx="4" fill="#18181b" stroke="#52525b" stroke-width="1.5"/>
+  <text x="325" y="136" text-anchor="middle" fill="#fafafa" font-family="monospace" font-size="13" font-weight="600">oxidedock-engine</text>
+  <text x="325" y="156" text-anchor="middle" fill="#a1a1aa" font-family="monospace" font-size="10">Bollard · Event Stream</text>
+  <line x1="400" y1="142" x2="436" y2="142" stroke="#71717a" stroke-width="1.5"/>
+  <polygon points="436,137 446,142 436,147" fill="#71717a"/>
+  <rect x="446" y="96" width="150" height="92" rx="4" fill="#18181b" stroke="#52525b" stroke-width="1.5"/>
+  <text x="521" y="136" text-anchor="middle" fill="#fafafa" font-family="monospace" font-size="13" font-weight="600">Docker / Podman</text>
+  <text x="521" y="156" text-anchor="middle" fill="#a1a1aa" font-family="monospace" font-size="10">Named Pipe / Unix Sock</text>
+  <rect x="44" y="218" width="160" height="48" rx="4" fill="#18181b" stroke="#3f3f46" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <text x="124" y="247" text-anchor="middle" fill="#d4d4d8" font-family="monospace" font-size="11">oxidedock-cli</text>
+  <line x1="204" y1="242" x2="325" y2="242" stroke="#52525b" stroke-width="1.2" stroke-dasharray="3 3"/>
+  <line x1="325" y1="188" x2="325" y2="242" stroke="#52525b" stroke-width="1.2" stroke-dasharray="3 3"/>
+</svg>

@@ -33,7 +33,9 @@ import { FEATURED_CONTRIBUTIONS } from "@/features/oss/data/featured"
 import { loadGitHubSnapshot } from "@/features/oss/lib/load-github"
 
 export const metadata: Metadata = {
-  title: `${USER.displayName} | Backend & Systems Engineer`,
+  title: {
+    absolute: `${USER.displayName} | Backend & Systems Engineer`,
+  },
   alternates: { canonical: "/" },
   openGraph: SITE_OPEN_GRAPH,
 }
@@ -42,7 +44,9 @@ export default function HomePage() {
   const snapshot = loadGitHubSnapshot()
   const verifiedDate = snapshot.generatedAt.slice(0, 10)
   const topRepos = snapshot.repos.slice(0, 8)
-  const featuredPrs = FEATURED_CONTRIBUTIONS.slice(0, 6)
+  const featuredPrs = [...FEATURED_CONTRIBUTIONS]
+    .sort((a, b) => b.mergedAt.localeCompare(a.mergedAt))
+    .slice(0, 6)
 
   const profileJsonLd: WithContext<ProfilePage> = {
     "@context": "https://schema.org",
@@ -308,8 +312,9 @@ export default function HomePage() {
 
         <StripeDivider />
 
-        {/* Competitive Programming (Tabular Rows like Screenshot 1) */}
+        {/* Competitive Programming */}
         <SectionPanel id="competitive-programming">
+          <SectionHeader title="Competitive Programming" />
           <div className="divide-y divide-line">
             {CP_PROFILES.map((cp) => (
               <a
@@ -341,7 +346,7 @@ export default function HomePage() {
                     : cp.platform === "LeetCode"
                       ? "Top 0.6% globally"
                       : "5-star peak"}
-                  <span aria-hidden="true">-&gt;</span>
+                  <span aria-hidden="true">↗</span>
                 </span>
               </a>
             ))}

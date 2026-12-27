@@ -20,7 +20,6 @@ export function GET() {
 - [Open-Source Contributions](${SITE_INFO.url}/oss)
 - [Trading & Quantitative Infrastructure](${SITE_INFO.url}/quant)
 - [Projects](${SITE_INFO.url}/projects)
-- [Technical Writing](${SITE_INFO.url}/blog)
 - [Uses](${SITE_INFO.url}/uses)
 - [Resume](${SITE_INFO.url}/resume)
 - [Contact](${SITE_INFO.url}/contact)

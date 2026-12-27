@@ -43,14 +43,14 @@ export function SiteFooterV3() {
               More
             </dt>
             <dd className="flex flex-col gap-1 text-foreground">
-              <Link href="/blog" className="link-underline w-fit">
-                Blog
-              </Link>
               <Link href="/uses" className="link-underline w-fit">
                 Uses
               </Link>
               <Link href="/resume" className="link-underline w-fit">
                 Resume
+              </Link>
+              <Link href="/contact" className="link-underline w-fit">
+                Contact
               </Link>
             </dd>
           </div>
@@ -87,9 +87,6 @@ export function SiteFooterV3() {
               Feeds &amp; Info
             </dt>
             <dd className="flex flex-col gap-1 text-foreground">
-              <Link href="/blog/rss" className="link-underline w-fit">
-                RSS
-              </Link>
               <Link href="/llms.txt" className="link-underline w-fit">
                 llms.txt
               </Link>

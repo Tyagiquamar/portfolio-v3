@@ -2,7 +2,7 @@ import type { Metadata } from "next"
 import { ArrowUpRight, FileText, Mail } from "lucide-react"
 
 import { GithubIcon, LinkedinIcon } from "@/components/brand-icons"
-
+import { CopyEmailButton } from "@/components/copy-email-button"
 import { SectionHeader, SectionPanel, StripeDivider } from "@/components/section-panel"
 import { PROFILE_META } from "@/features/portfolio/data/user"
 
@@ -25,7 +25,7 @@ export default function ContactPage() {
             {PROFILE_META.callToAction}
           </p>
           <p className="font-mono text-xs text-muted-foreground">
-            {PROFILE_META.location} · International remote friendly
+            India · UTC+5:30 · Open to global remote roles
           </p>
         </div>
       </SectionPanel>
@@ -35,21 +35,30 @@ export default function ContactPage() {
       <SectionPanel>
         <SectionHeader title="Direct Links" />
         <div className="divide-y divide-line">
-          <a
-            href={`mailto:${PROFILE_META.email}`}
-            className="group flex items-center justify-between gap-3 px-4 py-4 transition-colors hover:bg-muted/40"
-          >
-            <div className="flex items-center gap-3">
-              <Mail className="size-4 text-muted-foreground" />
-              <div>
+          <div className="flex items-center justify-between gap-3 px-4 py-4 transition-colors hover:bg-muted/40">
+            <a
+              href={`mailto:${PROFILE_META.email}`}
+              className="group flex min-w-0 flex-1 items-center gap-3"
+            >
+              <Mail className="size-4 shrink-0 text-muted-foreground" />
+              <div className="min-w-0">
                 <div className="text-sm font-medium text-foreground">Email</div>
-                <div className="font-mono text-xs text-muted-foreground">
+                <div className="truncate font-mono text-xs text-muted-foreground">
                   {PROFILE_META.email}
                 </div>
               </div>
+            </a>
+            <div className="flex shrink-0 items-center gap-2">
+              <CopyEmailButton email={PROFILE_META.email} />
+              <a
+                href={`mailto:${PROFILE_META.email}`}
+                aria-label="Send email"
+                className="inline-flex size-7 items-center justify-center rounded-sm text-muted-foreground transition-colors hover:bg-muted hover:text-foreground"
+              >
+                <ArrowUpRight className="size-4" />
+              </a>
             </div>
-            <ArrowUpRight className="size-4 text-muted-foreground group-hover:text-foreground" />
-          </a>
+          </div>
 
           <a
             href={PROFILE_META.githubUrl}

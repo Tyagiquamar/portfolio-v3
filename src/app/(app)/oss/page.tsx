@@ -22,6 +22,9 @@ export const metadata: Metadata = {
 export default function OssPage() {
   const snapshot = loadGitHubSnapshot()
   const verifiedDate = snapshot.generatedAt.slice(0, 10)
+  const sortedFeatured = [...FEATURED_CONTRIBUTIONS].sort((a, b) =>
+    b.mergedAt.localeCompare(a.mergedAt)
+  )
 
   return (
     <div className="mx-auto md:max-w-3xl">
@@ -106,7 +109,7 @@ export default function OssPage() {
           meta={`${FEATURED_CONTRIBUTIONS.length} selected merged PRs`}
         />
         <div className="divide-y divide-line">
-          {FEATURED_CONTRIBUTIONS.map((item) => (
+          {sortedFeatured.map((item) => (
             <article key={item.url} className="space-y-2 px-4 py-4">
               <div className="flex items-start justify-between gap-3">
                 <div className="flex min-w-0 items-start gap-2.5">

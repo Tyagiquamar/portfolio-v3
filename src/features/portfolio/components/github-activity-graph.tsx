@@ -52,9 +52,14 @@ export function GitHubActivityGraph({
       const dt = new Date(end)
       dt.setUTCDate(end.getUTCDate() - i)
       const key = dt.toISOString().slice(0, 10)
+      const label = dt.toLocaleDateString("en-US", {
+        month: "short",
+        day: "numeric",
+        timeZone: "UTC",
+      })
       points.push({
         date: key,
-        label: String(dt.getUTCDate()),
+        label,
         count: counts.get(key) || 0,
       })
     }
@@ -158,11 +163,17 @@ export function GitHubActivityGraph({
                     strokeWidth="1"
                   />
                 )}
-                {(idx % 2 === 0 || idx === coords.length - 1) && (
+                {(idx % 5 === 0 || idx === coords.length - 1) && (
                   <text
                     x={pt.x}
                     y={H - 12}
-                    textAnchor="middle"
+                    textAnchor={
+                      idx === 0
+                        ? "start"
+                        : idx === coords.length - 1
+                          ? "end"
+                          : "middle"
+                    }
                     fontSize="10"
                     className="fill-muted-foreground font-mono"
                   >

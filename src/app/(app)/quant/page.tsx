@@ -26,18 +26,23 @@ export default function QuantPage() {
   const domains = [...new Set(QUANT_CONTRIBUTIONS.map((c) => c.domain))]
 
   const quantRepoStats = snapshot.repos
-    .filter((r) =>
-      [
-        "c9s/bbgo",
-        "thrasher-corp/gocryptotrader",
-        "alpacahq/alpaca-py",
-        "alpacahq/alpaca-trade-api-js",
-        "lifinance/sdk",
-        "cowprotocol/services",
-        "QuantConnect/Lean",
-      ].includes(r.repo)
+    .filter(
+      (r) =>
+        r.mergedCount > 0 &&
+        [
+          "c9s/bbgo",
+          "thrasher-corp/gocryptotrader",
+          "alpacahq/alpaca-py",
+          "alpacahq/alpaca-trade-api-js",
+          "cowprotocol/services",
+          "QuantConnect/Lean",
+        ].includes(r.repo)
     )
     .sort((a, b) => b.mergedCount - a.mergedCount)
+
+  const openOnlyQuantRepos = snapshot.repos.filter(
+    (r) => r.mergedCount === 0 && r.openCount > 0 && r.repo === "lifinance/sdk"
+  )
 
   return (
     <div className="mx-auto md:max-w-3xl">
@@ -60,7 +65,7 @@ export default function QuantPage() {
           </p>
         </div>
 
-        <div className="screen-line-top grid grid-cols-1 gap-px bg-line sm:grid-cols-2 md:grid-cols-3">
+        <div className="screen-line-top grid grid-cols-1 gap-px bg-line sm:grid-cols-2">
           {quantRepoStats.map((repo) => (
             <a
               key={repo.repo}
@@ -72,7 +77,7 @@ export default function QuantPage() {
               <div className="flex items-center justify-between gap-2">
                 <div className="flex min-w-0 items-center gap-2">
                   <RepoAvatar org={repo.org} size={20} />
-                  <span className="truncate font-mono text-xs font-medium text-foreground">
+                  <span className="font-mono text-xs font-medium text-foreground">
                     {repo.repo}
                   </span>
                 </div>
@@ -93,6 +98,26 @@ export default function QuantPage() {
             </a>
           ))}
         </div>
+        {openOnlyQuantRepos.length > 0 && (
+          <div className="screen-line-top flex flex-wrap items-center gap-2 px-4 py-2.5 font-mono text-xs text-muted-foreground">
+            <span>Open / In Progress:</span>
+            {openOnlyQuantRepos.map((repo) => (
+              <a
+                key={repo.repo}
+                href={repo.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="link-underline inline-flex items-center gap-1.5 text-foreground"
+              >
+                <RepoAvatar org={repo.org} size={16} />
+                <span>{repo.repo}</span>
+                <span className="text-[#1a7f37] dark:text-[#56d364]">
+                  ({repo.openCount} open)
+                </span>
+              </a>
+            ))}
+          </div>
+        )}
       </SectionPanel>
 
       <StripeDivider />

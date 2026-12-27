@@ -24,7 +24,7 @@ export function SiteHeader() {
   }
 
   return (
-    <header className="sticky top-0 z-50 h-(--header-height) max-w-screen bg-background/95 backdrop-blur-sm px-2 pt-1">
+    <header className="sticky top-0 z-50 h-(--header-height) max-w-screen bg-background px-2 pt-1">
       <div className="screen-line-top screen-line-bottom mx-auto flex h-full items-center gap-2 border-x border-x-line pr-2 pl-4 sm:gap-4 md:max-w-3xl">
         <Link
           href="/"

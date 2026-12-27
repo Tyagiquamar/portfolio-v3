@@ -33,13 +33,22 @@ export function ExperienceTimeline({ entries }: { entries: ExperienceEntry[] }) 
             >
               <div className="flex min-w-0 items-start gap-3">
                 {entry.logo ? (
-                  <img
-                    src={entry.logo}
-                    alt={`${entry.organization} logo`}
-                    width={36}
-                    height={36}
-                    className="mt-0.5 size-9 shrink-0 rounded-sm border border-line bg-background object-contain p-0.5"
-                  />
+                  <div className="mt-0.5 flex size-9 shrink-0 items-center justify-center overflow-hidden rounded-sm border border-line bg-white">
+                    <img
+                      src={entry.logo}
+                      alt={`${entry.organization} logo`}
+                      width={36}
+                      height={36}
+                      className={cn(
+                        "size-full",
+                        entry.id === "zomato"
+                          ? "object-cover scale-110"
+                          : entry.id === "itjobs"
+                            ? "object-contain p-0.5 contrast-125"
+                            : "object-contain p-0.5"
+                      )}
+                    />
+                  </div>
                 ) : (
                   <div className="mt-0.5 flex size-9 shrink-0 items-center justify-center rounded-sm border border-line bg-muted font-mono text-xs font-medium text-foreground">
                     {entry.organization.slice(0, 2).toUpperCase()}

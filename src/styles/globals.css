@@ -702,36 +702,36 @@
   @apply text-xs text-muted-foreground/80 opacity-100;
 }
 
-/* Dranzer-inspired ambient phoenix (silent, non-interactive, desktop-only) */
+/* Ambient monochrome phoenix (silent, non-interactive) */
 @keyframes phoenix-breathe {
   0%,
   100% {
     transform: translateY(0px) scale(1, 1) rotate(0deg);
-    filter: drop-shadow(0 0 12px rgba(220, 38, 38, 0.22));
+    filter: drop-shadow(0 0 8px rgba(161, 161, 170, 0.14));
   }
   25% {
-    transform: translateY(-4px) scale(1.018, 0.992) rotate(-0.6deg);
-    filter: drop-shadow(0 0 18px rgba(239, 68, 68, 0.34));
+    transform: translateY(-3px) scale(1.012, 0.996) rotate(-0.4deg);
+    filter: drop-shadow(0 0 12px rgba(161, 161, 170, 0.2));
   }
   50% {
-    transform: translateY(-7px) scale(1.028, 1.012) rotate(0.4deg);
-    filter: drop-shadow(0 0 24px rgba(245, 158, 11, 0.28));
+    transform: translateY(-5px) scale(1.018, 1.008) rotate(0.3deg);
+    filter: drop-shadow(0 0 14px rgba(212, 212, 216, 0.22));
   }
   75% {
-    transform: translateY(-3px) scale(1.012, 1.005) rotate(-0.3deg);
-    filter: drop-shadow(0 0 16px rgba(220, 38, 38, 0.28));
+    transform: translateY(-2px) scale(1.008, 1.002) rotate(-0.2deg);
+    filter: drop-shadow(0 0 10px rgba(161, 161, 170, 0.16));
   }
 }
 
 @keyframes phoenix-aura-pulse {
   0%,
   100% {
-    opacity: 0.22;
-    transform: scale(0.94);
+    opacity: 0.14;
+    transform: scale(0.95);
   }
   50% {
-    opacity: 0.42;
-    transform: scale(1.06);
+    opacity: 0.26;
+    transform: scale(1.04);
   }
 }
 
@@ -779,8 +779,8 @@
 .phoenix-aura {
   background: radial-gradient(
     circle,
-    rgba(220, 38, 38, 0.35) 0%,
-    rgba(245, 158, 11, 0.16) 45%,
+    rgba(161, 161, 170, 0.22) 0%,
+    rgba(113, 113, 122, 0.08) 45%,
     transparent 72%
   );
   filter: blur(18px);
@@ -794,7 +794,7 @@
 
 .phoenix-feather {
   position: absolute;
-  filter: drop-shadow(0 0 5px rgba(239, 68, 68, 0.55));
+  filter: drop-shadow(0 0 4px rgba(161, 161, 170, 0.35));
   animation: phoenix-feather-drift 9.5s ease-in-out infinite;
   will-change: transform, opacity;
 }

@@ -41,7 +41,7 @@ export function RepoAvatar({
       onError={() => setFailed(true)}
       style={{ width: size, height: size }}
       className={cn(
-        "shrink-0 rounded-sm border border-line bg-background object-cover",
+        "shrink-0 rounded-sm border border-line bg-white/95 object-contain p-0.5 dark:bg-zinc-100",
         className
       )}
     />

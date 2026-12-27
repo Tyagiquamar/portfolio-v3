@@ -113,10 +113,10 @@ export const EXPERIENCE_ENTRIES: ExperienceEntry[] = [
     summary:
       "Engineered latency-sensitive production backend services for customer-experience and support workflows in Go and gRPC.",
     achievements: [
-      "Improved p90 latency by approximately 5x on relevant customer support API paths.",
-      "Automated ticket-processing workflows, reducing manual operations by approximately 80%.",
-      "Reduced overall support workload by approximately 35% through backend workflow automation.",
-      "Optimized live-status API initialization, reducing redundant initializations by approximately 60%.",
+      "Cut p90 latency by ~5x on key customer support API paths.",
+      "Automated ticket-processing workflows, eliminating ~80% of manual operations.",
+      "Reduced overall support workload by ~35% through backend automation.",
+      "Optimized live-status API initialization, eliminating ~60% of redundant initializations.",
       "Maintained reliable MySQL- and MongoDB-backed services instrumented with Grafana, Datadog, and OpenTelemetry.",
     ],
     tech: [

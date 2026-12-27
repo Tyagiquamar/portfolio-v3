@@ -233,7 +233,65 @@ function classifyRepo(fullName, title = "", description = "") {
       return rule.category
     }
   }
-  return "Other engineering"
+  const dbStorage = [
+    "spacetimedb",
+    "open-glean",
+    "reductstore",
+    "hypercore",
+    "bitkit-core",
+    "storage",
+    "cache",
+    "store",
+  ]
+  const webRuntime = [
+    "vikunja",
+    "logto",
+    "ratelimit",
+    "tinacms",
+    "appflowy",
+    "openstatus",
+    "nhost",
+    "openmeter",
+    "outpost",
+    "kargo",
+    "nautobot",
+    "workers",
+    "rotki",
+    "allpay",
+    "clawrouter",
+    "auth",
+    "cms",
+    "api",
+    "dashboard",
+    "web",
+  ]
+  const toolingCli = [
+    "fmtlib/",
+    "cxxopts",
+    "spirv",
+    "xtensor",
+    "pocoproject/",
+    "date",
+    "geos",
+    "mega",
+    "zstd",
+    "tesseract",
+    "tarit",
+    "bagel",
+    "typemove",
+    "arkade-regtest",
+    "elevenlabs",
+    "cli",
+    "sdk",
+    "parser",
+    "codec",
+  ]
+  if (dbStorage.some((k) => haystack.includes(k))) return "Databases & Storage"
+  if (webRuntime.some((k) => haystack.includes(k)))
+    return "Web & Runtime Infrastructure"
+  if (toolingCli.some((k) => haystack.includes(k)))
+    return "Developer Tooling & CLI"
+  return "Other"
 }
 
 function repoFromUrl(repositoryUrl) {

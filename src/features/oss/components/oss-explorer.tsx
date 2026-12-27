@@ -145,7 +145,7 @@ export function OssExplorer({ snapshot }: { snapshot: GitHubSnapshot }) {
           </div>
         </div>
 
-        <div className="flex flex-wrap items-center gap-2 font-mono text-xs">
+        <div className="grid grid-cols-1 gap-2 font-mono text-xs sm:grid-cols-2 lg:grid-cols-4">
           <select
             aria-label="Filter by status"
             value={status}
@@ -153,7 +153,7 @@ export function OssExplorer({ snapshot }: { snapshot: GitHubSnapshot }) {
               setStatus(e.target.value as "all" | "merged" | "open")
               setVisibleCount(PAGE_SIZE)
             }}
-            className="h-7 rounded-sm border border-line bg-background px-2 text-foreground focus:outline-none"
+            className="h-8 w-full min-w-0 truncate rounded-sm border border-line bg-background px-2 text-foreground focus:outline-none"
           >
             <option value="merged">Status: Merged</option>
             <option value="open">Status: Open</option>
@@ -167,7 +167,7 @@ export function OssExplorer({ snapshot }: { snapshot: GitHubSnapshot }) {
               setCategory(e.target.value)
               setVisibleCount(PAGE_SIZE)
             }}
-            className="h-7 rounded-sm border border-line bg-background px-2 text-foreground focus:outline-none"
+            className="h-8 w-full min-w-0 truncate rounded-sm border border-line bg-background px-2 text-foreground focus:outline-none"
           >
             <option value="all">Category: All</option>
             {categories.map((c) => (
@@ -184,7 +184,7 @@ export function OssExplorer({ snapshot }: { snapshot: GitHubSnapshot }) {
               setLanguage(e.target.value)
               setVisibleCount(PAGE_SIZE)
             }}
-            className="h-7 rounded-sm border border-line bg-background px-2 text-foreground focus:outline-none"
+            className="h-8 w-full min-w-0 truncate rounded-sm border border-line bg-background px-2 text-foreground focus:outline-none"
           >
             <option value="all">Language: All</option>
             {languages.map((l) => (
@@ -198,7 +198,7 @@ export function OssExplorer({ snapshot }: { snapshot: GitHubSnapshot }) {
             aria-label="Sort results"
             value={sort}
             onChange={(e) => setSort(e.target.value as "date" | "count")}
-            className="h-7 rounded-sm border border-line bg-background px-2 text-foreground focus:outline-none"
+            className="h-8 w-full min-w-0 truncate rounded-sm border border-line bg-background px-2 text-foreground focus:outline-none"
           >
             <option value="date">Sort: Most recent</option>
             <option value="count">Sort: Contribution count</option>

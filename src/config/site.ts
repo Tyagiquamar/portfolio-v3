@@ -48,7 +48,6 @@ export const MAIN_NAV: NavItem<string>[] = [
   { title: "OSS", href: "/oss" },
   { title: "Quant", href: "/quant" },
   { title: "Projects", href: "/projects" },
-  { title: "Blog", href: "/blog" },
   { title: "Uses", href: "/uses" },
   { title: "Resume", href: "/resume" },
 ]

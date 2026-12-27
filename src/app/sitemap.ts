@@ -1,7 +1,6 @@
 import type { MetadataRoute } from "next"
 
 import { SITE_INFO } from "@/config/site"
-import { getAllBlogPosts } from "@/features/blog/lib/posts"
 import { PORTFOLIO_PROJECTS } from "@/features/portfolio/data/projects-v3"
 
 export const dynamic = "force-static"
@@ -14,7 +13,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/oss",
     "/quant",
     "/projects",
-    "/blog",
     "/uses",
     "/resume",
     "/contact",
@@ -28,10 +26,5 @@ export default function sitemap(): MetadataRoute.Sitemap {
     lastModified: now,
   }))
 
-  const blogRoutes = getAllBlogPosts({ includeDrafts: false }).map((post) => ({
-    url: `${SITE_INFO.url}/blog/${post.slug}`,
-    lastModified: new Date(post.date).toISOString(),
-  }))
-
-  return [...staticRoutes, ...projectRoutes, ...blogRoutes]
+  return [...staticRoutes, ...projectRoutes]
 }

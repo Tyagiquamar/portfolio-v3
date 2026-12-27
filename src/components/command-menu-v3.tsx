@@ -17,7 +17,6 @@ import {
   Terminal,
   TrendingUp,
   Wrench,
-  BookOpen,
 } from "lucide-react"
 import { useTheme } from "next-themes"
 
@@ -101,7 +100,7 @@ export function CommandMenuV3() {
 
       <CommandDialog open={open} onOpenChange={setOpen}>
         <CommandInput placeholder="Type a command or search pages..." />
-        <CommandList>
+        <CommandList className="max-h-[min(70vh,28rem)] pb-2">
           <CommandEmpty>No results found.</CommandEmpty>
 
           <CommandGroup heading="Navigation">
@@ -124,11 +123,6 @@ export function CommandMenuV3() {
               <Code2 className="mr-2 size-4" />
               <span>Projects &amp; Case Studies</span>
               <CommandShortcut>G P</CommandShortcut>
-            </CommandItem>
-            <CommandItem onSelect={() => navigate("/blog")}>
-              <BookOpen className="mr-2 size-4" />
-              <span>Technical Writing</span>
-              <CommandShortcut>G B</CommandShortcut>
             </CommandItem>
             <CommandItem onSelect={() => navigate("/uses")}>
               <Wrench className="mr-2 size-4" />
