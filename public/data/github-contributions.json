@@ -1,15 +1,15 @@
 {
   "username": "Tyagiquamar",
-  "generatedAt": "2026-12-30T11:30:20.833Z",
+  "generatedAt": "2026-12-31T11:53:34.533Z",
   "source": "github-rest-graphql-api",
   "totals": {
-    "mergedAllPublic": 483,
-    "mergedExternal": 479,
+    "mergedAllPublic": 491,
+    "mergedExternal": 487,
     "openExternal": 299,
-    "closedUnmergedAllPublic": 459,
-    "uniqueMergedRepos": 179,
-    "uniqueOrgs": 160,
-    "quantAndDefiMerged": 90
+    "closedUnmergedAllPublic": 460,
+    "uniqueMergedRepos": 180,
+    "uniqueOrgs": 161,
+    "quantAndDefiMerged": 91
   },
   "categories": [
     {
@@ -21,12 +21,12 @@
       "count": 54
     },
     {
-      "name": "Developer tooling",
-      "count": 43
+      "name": "AI and observability",
+      "count": 48
     },
     {
-      "name": "AI and observability",
-      "count": 42
+      "name": "Developer tooling",
+      "count": 43
     },
     {
       "name": "Exchange and brokerage infrastructure",
@@ -37,19 +37,19 @@
       "count": 39
     },
     {
+      "name": "DeFi and blockchain",
+      "count": 29
+    },
+    {
       "name": "Developer Tooling & CLI",
       "count": 29
     },
     {
-      "name": "DeFi and blockchain",
-      "count": 28
+      "name": "Cloud-native infrastructure",
+      "count": 27
     },
     {
       "name": "Other",
-      "count": 26
-    },
-    {
-      "name": "Cloud-native infrastructure",
       "count": 26
     },
     {
@@ -72,7 +72,7 @@
     },
     {
       "name": "TypeScript",
-      "count": 102
+      "count": 107
     },
     {
       "name": "Rust",
@@ -84,7 +84,7 @@
     },
     {
       "name": "Python",
-      "count": 37
+      "count": 40
     },
     {
       "name": "C",
@@ -105,7 +105,7 @@
       "org": "seaweedfs",
       "language": "Go",
       "description": "SeaweedFS is a distributed storage system for object storage (S3), file systems, Iceberg table buckets, and Lance vector buckets, designed to handle billions of files with O(1) disk access and effortless horizontal scaling.",
-      "stars": 36848,
+      "stars": 36865,
       "category": "Distributed systems",
       "mergedCount": 27,
       "openCount": 1,
@@ -120,8 +120,8 @@
       "stars": 2049,
       "category": "Databases",
       "mergedCount": 22,
-      "openCount": 0,
-      "latestAt": "2026-11-18T17:05:09Z",
+      "openCount": 1,
+      "latestAt": "2026-12-30T22:30:17Z",
       "url": "https://github.com/LadybugDB/ladybug"
     },
     {
@@ -141,11 +141,11 @@
       "org": "thrasher-corp",
       "language": "Go",
       "description": "A cryptocurrency trading bot and framework supporting multiple exchanges written in Golang.",
-      "stars": 3471,
+      "stars": 3472,
       "category": "Exchange and brokerage infrastructure",
       "mergedCount": 14,
       "openCount": 3,
-      "latestAt": "2026-12-30T10:13:48Z",
+      "latestAt": "2026-12-31T00:01:36Z",
       "url": "https://github.com/thrasher-corp/gocryptotrader"
     },
     {
@@ -165,11 +165,11 @@
       "org": "BlockRunAI",
       "language": "TypeScript",
       "description": "The agent-native LLM router for autonomous agents. Every frontier model behind one wallet, <1ms local routing, USDC payments on Base & Solana via x402.",
-      "stars": 6682,
+      "stars": 6683,
       "category": "DeFi and blockchain",
-      "mergedCount": 12,
+      "mergedCount": 13,
       "openCount": 0,
-      "latestAt": "2026-12-04T01:56:27Z",
+      "latestAt": "2026-12-30T22:42:41Z",
       "url": "https://github.com/BlockRunAI/ClawRouter"
     },
     {
@@ -177,7 +177,7 @@
       "org": "HelixDB",
       "language": "Rust",
       "description": "HelixDB is an OLTP graph database with native vector and full-text search built in Rust on Object Storage.",
-      "stars": 6416,
+      "stars": 6420,
       "category": "Databases",
       "mergedCount": 8,
       "openCount": 0,
@@ -201,7 +201,7 @@
       "org": "clockworklabs",
       "language": "Rust",
       "description": "Development at the speed of light",
-      "stars": 25636,
+      "stars": 25633,
       "category": "Databases & Storage",
       "mergedCount": 7,
       "openCount": 2,
@@ -213,7 +213,7 @@
       "org": "titon",
       "language": "Rust",
       "description": "A build system and monorepo management tool for the web ecosystem, written in Rust.",
-      "stars": 4256,
+      "stars": 4257,
       "category": "Developer tooling",
       "mergedCount": 7,
       "openCount": 0,
@@ -225,11 +225,11 @@
       "org": "svix",
       "language": "Rust",
       "description": "The open source and enterprise-ready webhooks service 🦀",
-      "stars": 3544,
+      "stars": 3545,
       "category": "Distributed systems",
       "mergedCount": 7,
-      "openCount": 1,
-      "latestAt": "2026-12-04T20:24:16Z",
+      "openCount": 2,
+      "latestAt": "2026-12-30T16:17:22Z",
       "url": "https://github.com/svix/svix-webhooks"
     },
     {
@@ -240,8 +240,8 @@
       "stars": 350,
       "category": "Databases",
       "mergedCount": 7,
-      "openCount": 0,
-      "latestAt": "2026-11-27T06:11:12Z",
+      "openCount": 1,
+      "latestAt": "2026-12-30T17:16:33Z",
       "url": "https://github.com/qdrant/go-client"
     },
     {
@@ -252,8 +252,8 @@
       "stars": 171,
       "category": "Cloud-native infrastructure",
       "mergedCount": 7,
-      "openCount": 0,
-      "latestAt": "2026-12-02T15:02:33Z",
+      "openCount": 1,
+      "latestAt": "2026-12-31T10:35:18Z",
       "url": "https://github.com/fastly/cli"
     },
     {
@@ -261,7 +261,7 @@
       "org": "fosrl",
       "language": "TypeScript",
       "description": "Open-source reverse proxy and VPN replacement built on WireGuard®. Identity-aware, zero-trust access to private apps, servers, and AI models from anywhere, without opening ports.",
-      "stars": 24451,
+      "stars": 24478,
       "category": "Cloud-native infrastructure",
       "mergedCount": 6,
       "openCount": 1,
@@ -297,11 +297,11 @@
       "org": "GreptimeTeam",
       "language": "Rust",
       "description": "The open-source observability database. One columnar engine for metrics, logs, and traces, on object storage.",
-      "stars": 6935,
+      "stars": 6937,
       "category": "Databases",
       "mergedCount": 5,
-      "openCount": 1,
-      "latestAt": "2026-12-30T10:20:39Z",
+      "openCount": 2,
+      "latestAt": "2026-12-30T21:55:33Z",
       "url": "https://github.com/GreptimeTeam/greptimedb"
     },
     {
@@ -309,12 +309,24 @@
       "org": "go-vikunja",
       "language": "Go",
       "description": "The task manager you actually own.",
-      "stars": 6510,
+      "stars": 6518,
       "category": "Web & Runtime Infrastructure",
       "mergedCount": 5,
       "openCount": 1,
       "latestAt": "2026-12-02T00:35:03Z",
       "url": "https://github.com/go-vikunja/vikunja"
+    },
+    {
+      "repo": "komodorio/helm-dashboard",
+      "org": "komodorio",
+      "language": "TypeScript",
+      "description": "The missing UI for Helm - visualize your releases",
+      "stars": 5881,
+      "category": "Cloud-native infrastructure",
+      "mergedCount": 5,
+      "openCount": 0,
+      "latestAt": "2026-12-30T23:10:33Z",
+      "url": "https://github.com/komodorio/helm-dashboard"
     },
     {
       "repo": "nanomsg/nng",
@@ -337,7 +349,7 @@
       "category": "Web & Runtime Infrastructure",
       "mergedCount": 5,
       "openCount": 1,
-      "latestAt": "2026-12-30T10:13:06Z",
+      "latestAt": "2026-12-31T09:43:03Z",
       "url": "https://github.com/rotki/rotki"
     },
     {
@@ -357,7 +369,7 @@
       "org": "openlit",
       "language": "TypeScript",
       "description": "Open-source intelligence layer for AI ROI: OpenTelemetry-native AI agent & LLM observability with evals, guardrails, prompt management, cost & GPU monitoring. Self-host free.",
-      "stars": 3191,
+      "stars": 3192,
       "category": "AI and observability",
       "mergedCount": 5,
       "openCount": 2,
@@ -369,7 +381,7 @@
       "org": "kubeshop",
       "language": "Go",
       "description": "☸️ The Testing Platform for the agentic SDLC",
-      "stars": 1697,
+      "stars": 1698,
       "category": "AI and observability",
       "mergedCount": 5,
       "openCount": 0,
@@ -393,11 +405,11 @@
       "org": "logto-io",
       "language": "TypeScript",
       "description": "🧑‍🚀 Authentication and authorization infrastructure for SaaS and AI apps, built on OIDC and OAuth 2.1 with multi-tenancy, SSO, and RBAC.",
-      "stars": 15102,
+      "stars": 15107,
       "category": "Web & Runtime Infrastructure",
       "mergedCount": 4,
-      "openCount": 0,
-      "latestAt": "2026-12-10T04:36:13Z",
+      "openCount": 1,
+      "latestAt": "2026-12-31T09:57:07Z",
       "url": "https://github.com/logto-io/logto"
     },
     {
@@ -405,7 +417,7 @@
       "org": "tinacms",
       "language": "TypeScript",
       "description": "TinaCMS is the leading open-source headless CMS that supports Markdown and Visual Editing. Your content is stored in your own GitHub repo 🦙 ❤️",
-      "stars": 13916,
+      "stars": 13918,
       "category": "Databases & Storage",
       "mergedCount": 4,
       "openCount": 3,
@@ -417,24 +429,12 @@
       "org": "ClickHouse",
       "language": "TypeScript",
       "description": "Resolve production issues, fast. An open source observability platform unifying session replays, logs, metrics, traces and errors powered by ClickHouse and OpenTelemetry.",
-      "stars": 10197,
+      "stars": 10201,
       "category": "Databases",
       "mergedCount": 4,
       "openCount": 3,
       "latestAt": "2026-12-17T03:45:13Z",
       "url": "https://github.com/ClickHouse/ClickStack"
-    },
-    {
-      "repo": "komodorio/helm-dashboard",
-      "org": "komodorio",
-      "language": "TypeScript",
-      "description": "The missing UI for Helm - visualize your releases",
-      "stars": 5878,
-      "category": "Cloud-native infrastructure",
-      "mergedCount": 4,
-      "openCount": 0,
-      "latestAt": "2026-11-21T09:46:05Z",
-      "url": "https://github.com/komodorio/helm-dashboard"
     },
     {
       "repo": "rilldata/rill",
@@ -453,7 +453,7 @@
       "org": "feldera",
       "language": "Rust",
       "description": "The Feldera Incremental Computation Engine",
-      "stars": 2225,
+      "stars": 2227,
       "category": "Distributed systems",
       "mergedCount": 4,
       "openCount": 2,
@@ -477,7 +477,7 @@
       "org": "dbos-inc",
       "language": "TypeScript",
       "description": "Database-Backed Durable TypeScript Workflows",
-      "stars": 1489,
+      "stars": 1490,
       "category": "Databases",
       "mergedCount": 4,
       "openCount": 4,
@@ -521,6 +521,18 @@
       "url": "https://github.com/spacelift-io/terraform-provider-spacelift"
     },
     {
+      "repo": "BlockRunAI/blockrun-llm-ts",
+      "org": "BlockRunAI",
+      "language": "TypeScript",
+      "description": "TypeScript SDK for BlockRun — every frontier model behind one OpenAI-compatible client. Pay with a BlockRun API key or per-call in USDC. Smart routing picks the cheapest capable model. Zero rate limits.",
+      "stars": 3,
+      "category": "AI and observability",
+      "mergedCount": 4,
+      "openCount": 1,
+      "latestAt": "2026-12-30T22:36:00Z",
+      "url": "https://github.com/BlockRunAI/blockrun-llm-ts"
+    },
+    {
       "repo": "gopal172002/AllPay-Dashboard",
       "org": "gopal172002",
       "language": "TypeScript",
@@ -537,7 +549,7 @@
       "org": "gabime",
       "language": "C++",
       "description": "Fast C++ logging library.",
-      "stars": 29955,
+      "stars": 29959,
       "category": "Backend frameworks",
       "mergedCount": 3,
       "openCount": 0,
@@ -549,7 +561,7 @@
       "org": "tursodatabase",
       "language": "Rust",
       "description": "A SQL database in Rust: SQLite-compatible, now also speaking Postgres (experimental). The LLVM of databases.",
-      "stars": 25745,
+      "stars": 25756,
       "category": "Databases",
       "mergedCount": 3,
       "openCount": 0,
@@ -561,7 +573,7 @@
       "org": "Effect-TS",
       "language": "TypeScript",
       "description": "Production-ready TypeScript for the AI era.",
-      "stars": 18093,
+      "stars": 18109,
       "category": "Other",
       "mergedCount": 3,
       "openCount": 0,
@@ -573,7 +585,7 @@
       "org": "openstatusHQ",
       "language": "TypeScript",
       "description": "Open-source status page, incident response and uptime monitoring",
-      "stars": 9335,
+      "stars": 9338,
       "category": "Web & Runtime Infrastructure",
       "mergedCount": 3,
       "openCount": 4,
@@ -585,7 +597,7 @@
       "org": "vendurehq",
       "language": "TypeScript",
       "description": "Open-source headless commerce platform built with TypeScript, NestJS, React, and GraphQL",
-      "stars": 8673,
+      "stars": 8674,
       "category": "Backend frameworks",
       "mergedCount": 3,
       "openCount": 3,
@@ -597,7 +609,7 @@
       "org": "Altinity",
       "language": "Go",
       "description": "Altinity Kubernetes Operator for ClickHouse creates, configures and manages ClickHouse® clusters running on Kubernetes",
-      "stars": 2592,
+      "stars": 2593,
       "category": "Databases",
       "mergedCount": 3,
       "openCount": 3,
@@ -609,7 +621,7 @@
       "org": "railwayapp",
       "language": "Go",
       "description": "Zero-config application builder that automatically analyzes and turns your code into an image",
-      "stars": 1317,
+      "stars": 1318,
       "category": "Developer tooling",
       "mergedCount": 3,
       "openCount": 5,
@@ -665,6 +677,18 @@
       "url": "https://github.com/shubham7668/hacktober"
     },
     {
+      "repo": "EvAlssment/boxxkite",
+      "org": "EvAlssment",
+      "language": "Python",
+      "description": "Self-hostable sandbox for agent code execution — SandboxManager, control-plane, 4 SDKs, MCP server, running inside real Kubernetes pod isolation",
+      "stars": 22,
+      "category": "AI and observability",
+      "mergedCount": 3,
+      "openCount": 0,
+      "latestAt": "2026-12-31T09:47:18Z",
+      "url": "https://github.com/EvAlssment/boxxkite"
+    },
+    {
       "repo": "ArkLabsHQ/arkade-regtest",
       "org": "ArkLabsHQ",
       "language": "JavaScript",
@@ -693,7 +717,7 @@
       "org": "ClickHouse",
       "language": "C++",
       "description": "ClickHouse® is a real-time analytics database management system",
-      "stars": 51825,
+      "stars": 51847,
       "category": "Databases",
       "mergedCount": 2,
       "openCount": 0,
@@ -705,7 +729,7 @@
       "org": "dragonflydb",
       "language": "C++",
       "description": "A modern replacement for Redis and Memcached",
-      "stars": 32089,
+      "stars": 32092,
       "category": "Databases",
       "mergedCount": 2,
       "openCount": 3,
@@ -717,7 +741,7 @@
       "org": "meta",
       "language": "C",
       "description": "Zstandard - Fast real-time compression algorithm",
-      "stars": 28601,
+      "stars": 28604,
       "category": "Developer tooling",
       "mergedCount": 2,
       "openCount": 1,
@@ -729,11 +753,11 @@
       "org": "goauthentik",
       "language": "Python",
       "description": "The authentication glue you need.",
-      "stars": 26848,
+      "stars": 26858,
       "category": "DeFi and blockchain",
       "mergedCount": 2,
       "openCount": 2,
-      "latestAt": "2026-12-29T18:10:06Z",
+      "latestAt": "2026-12-30T16:45:18Z",
       "url": "https://github.com/goauthentik/authentik"
     },
     {
@@ -741,7 +765,7 @@
       "org": "fmtlib",
       "language": "C++",
       "description": "A modern formatting library",
-      "stars": 26042,
+      "stars": 26043,
       "category": "Developer Tooling & CLI",
       "mergedCount": 2,
       "openCount": 0,
@@ -753,7 +777,7 @@
       "org": "fastfetch-cli",
       "language": "C",
       "description": "A maintained, feature-rich and performance oriented, neofetch like system information tool.",
-      "stars": 25775,
+      "stars": 25783,
       "category": "Developer tooling",
       "mergedCount": 2,
       "openCount": 1,
@@ -765,11 +789,11 @@
       "org": "PrefectHQ",
       "language": "Python",
       "description": "Prefect is a workflow orchestration framework for building resilient data pipelines in Python.",
-      "stars": 24405,
+      "stars": 24415,
       "category": "AI and observability",
       "mergedCount": 2,
       "openCount": 1,
-      "latestAt": "2026-12-16T14:58:03Z",
+      "latestAt": "2026-12-31T06:42:09Z",
       "url": "https://github.com/PrefectHQ/prefect"
     },
     {
@@ -777,7 +801,7 @@
       "org": "openobserve",
       "language": "TypeScript",
       "description": "Open source observability platform for logs, metrics, traces, RUM (web, android, ios), Session replay, pipelines, SLO and LLM observability. A sophisticated, simple and highly performant alternative to Datadog, Splunk, and Elasticsearch with 140x lower storage costs and single binary deployment.",
-      "stars": 23554,
+      "stars": 23567,
       "category": "AI and observability",
       "mergedCount": 2,
       "openCount": 0,
@@ -793,7 +817,7 @@
       "category": "Databases",
       "mergedCount": 2,
       "openCount": 1,
-      "latestAt": "2026-12-30T05:08:46Z",
+      "latestAt": "2026-12-31T11:22:54Z",
       "url": "https://github.com/gofr-dev/gofr"
     },
     {
@@ -801,7 +825,7 @@
       "org": "lancedb",
       "language": "Rust",
       "description": "Developer-friendly OSS embedded retrieval library for multimodal AI. Search More; Manage Less.",
-      "stars": 12172,
+      "stars": 12178,
       "category": "Databases",
       "mergedCount": 2,
       "openCount": 1,
@@ -813,7 +837,7 @@
       "org": "tobymao",
       "language": "Python",
       "description": "Python SQL Parser and Transpiler",
-      "stars": 9915,
+      "stars": 9920,
       "category": "Databases",
       "mergedCount": 2,
       "openCount": 0,
@@ -825,7 +849,7 @@
       "org": "paradedb",
       "language": "Rust",
       "description": "One Postgres for your application data, full-text search, vector retrieval, and aggregations. Home of the pg_search extension.",
-      "stars": 9645,
+      "stars": 9647,
       "category": "Databases",
       "mergedCount": 2,
       "openCount": 1,
@@ -849,7 +873,7 @@
       "org": "repowise-dev",
       "language": "Python",
       "description": "More than a code graph - an open source index that joins your code to its past bugs, related changes, team decisions and production errors. For Claude Code, Codex, Cursor and any MCP client. Runs locally.",
-      "stars": 8720,
+      "stars": 8726,
       "category": "AI and observability",
       "mergedCount": 2,
       "openCount": 0,
@@ -897,7 +921,7 @@
       "org": "TanStack",
       "language": "TypeScript",
       "description": "🤖 Type-safe, provider-agnostic TypeScript AI SDK for streaming chat, tool calling, agents, and multimodal apps across OpenAI, Anthropic, Gemini, React, Vue, Svelte, and Solid.",
-      "stars": 3457,
+      "stars": 3459,
       "category": "Distributed systems",
       "mergedCount": 2,
       "openCount": 0,
@@ -921,7 +945,7 @@
       "org": "bionic-gpt",
       "language": "Rust",
       "description": "Bionic is sovereign Agentic AI for the enterprise — Runs on-premise and can securely work with your sensitive data and systems.",
-      "stars": 2438,
+      "stars": 2440,
       "category": "AI and observability",
       "mergedCount": 2,
       "openCount": 0,
@@ -937,7 +961,7 @@
       "category": "Web & Runtime Infrastructure",
       "mergedCount": 2,
       "openCount": 2,
-      "latestAt": "2026-12-30T05:17:44Z",
+      "latestAt": "2026-12-30T15:35:49Z",
       "url": "https://github.com/nautobot/nautobot"
     },
     {
@@ -945,7 +969,7 @@
       "org": "KhronosGroup",
       "language": "C++",
       "description": "",
-      "stars": 1422,
+      "stars": 1423,
       "category": "Developer Tooling & CLI",
       "mergedCount": 2,
       "openCount": 1,
@@ -972,7 +996,7 @@
       "stars": 1298,
       "category": "Developer tooling",
       "mergedCount": 2,
-      "openCount": 3,
+      "openCount": 2,
       "latestAt": "2026-12-05T10:07:52Z",
       "url": "https://github.com/wundergraph/cosmo"
     },
@@ -981,7 +1005,7 @@
       "org": "temporalio",
       "language": "Go",
       "description": "Temporal Go SDK",
-      "stars": 1022,
+      "stars": 1023,
       "category": "Distributed systems",
       "mergedCount": 2,
       "openCount": 4,
@@ -1001,6 +1025,18 @@
       "url": "https://github.com/planetscale/cli"
     },
     {
+      "repo": "dreamshiftdev/dreamshift",
+      "org": "dreamshiftdev",
+      "language": "TypeScript",
+      "description": "Background AI agents with your tools, logins and connectors. They work until done and bring you only what needs you. Self-hosted, any model, web, desktop and phone apps.",
+      "stars": 594,
+      "category": "Backend frameworks",
+      "mergedCount": 2,
+      "openCount": 2,
+      "latestAt": "2026-12-30T16:12:49Z",
+      "url": "https://github.com/dreamshiftdev/dreamshift"
+    },
+    {
       "repo": "reductstore/reductstore",
       "org": "reductstore",
       "language": "Rust",
@@ -1013,23 +1049,11 @@
       "url": "https://github.com/reductstore/reductstore"
     },
     {
-      "repo": "dreamshiftdev/dreamshift",
-      "org": "dreamshiftdev",
-      "language": "TypeScript",
-      "description": "Background AI agents with your tools, logins and connectors. They work until done and bring you only what needs you. Self-hosted, any model, web, desktop and phone apps.",
-      "stars": 572,
-      "category": "Backend frameworks",
-      "mergedCount": 2,
-      "openCount": 0,
-      "latestAt": "2026-12-25T12:55:27Z",
-      "url": "https://github.com/dreamshiftdev/dreamshift"
-    },
-    {
       "repo": "elevenlabs/elevenlabs-js",
       "org": "elevenlabs",
       "language": "TypeScript",
       "description": "The official JavaScript (Node) library for the ElevenLabs API.",
-      "stars": 458,
+      "stars": 459,
       "category": "Web & Runtime Infrastructure",
       "mergedCount": 2,
       "openCount": 2,
@@ -1044,8 +1068,8 @@
       "stars": 213,
       "category": "Databases",
       "mergedCount": 2,
-      "openCount": 1,
-      "latestAt": "2026-11-19T10:48:35Z",
+      "openCount": 0,
+      "latestAt": "2026-10-27T18:48:27Z",
       "url": "https://github.com/amikos-tech/chroma-go"
     },
     {
@@ -1101,7 +1125,7 @@
       "org": "Posnic",
       "language": "JavaScript",
       "description": "Free offline-first open source POS and billing software for retail and restaurants. AGPL-3.0-only source; packages include separately licensed components.",
-      "stars": 69,
+      "stars": 71,
       "category": "Other",
       "mergedCount": 2,
       "openCount": 3,
@@ -1221,7 +1245,7 @@
       "org": "OpenHands",
       "language": "TypeScript",
       "description": "🙌 OpenHands: AI-Driven Development",
-      "stars": 96700,
+      "stars": 96756,
       "category": "AI and observability",
       "mergedCount": 1,
       "openCount": 2,
@@ -1233,7 +1257,7 @@
       "org": "makeplane",
       "language": "TypeScript",
       "description": "🔥🔥🔥 Open-source Jira, Linear, Monday, and ClickUp alternative. Plane is a modern project management platform to manage tasks, sprints, docs, and triage.",
-      "stars": 64836,
+      "stars": 64879,
       "category": "Backend frameworks",
       "mergedCount": 1,
       "openCount": 2,
@@ -1245,7 +1269,7 @@
       "org": "netbirdio",
       "language": "Go",
       "description": "NetBird securely connects people, machines and AI agents across any network with one identity-based Zero Trust platform. Powered by peer-to-peer WireGuard®",
-      "stars": 32358,
+      "stars": 32448,
       "category": "Cloud-native infrastructure",
       "mergedCount": 1,
       "openCount": 3,
@@ -1257,7 +1281,7 @@
       "org": "PipedreamHQ",
       "language": "JavaScript",
       "description": "Connect APIs, remarkably fast.  Free for developers.",
-      "stars": 11824,
+      "stars": 11828,
       "category": "Web & Runtime Infrastructure",
       "mergedCount": 1,
       "openCount": 2,
@@ -1269,7 +1293,7 @@
       "org": "distribution",
       "language": "Go",
       "description": "The toolkit to pack, ship, store, and deliver container content",
-      "stars": 10749,
+      "stars": 10751,
       "category": "Cloud-native infrastructure",
       "mergedCount": 1,
       "openCount": 3,
@@ -1281,7 +1305,7 @@
       "org": "apache",
       "language": "Rust",
       "description": "Apache DataFusion SQL Query Engine",
-      "stars": 9857,
+      "stars": 9861,
       "category": "Databases",
       "mergedCount": 1,
       "openCount": 1,
@@ -1293,7 +1317,7 @@
       "org": "nhost",
       "language": "TypeScript",
       "description": "The Open Source Firebase Alternative with GraphQL.",
-      "stars": 9421,
+      "stars": 9423,
       "category": "Developer tooling",
       "mergedCount": 1,
       "openCount": 2,
@@ -1329,7 +1353,7 @@
       "org": "k0sproject",
       "language": "Go",
       "description": "k0s - The Zero Friction Kubernetes",
-      "stars": 6660,
+      "stars": 6662,
       "category": "Cloud-native infrastructure",
       "mergedCount": 1,
       "openCount": 1,
@@ -1353,7 +1377,7 @@
       "org": "frain-dev",
       "language": "Go",
       "description": "The Cloud Native Webhooks Gateway",
-      "stars": 2898,
+      "stars": 2899,
       "category": "Backend frameworks",
       "mergedCount": 1,
       "openCount": 3,
@@ -1365,7 +1389,7 @@
       "org": "stacklok",
       "language": "Go",
       "description": "ToolHive is an enterprise-grade platform for running and managing Model Context Protocol (MCP) servers.",
-      "stars": 2423,
+      "stars": 2429,
       "category": "AI and observability",
       "mergedCount": 1,
       "openCount": 2,
@@ -1377,7 +1401,7 @@
       "org": "open-mercato",
       "language": "TypeScript",
       "description": "The AI-Engineering Foundation Framework for business apps: open-source TypeScript, with multi-tenancy, RBAC, events and domain modules already decided as conventions and specs, so Cursor, Claude Code and Codex build features instead of re-deciding architecture. Start with 80% done.",
-      "stars": 2076,
+      "stars": 2081,
       "category": "Developer tooling",
       "mergedCount": 1,
       "openCount": 1,
@@ -1389,11 +1413,11 @@
       "org": "BetterDB-inc",
       "language": "TypeScript",
       "description": "The Valkey and Redis monitor that fixes what it finds. Detects the problem, proposes the fix, and runs it after you approve or on its own within limits you set. Then measures whether it helped. Self-hosted or cloud.",
-      "stars": 2010,
+      "stars": 2011,
       "category": "Databases",
       "mergedCount": 1,
       "openCount": 2,
-      "latestAt": "2026-12-30T10:10:28Z",
+      "latestAt": "2026-12-31T10:40:58Z",
       "url": "https://github.com/BetterDB-inc/monitor"
     },
     {
@@ -1401,7 +1425,7 @@
       "org": "phasehq",
       "language": "Python",
       "description": "Open-source secrets manager for AI agents and teams.",
-      "stars": 972,
+      "stars": 974,
       "category": "AI and observability",
       "mergedCount": 1,
       "openCount": 2,
@@ -1491,18 +1515,6 @@
       "openCount": 3,
       "latestAt": "2026-12-30T04:29:39Z",
       "url": "https://github.com/paritytech/polkadot-rest-api"
-    },
-    {
-      "repo": "BlockRunAI/blockrun-llm-ts",
-      "org": "BlockRunAI",
-      "language": "TypeScript",
-      "description": "TypeScript SDK for BlockRun — every frontier model behind one OpenAI-compatible client. Pay with a BlockRun API key or per-call in USDC. Smart routing picks the cheapest capable model. Zero rate limits.",
-      "stars": 3,
-      "category": "AI and observability",
-      "mergedCount": 1,
-      "openCount": 4,
-      "latestAt": "2026-12-24T11:56:21Z",
-      "url": "https://github.com/BlockRunAI/blockrun-llm-ts"
     },
     {
       "repo": "paritytech/parity-scale-codec",
@@ -2265,7 +2277,7 @@
       "org": "kyegomez",
       "language": "Python",
       "description": "The Enterprise-Grade Multi-Agent Orchestration Framework. Website: https://swarms.ai",
-      "stars": 7503,
+      "stars": 7508,
       "category": "AI and observability",
       "mergedCount": 0,
       "openCount": 3,
@@ -2277,7 +2289,7 @@
       "org": "inngest",
       "language": "Go",
       "description": "The leading workflow orchestration platform.  Run stateful step functions and AI workflows on serverless, servers, or the edge.",
-      "stars": 6172,
+      "stars": 6173,
       "category": "Distributed systems",
       "mergedCount": 0,
       "openCount": 3,
@@ -2321,18 +2333,6 @@
       "url": "https://github.com/pyth-network/pyth-crosschain"
     },
     {
-      "repo": "EvAlssment/boxxkite",
-      "org": "EvAlssment",
-      "language": "Python",
-      "description": "Self-hostable sandbox for agent code execution — SandboxManager, control-plane, 4 SDKs, MCP server, running inside real Kubernetes pod isolation",
-      "stars": 22,
-      "category": "AI and observability",
-      "mergedCount": 0,
-      "openCount": 3,
-      "latestAt": "2026-12-26T09:28:15Z",
-      "url": "https://github.com/EvAlssment/boxxkite"
-    },
-    {
       "repo": "ByteAsk/ByteAsk.nvim",
       "org": "ByteAsk",
       "language": "Lua",
@@ -2343,6 +2343,54 @@
       "openCount": 4,
       "latestAt": "2026-12-03T06:58:42Z",
       "url": "https://github.com/ByteAsk/ByteAsk.nvim"
+    },
+    {
+      "repo": "clidey/whodb",
+      "org": "clidey",
+      "language": "Unknown",
+      "description": "",
+      "stars": 0,
+      "category": "Developer tooling",
+      "mergedCount": 0,
+      "openCount": 1,
+      "latestAt": "2026-12-31T02:34:00Z",
+      "url": "https://github.com/clidey/whodb"
+    },
+    {
+      "repo": "calcom/cal.diy",
+      "org": "calcom",
+      "language": "Unknown",
+      "description": "",
+      "stars": 0,
+      "category": "Other",
+      "mergedCount": 0,
+      "openCount": 1,
+      "latestAt": "2026-12-31T00:20:24Z",
+      "url": "https://github.com/calcom/cal.diy"
+    },
+    {
+      "repo": "etcd-io/etcd",
+      "org": "etcd-io",
+      "language": "Unknown",
+      "description": "",
+      "stars": 0,
+      "category": "Distributed systems",
+      "mergedCount": 0,
+      "openCount": 1,
+      "latestAt": "2026-12-31T00:09:24Z",
+      "url": "https://github.com/etcd-io/etcd"
+    },
+    {
+      "repo": "uptrace/uptrace",
+      "org": "uptrace",
+      "language": "Unknown",
+      "description": "",
+      "stars": 0,
+      "category": "AI and observability",
+      "mergedCount": 0,
+      "openCount": 1,
+      "latestAt": "2026-12-30T11:43:56Z",
+      "url": "https://github.com/uptrace/uptrace"
     },
     {
       "repo": "superradcompany/microsandbox-mcp",
@@ -2427,18 +2475,6 @@
       "openCount": 1,
       "latestAt": "2026-12-29T09:51:00Z",
       "url": "https://github.com/VictoriaMetrics/VictoriaTraces"
-    },
-    {
-      "repo": "calcom/cal.diy",
-      "org": "calcom",
-      "language": "Unknown",
-      "description": "",
-      "stars": 0,
-      "category": "Other",
-      "mergedCount": 0,
-      "openCount": 1,
-      "latestAt": "2026-12-29T06:40:26Z",
-      "url": "https://github.com/calcom/cal.diy"
     },
     {
       "repo": "quickfix/quickfix",
@@ -3507,45 +3543,495 @@
       "openCount": 1,
       "latestAt": "2026-11-19T12:39:29Z",
       "url": "https://github.com/cyclops-ui/cyclops"
-    },
-    {
-      "repo": "lavanet/lava",
-      "org": "lavanet",
-      "language": "Unknown",
-      "description": "",
-      "stars": 0,
-      "category": "Other",
-      "mergedCount": 0,
-      "openCount": 1,
-      "latestAt": "2026-11-19T12:23:54Z",
-      "url": "https://github.com/lavanet/lava"
-    },
-    {
-      "repo": "drpcorg/nodecore",
-      "org": "drpcorg",
-      "language": "Unknown",
-      "description": "",
-      "stars": 0,
-      "category": "Web & Runtime Infrastructure",
-      "mergedCount": 0,
-      "openCount": 1,
-      "latestAt": "2026-11-19T12:16:49Z",
-      "url": "https://github.com/drpcorg/nodecore"
-    },
-    {
-      "repo": "bencherdev/bencher",
-      "org": "bencherdev",
-      "language": "Unknown",
-      "description": "",
-      "stars": 0,
-      "category": "Other",
-      "mergedCount": 0,
-      "openCount": 1,
-      "latestAt": "2026-11-19T12:16:14Z",
-      "url": "https://github.com/bencherdev/bencher"
     }
   ],
   "pullRequests": [
+    {
+      "id": 7377313418,
+      "number": 4983,
+      "title": "fix(service): redact query credentials in service address logs and metrics",
+      "repo": "gofr-dev/gofr",
+      "org": "gofr-dev",
+      "url": "https://github.com/gofr-dev/gofr/pull/4983",
+      "status": "open",
+      "createdAt": "2026-12-30T04:58:55Z",
+      "mergedAt": null,
+      "updatedAt": "2026-12-31T11:22:54Z",
+      "closedAt": null,
+      "draft": false,
+      "language": "Go",
+      "repoDescription": "An opinionated GoLang framework for accelerated microservice development. Built in support for databases and observability.",
+      "stars": 20732,
+      "category": "Databases"
+    },
+    {
+      "id": 7377169795,
+      "number": 916,
+      "title": "fix(agent-cache): encode thread IDs in session keys",
+      "repo": "BetterDB-inc/monitor",
+      "org": "BetterDB-inc",
+      "url": "https://github.com/BetterDB-inc/monitor/pull/916",
+      "status": "open",
+      "createdAt": "2026-12-30T04:48:44Z",
+      "mergedAt": null,
+      "updatedAt": "2026-12-31T10:40:58Z",
+      "closedAt": null,
+      "draft": false,
+      "language": "TypeScript",
+      "repoDescription": "The Valkey and Redis monitor that fixes what it finds. Detects the problem, proposes the fix, and runs it after you approve or on its own within limits you set. Then measures whether it helped. Self-hosted or cloud.",
+      "stars": 2011,
+      "category": "Databases"
+    },
+    {
+      "id": 7386517304,
+      "number": 2027,
+      "title": "fix(argparser): clarify --autoclone draft version side effects (#1252)",
+      "repo": "fastly/cli",
+      "org": "fastly",
+      "url": "https://github.com/fastly/cli/pull/2027",
+      "status": "open",
+      "createdAt": "2026-12-30T13:37:16Z",
+      "mergedAt": null,
+      "updatedAt": "2026-12-31T10:35:18Z",
+      "closedAt": null,
+      "draft": false,
+      "language": "Go",
+      "repoDescription": "Build, deploy and configure Fastly services from your terminal",
+      "stars": 171,
+      "category": "Cloud-native infrastructure"
+    },
+    {
+      "id": 7386978156,
+      "number": 10501,
+      "title": "fix(connector): append QQ display=mobile on mobile browsers",
+      "repo": "logto-io/logto",
+      "org": "logto-io",
+      "url": "https://github.com/logto-io/logto/pull/10501",
+      "status": "open",
+      "createdAt": "2026-12-30T13:59:19Z",
+      "mergedAt": null,
+      "updatedAt": "2026-12-31T09:57:07Z",
+      "closedAt": null,
+      "draft": false,
+      "language": "TypeScript",
+      "repoDescription": "🧑‍🚀 Authentication and authorization infrastructure for SaaS and AI apps, built on OIDC and OAuth 2.1 with multi-tenancy, SSO, and RBAC.",
+      "stars": 15107,
+      "category": "Web & Runtime Infrastructure"
+    },
+    {
+      "id": 7287640328,
+      "number": 207,
+      "title": "fix(handoff): read the created sandbox id from the documented id field",
+      "repo": "EvAlssment/boxxkite",
+      "org": "EvAlssment",
+      "url": "https://github.com/EvAlssment/boxxkite/pull/207",
+      "status": "merged",
+      "createdAt": "2026-12-26T09:20:20Z",
+      "mergedAt": "2026-12-31T09:47:18Z",
+      "updatedAt": "2026-12-31T09:47:18Z",
+      "closedAt": "2026-12-31T09:47:18Z",
+      "draft": false,
+      "language": "Python",
+      "repoDescription": "Self-hostable sandbox for agent code execution — SandboxManager, control-plane, 4 SDKs, MCP server, running inside real Kubernetes pod isolation",
+      "stars": 22,
+      "category": "AI and observability"
+    },
+    {
+      "id": 7376871022,
+      "number": 14239,
+      "title": "fix(bench): measure populated netvalue stats graph data",
+      "repo": "rotki/rotki",
+      "org": "rotki",
+      "url": "https://github.com/rotki/rotki/pull/14239",
+      "status": "open",
+      "createdAt": "2026-12-30T04:27:58Z",
+      "mergedAt": null,
+      "updatedAt": "2026-12-31T09:43:03Z",
+      "closedAt": null,
+      "draft": false,
+      "language": "Python",
+      "repoDescription": "A portfolio tracking, analytics, accounting and management application that protects your privacy",
+      "stars": 4121,
+      "category": "Web & Runtime Infrastructure"
+    },
+    {
+      "id": 7287744369,
+      "number": 209,
+      "title": "fix(mcp): handle multiple sandboxes when create_sandbox count is above one",
+      "repo": "EvAlssment/boxxkite",
+      "org": "EvAlssment",
+      "url": "https://github.com/EvAlssment/boxxkite/pull/209",
+      "status": "merged",
+      "createdAt": "2026-12-26T09:28:14Z",
+      "mergedAt": "2026-12-31T07:07:07Z",
+      "updatedAt": "2026-12-31T07:07:07Z",
+      "closedAt": "2026-12-31T07:07:07Z",
+      "draft": false,
+      "language": "Python",
+      "repoDescription": "Self-hostable sandbox for agent code execution — SandboxManager, control-plane, 4 SDKs, MCP server, running inside real Kubernetes pod isolation",
+      "stars": 22,
+      "category": "AI and observability"
+    },
+    {
+      "id": 7287700346,
+      "number": 208,
+      "title": "fix(sdk-js): cancel the response stream when consumers stop early",
+      "repo": "EvAlssment/boxxkite",
+      "org": "EvAlssment",
+      "url": "https://github.com/EvAlssment/boxxkite/pull/208",
+      "status": "merged",
+      "createdAt": "2026-12-26T09:24:51Z",
+      "mergedAt": "2026-12-31T07:05:23Z",
+      "updatedAt": "2026-12-31T07:05:23Z",
+      "closedAt": "2026-12-31T07:05:23Z",
+      "draft": false,
+      "language": "Python",
+      "repoDescription": "Self-hostable sandbox for agent code execution — SandboxManager, control-plane, 4 SDKs, MCP server, running inside real Kubernetes pod isolation",
+      "stars": 22,
+      "category": "AI and observability"
+    },
+    {
+      "id": 6732555168,
+      "number": 24169,
+      "title": "Fix stale scheduled flow runs being reinserted after deployment updates",
+      "repo": "PrefectHQ/prefect",
+      "org": "PrefectHQ",
+      "url": "https://github.com/PrefectHQ/prefect/pull/24169",
+      "status": "open",
+      "createdAt": "2026-12-01T22:56:50Z",
+      "mergedAt": null,
+      "updatedAt": "2026-12-31T06:42:09Z",
+      "closedAt": null,
+      "draft": false,
+      "language": "Python",
+      "repoDescription": "Prefect is a workflow orchestration framework for building resilient data pipelines in Python.",
+      "stars": 24415,
+      "category": "AI and observability"
+    },
+    {
+      "id": 7400978475,
+      "number": 1557,
+      "title": "fix: avoid key collisions in decisionInput",
+      "repo": "clidey/whodb",
+      "org": "clidey",
+      "url": "https://github.com/clidey/whodb/pull/1557",
+      "status": "open",
+      "createdAt": "2026-12-31T02:34:00Z",
+      "mergedAt": null,
+      "updatedAt": "2026-12-31T02:34:00Z",
+      "closedAt": null,
+      "draft": false,
+      "language": "Unknown",
+      "repoDescription": "",
+      "stars": 0,
+      "category": "Developer tooling"
+    },
+    {
+      "id": 6794983987,
+      "number": 30671,
+      "title": "fix: expire time-based private links at end of day in host timezone",
+      "repo": "calcom/cal.diy",
+      "org": "calcom",
+      "url": "https://github.com/calcom/cal.diy/pull/30671",
+      "status": "open",
+      "createdAt": "2026-12-04T15:07:03Z",
+      "mergedAt": null,
+      "updatedAt": "2026-12-31T00:20:24Z",
+      "closedAt": null,
+      "draft": true,
+      "language": "Unknown",
+      "repoDescription": "",
+      "stars": 0,
+      "category": "Other"
+    },
+    {
+      "id": 5664849631,
+      "number": 22507,
+      "title": "client/v3/leasing: reset Count to 0 when a cached key is deleted",
+      "repo": "etcd-io/etcd",
+      "org": "etcd-io",
+      "url": "https://github.com/etcd-io/etcd/pull/22507",
+      "status": "open",
+      "createdAt": "2026-10-01T15:37:18Z",
+      "mergedAt": null,
+      "updatedAt": "2026-12-31T00:09:24Z",
+      "closedAt": null,
+      "draft": false,
+      "language": "Unknown",
+      "repoDescription": "",
+      "stars": 0,
+      "category": "Distributed systems"
+    },
+    {
+      "id": 7363983696,
+      "number": 2651,
+      "title": "backtester, engine, database: carry the caller's context through database loads",
+      "repo": "thrasher-corp/gocryptotrader",
+      "org": "thrasher-corp",
+      "url": "https://github.com/thrasher-corp/gocryptotrader/pull/2651",
+      "status": "open",
+      "createdAt": "2026-12-29T16:43:54Z",
+      "mergedAt": null,
+      "updatedAt": "2026-12-31T00:01:36Z",
+      "closedAt": null,
+      "draft": false,
+      "language": "Go",
+      "repoDescription": "A cryptocurrency trading bot and framework supporting multiple exchanges written in Golang.",
+      "stars": 3472,
+      "category": "Exchange and brokerage infrastructure"
+    },
+    {
+      "id": 7387568576,
+      "number": 796,
+      "title": "fix(releases): align upgrade namespace and storage lookups",
+      "repo": "komodorio/helm-dashboard",
+      "org": "komodorio",
+      "url": "https://github.com/komodorio/helm-dashboard/pull/796",
+      "status": "merged",
+      "createdAt": "2026-12-30T14:27:28Z",
+      "mergedAt": "2026-12-30T23:10:33Z",
+      "updatedAt": "2026-12-30T23:10:33Z",
+      "closedAt": "2026-12-30T23:10:33Z",
+      "draft": false,
+      "language": "TypeScript",
+      "repoDescription": "The missing UI for Helm - visualize your releases",
+      "stars": 5881,
+      "category": "Cloud-native infrastructure"
+    },
+    {
+      "id": 7387482343,
+      "number": 812,
+      "title": "chore(brand): sync published numbers from blockrun.ai artifact",
+      "repo": "BlockRunAI/ClawRouter",
+      "org": "BlockRunAI",
+      "url": "https://github.com/BlockRunAI/ClawRouter/pull/812",
+      "status": "merged",
+      "createdAt": "2026-12-30T14:23:25Z",
+      "mergedAt": "2026-12-30T22:42:41Z",
+      "updatedAt": "2026-12-30T22:42:41Z",
+      "closedAt": "2026-12-30T22:42:41Z",
+      "draft": false,
+      "language": "TypeScript",
+      "repoDescription": "The agent-native LLM router for autonomous agents. Every frontier model behind one wallet, <1ms local routing, USDC payments on Base & Solana via x402.",
+      "stars": 6683,
+      "category": "DeFi and blockchain"
+    },
+    {
+      "id": 7245220296,
+      "number": 166,
+      "title": "fix(voice): book actual quoted x402 amount instead of hardcoded price",
+      "repo": "BlockRunAI/blockrun-llm-ts",
+      "org": "BlockRunAI",
+      "url": "https://github.com/BlockRunAI/blockrun-llm-ts/pull/166",
+      "status": "merged",
+      "createdAt": "2026-12-24T11:56:21Z",
+      "mergedAt": "2026-12-30T22:36:00Z",
+      "updatedAt": "2026-12-30T22:36:00Z",
+      "closedAt": "2026-12-30T22:36:00Z",
+      "draft": false,
+      "language": "TypeScript",
+      "repoDescription": "TypeScript SDK for BlockRun — every frontier model behind one OpenAI-compatible client. Pay with a BlockRun API key or per-call in USDC. Smart routing picks the cheapest capable model. Zero rate limits.",
+      "stars": 3,
+      "category": "AI and observability"
+    },
+    {
+      "id": 7245193448,
+      "number": 165,
+      "title": "fix(api-key): report terminal failure status after polling deadline",
+      "repo": "BlockRunAI/blockrun-llm-ts",
+      "org": "BlockRunAI",
+      "url": "https://github.com/BlockRunAI/blockrun-llm-ts/pull/165",
+      "status": "merged",
+      "createdAt": "2026-12-24T11:55:01Z",
+      "mergedAt": "2026-12-30T22:35:53Z",
+      "updatedAt": "2026-12-30T22:35:53Z",
+      "closedAt": "2026-12-30T22:35:53Z",
+      "draft": false,
+      "language": "TypeScript",
+      "repoDescription": "TypeScript SDK for BlockRun — every frontier model behind one OpenAI-compatible client. Pay with a BlockRun API key or per-call in USDC. Smart routing picks the cheapest capable model. Zero rate limits.",
+      "stars": 3,
+      "category": "AI and observability"
+    },
+    {
+      "id": 7056563672,
+      "number": 160,
+      "title": "fix(stream): honor per-call timeout option in chatCompletionStream",
+      "repo": "BlockRunAI/blockrun-llm-ts",
+      "org": "BlockRunAI",
+      "url": "https://github.com/BlockRunAI/blockrun-llm-ts/pull/160",
+      "status": "merged",
+      "createdAt": "2026-12-16T15:51:48Z",
+      "mergedAt": "2026-12-30T22:35:33Z",
+      "updatedAt": "2026-12-30T22:35:34Z",
+      "closedAt": "2026-12-30T22:35:33Z",
+      "draft": false,
+      "language": "TypeScript",
+      "repoDescription": "TypeScript SDK for BlockRun — every frontier model behind one OpenAI-compatible client. Pay with a BlockRun API key or per-call in USDC. Smart routing picks the cheapest capable model. Zero rate limits.",
+      "stars": 3,
+      "category": "AI and observability"
+    },
+    {
+      "id": 7396498083,
+      "number": 2065,
+      "title": "fix(order_by): preserve order when trailing STRING key is NULL (#2055)",
+      "repo": "LadybugDB/ladybug",
+      "org": "LadybugDB",
+      "url": "https://github.com/LadybugDB/ladybug/pull/2065",
+      "status": "open",
+      "createdAt": "2026-12-30T21:56:49Z",
+      "mergedAt": null,
+      "updatedAt": "2026-12-30T22:30:17Z",
+      "closedAt": null,
+      "draft": false,
+      "language": "C++",
+      "repoDescription": "LadybugDB: an embedded columnar graph database. Supports cypher over transactional local storage and object storage.",
+      "stars": 2049,
+      "category": "Databases"
+    },
+    {
+      "id": 7396452905,
+      "number": 11979,
+      "title": "fix(meta-srv): record greptime_meta_leader_cache_kv_load histogram samples",
+      "repo": "GreptimeTeam/greptimedb",
+      "org": "GreptimeTeam",
+      "url": "https://github.com/GreptimeTeam/greptimedb/pull/11979",
+      "status": "open",
+      "createdAt": "2026-12-30T21:54:10Z",
+      "mergedAt": null,
+      "updatedAt": "2026-12-30T21:55:33Z",
+      "closedAt": null,
+      "draft": false,
+      "language": "Rust",
+      "repoDescription": "The open-source observability database. One columnar engine for metrics, logs, and traces, on object storage.",
+      "stars": 6937,
+      "category": "Databases"
+    },
+    {
+      "id": 7386483913,
+      "number": 208,
+      "title": "fix: ignore negative retry-after in rate limit interceptor",
+      "repo": "qdrant/go-client",
+      "org": "qdrant",
+      "url": "https://github.com/qdrant/go-client/pull/208",
+      "status": "open",
+      "createdAt": "2026-12-30T13:35:41Z",
+      "mergedAt": null,
+      "updatedAt": "2026-12-30T17:16:33Z",
+      "closedAt": null,
+      "draft": false,
+      "language": "Go",
+      "repoDescription": "Go client for Qdrant vector search engine",
+      "stars": 350,
+      "category": "Databases"
+    },
+    {
+      "id": 7365458398,
+      "number": 29272,
+      "title": "crypto: require certificate and private key to match",
+      "repo": "goauthentik/authentik",
+      "org": "goauthentik",
+      "url": "https://github.com/goauthentik/authentik/pull/29272",
+      "status": "open",
+      "createdAt": "2026-12-29T17:50:58Z",
+      "mergedAt": null,
+      "updatedAt": "2026-12-30T16:45:18Z",
+      "closedAt": null,
+      "draft": false,
+      "language": "Python",
+      "repoDescription": "The authentication glue you need.",
+      "stars": 26858,
+      "category": "DeFi and blockchain"
+    },
+    {
+      "id": 7389913608,
+      "number": 2945,
+      "title": "fix(javascript): add verifyIgnoringTimestamp for webhook parity",
+      "repo": "svix/svix-webhooks",
+      "org": "svix",
+      "url": "https://github.com/svix/svix-webhooks/pull/2945",
+      "status": "open",
+      "createdAt": "2026-12-30T16:17:21Z",
+      "mergedAt": null,
+      "updatedAt": "2026-12-30T16:17:22Z",
+      "closedAt": null,
+      "draft": false,
+      "language": "Rust",
+      "repoDescription": "The open source and enterprise-ready webhooks service 🦀",
+      "stars": 3545,
+      "category": "Distributed systems"
+    },
+    {
+      "id": 7389737305,
+      "number": 9034,
+      "title": "Outbox: one delivered reply must not clear two identical sends on reload (#8956)",
+      "repo": "dreamshiftdev/dreamshift",
+      "org": "dreamshiftdev",
+      "url": "https://github.com/dreamshiftdev/dreamshift/pull/9034",
+      "status": "open",
+      "createdAt": "2026-12-30T16:08:52Z",
+      "mergedAt": null,
+      "updatedAt": "2026-12-30T16:12:49Z",
+      "closedAt": null,
+      "draft": false,
+      "language": "TypeScript",
+      "repoDescription": "Background AI agents with your tools, logins and connectors. They work until done and bring you only what needs you. Self-hosted, any model, web, desktop and phone apps.",
+      "stars": 594,
+      "category": "Backend frameworks"
+    },
+    {
+      "id": 7389702938,
+      "number": 9033,
+      "title": "Kit hooks: fix shellwords cd/-- and git -C/--git-dir parsing (#8973)",
+      "repo": "dreamshiftdev/dreamshift",
+      "org": "dreamshiftdev",
+      "url": "https://github.com/dreamshiftdev/dreamshift/pull/9033",
+      "status": "open",
+      "createdAt": "2026-12-30T16:07:13Z",
+      "mergedAt": null,
+      "updatedAt": "2026-12-30T16:12:45Z",
+      "closedAt": null,
+      "draft": false,
+      "language": "TypeScript",
+      "repoDescription": "Background AI agents with your tools, logins and connectors. They work until done and bring you only what needs you. Self-hosted, any model, web, desktop and phone apps.",
+      "stars": 594,
+      "category": "Backend frameworks"
+    },
+    {
+      "id": 7389034406,
+      "number": 10005,
+      "title": "fix(ipam): reparent children during bulk Prefix deletion",
+      "repo": "nautobot/nautobot",
+      "org": "nautobot",
+      "url": "https://github.com/nautobot/nautobot/pull/10005",
+      "status": "open",
+      "createdAt": "2026-12-30T15:35:49Z",
+      "mergedAt": null,
+      "updatedAt": "2026-12-30T15:35:49Z",
+      "closedAt": null,
+      "draft": false,
+      "language": "Python",
+      "repoDescription": "Network Source of Truth & Network Automation Platform",
+      "stars": 1673,
+      "category": "Web & Runtime Infrastructure"
+    },
+    {
+      "id": 5496983775,
+      "number": 618,
+      "title": "fix(mailer): stop forcing implicit TLS on SMTP connections",
+      "repo": "uptrace/uptrace",
+      "org": "uptrace",
+      "url": "https://github.com/uptrace/uptrace/pull/618",
+      "status": "open",
+      "createdAt": "2026-09-18T07:36:09Z",
+      "mergedAt": null,
+      "updatedAt": "2026-12-30T11:43:56Z",
+      "closedAt": null,
+      "draft": false,
+      "language": "Unknown",
+      "repoDescription": "",
+      "stars": 0,
+      "category": "AI and observability"
+    },
     {
       "id": 6695111393,
       "number": 10754,
@@ -3561,61 +4047,7 @@
       "draft": false,
       "language": "Rust",
       "repoDescription": "The open-source observability database. One columnar engine for metrics, logs, and traces, on object storage.",
-      "stars": 6935,
-      "category": "Databases"
-    },
-    {
-      "id": 7363983696,
-      "number": 2651,
-      "title": "backtester, engine, database: carry the caller's context through database loads",
-      "repo": "thrasher-corp/gocryptotrader",
-      "org": "thrasher-corp",
-      "url": "https://github.com/thrasher-corp/gocryptotrader/pull/2651",
-      "status": "open",
-      "createdAt": "2026-12-29T16:43:54Z",
-      "mergedAt": null,
-      "updatedAt": "2026-12-30T10:13:48Z",
-      "closedAt": null,
-      "draft": false,
-      "language": "Go",
-      "repoDescription": "A cryptocurrency trading bot and framework supporting multiple exchanges written in Golang.",
-      "stars": 3471,
-      "category": "Exchange and brokerage infrastructure"
-    },
-    {
-      "id": 7376871022,
-      "number": 14239,
-      "title": "fix(bench): measure populated netvalue stats graph data",
-      "repo": "rotki/rotki",
-      "org": "rotki",
-      "url": "https://github.com/rotki/rotki/pull/14239",
-      "status": "open",
-      "createdAt": "2026-12-30T04:27:58Z",
-      "mergedAt": null,
-      "updatedAt": "2026-12-30T10:13:06Z",
-      "closedAt": null,
-      "draft": false,
-      "language": "Python",
-      "repoDescription": "A portfolio tracking, analytics, accounting and management application that protects your privacy",
-      "stars": 4121,
-      "category": "Web & Runtime Infrastructure"
-    },
-    {
-      "id": 7377169795,
-      "number": 916,
-      "title": "fix(agent-cache): encode thread IDs in session keys",
-      "repo": "BetterDB-inc/monitor",
-      "org": "BetterDB-inc",
-      "url": "https://github.com/BetterDB-inc/monitor/pull/916",
-      "status": "open",
-      "createdAt": "2026-12-30T04:48:44Z",
-      "mergedAt": null,
-      "updatedAt": "2026-12-30T10:10:28Z",
-      "closedAt": null,
-      "draft": false,
-      "language": "TypeScript",
-      "repoDescription": "The Valkey and Redis monitor that fixes what it finds. Detects the problem, proposes the fix, and runs it after you approve or on its own within limits you set. Then measures whether it helped. Self-hosted or cloud.",
-      "stars": 2010,
+      "stars": 6937,
       "category": "Databases"
     },
     {
@@ -3669,7 +4101,7 @@
       "draft": false,
       "language": "TypeScript",
       "repoDescription": "Open-source headless commerce platform built with TypeScript, NestJS, React, and GraphQL",
-      "stars": 8673,
+      "stars": 8674,
       "category": "Backend frameworks"
     },
     {
@@ -3687,7 +4119,7 @@
       "draft": false,
       "language": "Go",
       "repoDescription": "The toolkit to pack, ship, store, and deliver container content",
-      "stars": 10749,
+      "stars": 10751,
       "category": "Cloud-native infrastructure"
     },
     {
@@ -3707,42 +4139,6 @@
       "repoDescription": "",
       "stars": 0,
       "category": "Developer tooling"
-    },
-    {
-      "id": 7377597816,
-      "number": 10002,
-      "title": "fix(ipam): reparent children during bulk Prefix deletion",
-      "repo": "nautobot/nautobot",
-      "org": "nautobot",
-      "url": "https://github.com/nautobot/nautobot/pull/10002",
-      "status": "open",
-      "createdAt": "2026-12-30T05:17:44Z",
-      "mergedAt": null,
-      "updatedAt": "2026-12-30T05:17:44Z",
-      "closedAt": null,
-      "draft": false,
-      "language": "Python",
-      "repoDescription": "Network Source of Truth & Network Automation Platform",
-      "stars": 1673,
-      "category": "Web & Runtime Infrastructure"
-    },
-    {
-      "id": 7377313418,
-      "number": 4983,
-      "title": "fix(service): redact query credentials in service address logs and metrics",
-      "repo": "gofr-dev/gofr",
-      "org": "gofr-dev",
-      "url": "https://github.com/gofr-dev/gofr/pull/4983",
-      "status": "open",
-      "createdAt": "2026-12-30T04:58:55Z",
-      "mergedAt": null,
-      "updatedAt": "2026-12-30T05:08:46Z",
-      "closedAt": null,
-      "draft": false,
-      "language": "Go",
-      "repoDescription": "An opinionated GoLang framework for accelerated microservice development. Built in support for databases and observability.",
-      "stars": 20732,
-      "category": "Databases"
     },
     {
       "id": 7265953971,
@@ -3795,7 +4191,7 @@
       "draft": false,
       "language": "Go",
       "repoDescription": "A cryptocurrency trading bot and framework supporting multiple exchanges written in Golang.",
-      "stars": 3471,
+      "stars": 3472,
       "category": "Exchange and brokerage infrastructure"
     },
     {
@@ -3813,7 +4209,7 @@
       "draft": false,
       "language": "Go",
       "repoDescription": "A cryptocurrency trading bot and framework supporting multiple exchanges written in Golang.",
-      "stars": 3471,
+      "stars": 3472,
       "category": "Exchange and brokerage infrastructure"
     },
     {
@@ -3851,24 +4247,6 @@
       "repoDescription": "",
       "stars": 0,
       "category": "Developer tooling"
-    },
-    {
-      "id": 7365458398,
-      "number": 29272,
-      "title": "crypto: require certificate and private key to match",
-      "repo": "goauthentik/authentik",
-      "org": "goauthentik",
-      "url": "https://github.com/goauthentik/authentik/pull/29272",
-      "status": "open",
-      "createdAt": "2026-12-29T17:50:58Z",
-      "mergedAt": null,
-      "updatedAt": "2026-12-29T18:10:06Z",
-      "closedAt": null,
-      "draft": false,
-      "language": "Python",
-      "repoDescription": "The authentication glue you need.",
-      "stars": 26848,
-      "category": "DeFi and blockchain"
     },
     {
       "id": 6271269710,
@@ -3921,7 +4299,7 @@
       "draft": false,
       "language": "Rust",
       "repoDescription": "Development at the speed of light",
-      "stars": 25636,
+      "stars": 25633,
       "category": "Databases & Storage"
     },
     {
@@ -3939,7 +4317,7 @@
       "draft": false,
       "language": "TypeScript",
       "repoDescription": "TinaCMS is the leading open-source headless CMS that supports Markdown and Visual Editing. Your content is stored in your own GitHub repo 🦙 ❤️",
-      "stars": 13916,
+      "stars": 13918,
       "category": "Databases & Storage"
     },
     {
@@ -4029,7 +4407,7 @@
       "draft": false,
       "language": "TypeScript",
       "repoDescription": "Open-source intelligence layer for AI ROI: OpenTelemetry-native AI agent & LLM observability with evals, guardrails, prompt management, cost & GPU monitoring. Self-host free.",
-      "stars": 3191,
+      "stars": 3192,
       "category": "AI and observability"
     },
     {
@@ -4083,7 +4461,7 @@
       "draft": false,
       "language": "TypeScript",
       "repoDescription": "Open-source intelligence layer for AI ROI: OpenTelemetry-native AI agent & LLM observability with evals, guardrails, prompt management, cost & GPU monitoring. Self-host free.",
-      "stars": 3191,
+      "stars": 3192,
       "category": "AI and observability"
     },
     {
@@ -4119,7 +4497,7 @@
       "draft": false,
       "language": "Python",
       "repoDescription": "The Enterprise-Grade Multi-Agent Orchestration Framework. Website: https://swarms.ai",
-      "stars": 7503,
+      "stars": 7508,
       "category": "AI and observability"
     },
     {
@@ -4155,7 +4533,7 @@
       "draft": false,
       "language": "Python",
       "repoDescription": "The Enterprise-Grade Multi-Agent Orchestration Framework. Website: https://swarms.ai",
-      "stars": 7503,
+      "stars": 7508,
       "category": "AI and observability"
     },
     {
@@ -4173,7 +4551,7 @@
       "draft": false,
       "language": "Python",
       "repoDescription": "The Enterprise-Grade Multi-Agent Orchestration Framework. Website: https://swarms.ai",
-      "stars": 7503,
+      "stars": 7508,
       "category": "AI and observability"
     },
     {
@@ -4191,7 +4569,7 @@
       "draft": false,
       "language": "Go",
       "repoDescription": "ToolHive is an enterprise-grade platform for running and managing Model Context Protocol (MCP) servers.",
-      "stars": 2423,
+      "stars": 2429,
       "category": "AI and observability"
     },
     {
@@ -4299,7 +4677,7 @@
       "draft": false,
       "language": "Go",
       "repoDescription": "The Cloud Native Webhooks Gateway",
-      "stars": 2898,
+      "stars": 2899,
       "category": "Backend frameworks"
     },
     {
@@ -4317,7 +4695,7 @@
       "draft": false,
       "language": "Go",
       "repoDescription": "The Cloud Native Webhooks Gateway",
-      "stars": 2898,
+      "stars": 2899,
       "category": "Backend frameworks"
     },
     {
@@ -4335,26 +4713,8 @@
       "draft": false,
       "language": "Go",
       "repoDescription": "The Cloud Native Webhooks Gateway",
-      "stars": 2898,
+      "stars": 2899,
       "category": "Developer tooling"
-    },
-    {
-      "id": 6794983987,
-      "number": 30671,
-      "title": "fix: expire time-based private links at end of day in host timezone",
-      "repo": "calcom/cal.diy",
-      "org": "calcom",
-      "url": "https://github.com/calcom/cal.diy/pull/30671",
-      "status": "open",
-      "createdAt": "2026-12-04T15:07:03Z",
-      "mergedAt": null,
-      "updatedAt": "2026-12-29T06:40:26Z",
-      "closedAt": null,
-      "draft": true,
-      "language": "Unknown",
-      "repoDescription": "",
-      "stars": 0,
-      "category": "Other"
     },
     {
       "id": 5756145814,
@@ -4443,7 +4803,7 @@
       "draft": false,
       "language": "Rust",
       "repoDescription": "Development at the speed of light",
-      "stars": 25636,
+      "stars": 25633,
       "category": "Developer tooling"
     },
     {
@@ -4551,7 +4911,7 @@
       "draft": false,
       "language": "TypeScript",
       "repoDescription": "The official JavaScript (Node) library for the ElevenLabs API.",
-      "stars": 458,
+      "stars": 459,
       "category": "Web & Runtime Infrastructure"
     },
     {
@@ -4569,7 +4929,7 @@
       "draft": false,
       "language": "TypeScript",
       "repoDescription": "TinaCMS is the leading open-source headless CMS that supports Markdown and Visual Editing. Your content is stored in your own GitHub repo 🦙 ❤️",
-      "stars": 13916,
+      "stars": 13918,
       "category": "Backend frameworks"
     },
     {
@@ -4785,7 +5145,7 @@
       "draft": false,
       "language": "TypeScript",
       "repoDescription": "🤖 Type-safe, provider-agnostic TypeScript AI SDK for streaming chat, tool calling, agents, and multimodal apps across OpenAI, Anthropic, Gemini, React, Vue, Svelte, and Solid.",
-      "stars": 3457,
+      "stars": 3459,
       "category": "Distributed systems"
     },
     {
@@ -4803,7 +5163,7 @@
       "draft": false,
       "language": "Go",
       "repoDescription": "Zero-config application builder that automatically analyzes and turns your code into an image",
-      "stars": 1317,
+      "stars": 1318,
       "category": "Developer tooling"
     },
     {
@@ -4821,7 +5181,7 @@
       "draft": false,
       "language": "Go",
       "repoDescription": "Zero-config application builder that automatically analyzes and turns your code into an image",
-      "stars": 1317,
+      "stars": 1318,
       "category": "Developer tooling"
     },
     {
@@ -4875,7 +5235,7 @@
       "draft": false,
       "language": "Python",
       "repoDescription": "The authentication glue you need.",
-      "stars": 26848,
+      "stars": 26858,
       "category": "Web & Runtime Infrastructure"
     },
     {
@@ -4893,7 +5253,7 @@
       "draft": false,
       "language": "TypeScript",
       "repoDescription": "The AI-Engineering Foundation Framework for business apps: open-source TypeScript, with multi-tenancy, RBAC, events and domain modules already decided as conventions and specs, so Cursor, Claude Code and Codex build features instead of re-deciding architecture. Start with 80% done.",
-      "stars": 2076,
+      "stars": 2081,
       "category": "Developer tooling"
     },
     {
@@ -4947,7 +5307,7 @@
       "draft": false,
       "language": "TypeScript",
       "repoDescription": "Database-Backed Durable TypeScript Workflows",
-      "stars": 1489,
+      "stars": 1490,
       "category": "Databases"
     },
     {
@@ -4967,60 +5327,6 @@
       "repoDescription": "PowerSync Service is the server-side component of the PowerSync sync engine.",
       "stars": 417,
       "category": "Databases"
-    },
-    {
-      "id": 7287744369,
-      "number": 209,
-      "title": "fix(mcp): handle multiple sandboxes when create_sandbox count is above one",
-      "repo": "EvAlssment/boxxkite",
-      "org": "EvAlssment",
-      "url": "https://github.com/EvAlssment/boxxkite/pull/209",
-      "status": "open",
-      "createdAt": "2026-12-26T09:28:14Z",
-      "mergedAt": null,
-      "updatedAt": "2026-12-26T09:28:15Z",
-      "closedAt": null,
-      "draft": false,
-      "language": "Python",
-      "repoDescription": "Self-hostable sandbox for agent code execution — SandboxManager, control-plane, 4 SDKs, MCP server, running inside real Kubernetes pod isolation",
-      "stars": 22,
-      "category": "AI and observability"
-    },
-    {
-      "id": 7287700346,
-      "number": 208,
-      "title": "fix(sdk-js): cancel the response stream when consumers stop early",
-      "repo": "EvAlssment/boxxkite",
-      "org": "EvAlssment",
-      "url": "https://github.com/EvAlssment/boxxkite/pull/208",
-      "status": "open",
-      "createdAt": "2026-12-26T09:24:51Z",
-      "mergedAt": null,
-      "updatedAt": "2026-12-26T09:24:52Z",
-      "closedAt": null,
-      "draft": false,
-      "language": "Python",
-      "repoDescription": "Self-hostable sandbox for agent code execution — SandboxManager, control-plane, 4 SDKs, MCP server, running inside real Kubernetes pod isolation",
-      "stars": 22,
-      "category": "AI and observability"
-    },
-    {
-      "id": 7287640328,
-      "number": 207,
-      "title": "fix(handoff): read the created sandbox id from the documented id field",
-      "repo": "EvAlssment/boxxkite",
-      "org": "EvAlssment",
-      "url": "https://github.com/EvAlssment/boxxkite/pull/207",
-      "status": "open",
-      "createdAt": "2026-12-26T09:20:20Z",
-      "mergedAt": null,
-      "updatedAt": "2026-12-26T09:20:20Z",
-      "closedAt": null,
-      "draft": false,
-      "language": "Python",
-      "repoDescription": "Self-hostable sandbox for agent code execution — SandboxManager, control-plane, 4 SDKs, MCP server, running inside real Kubernetes pod isolation",
-      "stars": 22,
-      "category": "AI and observability"
     },
     {
       "id": 5750402372,
@@ -5055,7 +5361,7 @@
       "draft": false,
       "language": "TypeScript",
       "repoDescription": "Open-source intelligence layer for AI ROI: OpenTelemetry-native AI agent & LLM observability with evals, guardrails, prompt management, cost & GPU monitoring. Self-host free.",
-      "stars": 3191,
+      "stars": 3192,
       "category": "AI and observability"
     },
     {
@@ -5091,7 +5397,7 @@
       "draft": false,
       "language": "TypeScript",
       "repoDescription": "Background AI agents with your tools, logins and connectors. They work until done and bring you only what needs you. Self-hosted, any model, web, desktop and phone apps.",
-      "stars": 572,
+      "stars": 594,
       "category": "Backend frameworks"
     },
     {
@@ -5127,7 +5433,7 @@
       "draft": false,
       "language": "TypeScript",
       "repoDescription": "Background AI agents with your tools, logins and connectors. They work until done and bring you only what needs you. Self-hosted, any model, web, desktop and phone apps.",
-      "stars": 572,
+      "stars": 594,
       "category": "Backend frameworks"
     },
     {
@@ -5199,7 +5505,7 @@
       "draft": false,
       "language": "TypeScript",
       "repoDescription": "Open-source intelligence layer for AI ROI: OpenTelemetry-native AI agent & LLM observability with evals, guardrails, prompt management, cost & GPU monitoring. Self-host free.",
-      "stars": 3191,
+      "stars": 3192,
       "category": "AI and observability"
     },
     {
@@ -5217,7 +5523,7 @@
       "draft": false,
       "language": "C++",
       "repoDescription": "A modern replacement for Redis and Memcached",
-      "stars": 32089,
+      "stars": 32092,
       "category": "Databases"
     },
     {
@@ -5253,7 +5559,7 @@
       "draft": false,
       "language": "Go",
       "repoDescription": "SeaweedFS is a distributed storage system for object storage (S3), file systems, Iceberg table buckets, and Lance vector buckets, designed to handle billions of files with O(1) disk access and effortless horizontal scaling.",
-      "stars": 36848,
+      "stars": 36865,
       "category": "Distributed systems"
     },
     {
@@ -5271,7 +5577,7 @@
       "draft": false,
       "language": "Rust",
       "repoDescription": "One Postgres for your application data, full-text search, vector retrieval, and aggregations. Home of the pg_search extension.",
-      "stars": 9645,
+      "stars": 9647,
       "category": "Databases"
     },
     {
@@ -5343,7 +5649,7 @@
       "draft": false,
       "language": "TypeScript",
       "repoDescription": "The official JavaScript (Node) library for the ElevenLabs API.",
-      "stars": 458,
+      "stars": 459,
       "category": "Distributed systems"
     },
     {
@@ -5363,42 +5669,6 @@
       "repoDescription": "",
       "stars": 0,
       "category": "Developer tooling"
-    },
-    {
-      "id": 7245220296,
-      "number": 166,
-      "title": "fix(voice): book actual quoted x402 amount instead of hardcoded price",
-      "repo": "BlockRunAI/blockrun-llm-ts",
-      "org": "BlockRunAI",
-      "url": "https://github.com/BlockRunAI/blockrun-llm-ts/pull/166",
-      "status": "open",
-      "createdAt": "2026-12-24T11:56:21Z",
-      "mergedAt": null,
-      "updatedAt": "2026-12-24T11:56:21Z",
-      "closedAt": null,
-      "draft": false,
-      "language": "TypeScript",
-      "repoDescription": "TypeScript SDK for BlockRun — every frontier model behind one OpenAI-compatible client. Pay with a BlockRun API key or per-call in USDC. Smart routing picks the cheapest capable model. Zero rate limits.",
-      "stars": 3,
-      "category": "AI and observability"
-    },
-    {
-      "id": 7245193448,
-      "number": 165,
-      "title": "fix(api-key): report terminal failure status after polling deadline",
-      "repo": "BlockRunAI/blockrun-llm-ts",
-      "org": "BlockRunAI",
-      "url": "https://github.com/BlockRunAI/blockrun-llm-ts/pull/165",
-      "status": "open",
-      "createdAt": "2026-12-24T11:55:01Z",
-      "mergedAt": null,
-      "updatedAt": "2026-12-24T11:55:01Z",
-      "closedAt": null,
-      "draft": false,
-      "language": "TypeScript",
-      "repoDescription": "TypeScript SDK for BlockRun — every frontier model behind one OpenAI-compatible client. Pay with a BlockRun API key or per-call in USDC. Smart routing picks the cheapest capable model. Zero rate limits.",
-      "stars": 3,
-      "category": "AI and observability"
     },
     {
       "id": 5595741894,
@@ -5433,7 +5703,7 @@
       "draft": false,
       "language": "TypeScript",
       "repoDescription": "Open-source reverse proxy and VPN replacement built on WireGuard®. Identity-aware, zero-trust access to private apps, servers, and AI models from anywhere, without opening ports.",
-      "stars": 24451,
+      "stars": 24478,
       "category": "Cloud-native infrastructure"
     },
     {
@@ -5451,7 +5721,7 @@
       "draft": false,
       "language": "C",
       "repoDescription": "A maintained, feature-rich and performance oriented, neofetch like system information tool.",
-      "stars": 25775,
+      "stars": 25783,
       "category": "Developer tooling"
     },
     {
@@ -5487,7 +5757,7 @@
       "draft": false,
       "language": "Go",
       "repoDescription": "Zero-config application builder that automatically analyzes and turns your code into an image",
-      "stars": 1317,
+      "stars": 1318,
       "category": "Developer tooling"
     },
     {
@@ -5505,7 +5775,7 @@
       "draft": false,
       "language": "Go",
       "repoDescription": "Zero-config application builder that automatically analyzes and turns your code into an image",
-      "stars": 1317,
+      "stars": 1318,
       "category": "Developer tooling"
     },
     {
@@ -5523,7 +5793,7 @@
       "draft": false,
       "language": "Go",
       "repoDescription": "Zero-config application builder that automatically analyzes and turns your code into an image",
-      "stars": 1317,
+      "stars": 1318,
       "category": "Developer tooling"
     },
     {
@@ -5541,7 +5811,7 @@
       "draft": false,
       "language": "Go",
       "repoDescription": "A cryptocurrency trading bot and framework supporting multiple exchanges written in Golang.",
-      "stars": 3471,
+      "stars": 3472,
       "category": "Exchange and brokerage infrastructure"
     },
     {
@@ -5559,7 +5829,7 @@
       "draft": false,
       "language": "TypeScript",
       "repoDescription": "Production-ready TypeScript for the AI era.",
-      "stars": 18093,
+      "stars": 18109,
       "category": "Other"
     },
     {
@@ -5613,7 +5883,7 @@
       "draft": false,
       "language": "Python",
       "repoDescription": "The authentication glue you need.",
-      "stars": 26848,
+      "stars": 26858,
       "category": "Cloud-native infrastructure"
     },
     {
@@ -5721,7 +5991,7 @@
       "draft": false,
       "language": "Go",
       "repoDescription": "Altinity Kubernetes Operator for ClickHouse creates, configures and manages ClickHouse® clusters running on Kubernetes",
-      "stars": 2592,
+      "stars": 2593,
       "category": "Databases"
     },
     {
@@ -5793,7 +6063,7 @@
       "draft": false,
       "language": "C++",
       "repoDescription": "A modern replacement for Redis and Memcached",
-      "stars": 32089,
+      "stars": 32092,
       "category": "Databases"
     },
     {
@@ -5937,7 +6207,7 @@
       "draft": false,
       "language": "TypeScript",
       "repoDescription": "The Open Source Firebase Alternative with GraphQL.",
-      "stars": 9421,
+      "stars": 9423,
       "category": "Developer tooling"
     },
     {
@@ -5955,7 +6225,7 @@
       "draft": false,
       "language": "C++",
       "repoDescription": "A modern replacement for Redis and Memcached",
-      "stars": 32089,
+      "stars": 32092,
       "category": "Databases"
     },
     {
@@ -5991,7 +6261,7 @@
       "draft": false,
       "language": "TypeScript",
       "repoDescription": "TinaCMS is the leading open-source headless CMS that supports Markdown and Visual Editing. Your content is stored in your own GitHub repo 🦙 ❤️",
-      "stars": 13916,
+      "stars": 13918,
       "category": "Databases & Storage"
     },
     {
@@ -6135,7 +6405,7 @@
       "draft": false,
       "language": "Go",
       "repoDescription": "Altinity Kubernetes Operator for ClickHouse creates, configures and manages ClickHouse® clusters running on Kubernetes",
-      "stars": 2592,
+      "stars": 2593,
       "category": "Databases"
     },
     {
@@ -6279,7 +6549,7 @@
       "draft": false,
       "language": "Go",
       "repoDescription": "Temporal Go SDK",
-      "stars": 1022,
+      "stars": 1023,
       "category": "Distributed systems"
     },
     {
@@ -6315,7 +6585,7 @@
       "draft": false,
       "language": "TypeScript",
       "repoDescription": "Resolve production issues, fast. An open source observability platform unifying session replays, logs, metrics, traces and errors powered by ClickHouse and OpenTelemetry.",
-      "stars": 10197,
+      "stars": 10201,
       "category": "Databases"
     },
     {
@@ -6333,7 +6603,7 @@
       "draft": false,
       "language": "Rust",
       "repoDescription": "The Feldera Incremental Computation Engine",
-      "stars": 2225,
+      "stars": 2227,
       "category": "Distributed systems"
     },
     {
@@ -6351,7 +6621,7 @@
       "draft": false,
       "language": "Rust",
       "repoDescription": "The Feldera Incremental Computation Engine",
-      "stars": 2225,
+      "stars": 2227,
       "category": "Distributed systems"
     },
     {
@@ -6369,7 +6639,7 @@
       "draft": false,
       "language": "Rust",
       "repoDescription": "Development at the speed of light",
-      "stars": 25636,
+      "stars": 25633,
       "category": "Databases & Storage"
     },
     {
@@ -6387,7 +6657,7 @@
       "draft": false,
       "language": "TypeScript",
       "repoDescription": "Resolve production issues, fast. An open source observability platform unifying session replays, logs, metrics, traces and errors powered by ClickHouse and OpenTelemetry.",
-      "stars": 10197,
+      "stars": 10201,
       "category": "Databases"
     },
     {
@@ -6405,7 +6675,7 @@
       "draft": false,
       "language": "TypeScript",
       "repoDescription": "🔥🔥🔥 Open-source Jira, Linear, Monday, and ClickUp alternative. Plane is a modern project management platform to manage tasks, sprints, docs, and triage.",
-      "stars": 64836,
+      "stars": 64879,
       "category": "Backend frameworks"
     },
     {
@@ -6459,26 +6729,8 @@
       "draft": false,
       "language": "C++",
       "repoDescription": "",
-      "stars": 1422,
+      "stars": 1423,
       "category": "Developer Tooling & CLI"
-    },
-    {
-      "id": 7056563672,
-      "number": 160,
-      "title": "fix(stream): honor per-call timeout option in chatCompletionStream",
-      "repo": "BlockRunAI/blockrun-llm-ts",
-      "org": "BlockRunAI",
-      "url": "https://github.com/BlockRunAI/blockrun-llm-ts/pull/160",
-      "status": "open",
-      "createdAt": "2026-12-16T15:51:48Z",
-      "mergedAt": null,
-      "updatedAt": "2026-12-16T15:51:48Z",
-      "closedAt": null,
-      "draft": false,
-      "language": "TypeScript",
-      "repoDescription": "TypeScript SDK for BlockRun — every frontier model behind one OpenAI-compatible client. Pay with a BlockRun API key or per-call in USDC. Smart routing picks the cheapest capable model. Zero rate limits.",
-      "stars": 3,
-      "category": "AI and observability"
     },
     {
       "id": 6161656115,
@@ -6497,24 +6749,6 @@
       "repoDescription": "",
       "stars": 0,
       "category": "Databases"
-    },
-    {
-      "id": 6732555168,
-      "number": 24169,
-      "title": "Fix stale scheduled flow runs being reinserted after deployment updates",
-      "repo": "PrefectHQ/prefect",
-      "org": "PrefectHQ",
-      "url": "https://github.com/PrefectHQ/prefect/pull/24169",
-      "status": "open",
-      "createdAt": "2026-12-01T22:56:50Z",
-      "mergedAt": null,
-      "updatedAt": "2026-12-16T14:58:03Z",
-      "closedAt": null,
-      "draft": false,
-      "language": "Python",
-      "repoDescription": "Prefect is a workflow orchestration framework for building resilient data pipelines in Python.",
-      "stars": 24405,
-      "category": "AI and observability"
     },
     {
       "id": 5479912054,
@@ -6711,7 +6945,7 @@
       "draft": false,
       "language": "Rust",
       "repoDescription": "A SQL database in Rust: SQLite-compatible, now also speaking Postgres (experimental). The LLVM of databases.",
-      "stars": 25745,
+      "stars": 25756,
       "category": "Databases"
     },
     {
@@ -6729,7 +6963,7 @@
       "draft": false,
       "language": "TypeScript",
       "repoDescription": "The official JavaScript (Node) library for the ElevenLabs API.",
-      "stars": 458,
+      "stars": 459,
       "category": "Backend frameworks"
     },
     {
@@ -6801,7 +7035,7 @@
       "draft": false,
       "language": "Go",
       "repoDescription": "A cryptocurrency trading bot and framework supporting multiple exchanges written in Golang.",
-      "stars": 3471,
+      "stars": 3472,
       "category": "Exchange and brokerage infrastructure"
     },
     {
@@ -6819,7 +7053,7 @@
       "draft": false,
       "language": "TypeScript",
       "repoDescription": "TinaCMS is the leading open-source headless CMS that supports Markdown and Visual Editing. Your content is stored in your own GitHub repo 🦙 ❤️",
-      "stars": 13916,
+      "stars": 13918,
       "category": "Developer tooling"
     },
     {
@@ -7215,7 +7449,7 @@
       "draft": false,
       "language": "TypeScript",
       "repoDescription": "Resolve production issues, fast. An open source observability platform unifying session replays, logs, metrics, traces and errors powered by ClickHouse and OpenTelemetry.",
-      "stars": 10197,
+      "stars": 10201,
       "category": "Databases"
     },
     {
@@ -7359,7 +7593,7 @@
       "draft": false,
       "language": "TypeScript",
       "repoDescription": "The Valkey and Redis monitor that fixes what it finds. Detects the problem, proposes the fix, and runs it after you approve or on its own within limits you set. Then measures whether it helped. Self-hosted or cloud.",
-      "stars": 2010,
+      "stars": 2011,
       "category": "Databases"
     },
     {
@@ -7377,7 +7611,7 @@
       "draft": false,
       "language": "TypeScript",
       "repoDescription": "🧑‍🚀 Authentication and authorization infrastructure for SaaS and AI apps, built on OIDC and OAuth 2.1 with multi-tenancy, SSO, and RBAC.",
-      "stars": 15102,
+      "stars": 15107,
       "category": "Web & Runtime Infrastructure"
     },
     {
@@ -7431,7 +7665,7 @@
       "draft": false,
       "language": "TypeScript",
       "repoDescription": "Open-source intelligence layer for AI ROI: OpenTelemetry-native AI agent & LLM observability with evals, guardrails, prompt management, cost & GPU monitoring. Self-host free.",
-      "stars": 3191,
+      "stars": 3192,
       "category": "AI and observability"
     },
     {
@@ -7467,7 +7701,7 @@
       "draft": false,
       "language": "TypeScript",
       "repoDescription": "Open-source headless commerce platform built with TypeScript, NestJS, React, and GraphQL",
-      "stars": 8673,
+      "stars": 8674,
       "category": "Backend frameworks"
     },
     {
@@ -7485,7 +7719,7 @@
       "draft": false,
       "language": "Go",
       "repoDescription": "Altinity Kubernetes Operator for ClickHouse creates, configures and manages ClickHouse® clusters running on Kubernetes",
-      "stars": 2592,
+      "stars": 2593,
       "category": "Databases"
     },
     {
@@ -7503,7 +7737,7 @@
       "draft": false,
       "language": "Go",
       "repoDescription": "Altinity Kubernetes Operator for ClickHouse creates, configures and manages ClickHouse® clusters running on Kubernetes",
-      "stars": 2592,
+      "stars": 2593,
       "category": "Databases"
     },
     {
@@ -7521,7 +7755,7 @@
       "draft": false,
       "language": "Go",
       "repoDescription": "A cryptocurrency trading bot and framework supporting multiple exchanges written in Golang.",
-      "stars": 3471,
+      "stars": 3472,
       "category": "Exchange and brokerage infrastructure"
     },
     {
@@ -7557,7 +7791,7 @@
       "draft": false,
       "language": "Python",
       "repoDescription": "More than a code graph - an open source index that joins your code to its past bugs, related changes, team decisions and production errors. For Claude Code, Codex, Cursor and any MCP client. Runs locally.",
-      "stars": 8720,
+      "stars": 8726,
       "category": "AI and observability"
     },
     {
@@ -7575,7 +7809,7 @@
       "draft": false,
       "language": "Go",
       "repoDescription": "The Cloud Native Webhooks Gateway",
-      "stars": 2898,
+      "stars": 2899,
       "category": "Backend frameworks"
     },
     {
@@ -7593,7 +7827,7 @@
       "draft": false,
       "language": "TypeScript",
       "repoDescription": "Open-source intelligence layer for AI ROI: OpenTelemetry-native AI agent & LLM observability with evals, guardrails, prompt management, cost & GPU monitoring. Self-host free.",
-      "stars": 3191,
+      "stars": 3192,
       "category": "AI and observability"
     },
     {
@@ -7611,7 +7845,7 @@
       "draft": false,
       "language": "TypeScript",
       "repoDescription": "🔥🔥🔥 Open-source Jira, Linear, Monday, and ClickUp alternative. Plane is a modern project management platform to manage tasks, sprints, docs, and triage.",
-      "stars": 64836,
+      "stars": 64879,
       "category": "Backend frameworks"
     },
     {
@@ -7755,7 +7989,7 @@
       "draft": false,
       "language": "Rust",
       "repoDescription": "A build system and monorepo management tool for the web ecosystem, written in Rust.",
-      "stars": 4256,
+      "stars": 4257,
       "category": "Developer tooling"
     },
     {
@@ -7791,7 +8025,7 @@
       "draft": false,
       "language": "Go",
       "repoDescription": "☸️ The Testing Platform for the agentic SDLC",
-      "stars": 1697,
+      "stars": 1698,
       "category": "AI and observability"
     },
     {
@@ -7827,7 +8061,7 @@
       "draft": false,
       "language": "Go",
       "repoDescription": "The toolkit to pack, ship, store, and deliver container content",
-      "stars": 10749,
+      "stars": 10751,
       "category": "Cloud-native infrastructure"
     },
     {
@@ -7863,7 +8097,7 @@
       "draft": false,
       "language": "Go",
       "repoDescription": "ToolHive is an enterprise-grade platform for running and managing Model Context Protocol (MCP) servers.",
-      "stars": 2423,
+      "stars": 2429,
       "category": "Exchange and brokerage infrastructure"
     },
     {
@@ -7899,7 +8133,7 @@
       "draft": false,
       "language": "Go",
       "repoDescription": "A cryptocurrency trading bot and framework supporting multiple exchanges written in Golang.",
-      "stars": 3471,
+      "stars": 3472,
       "category": "Exchange and brokerage infrastructure"
     },
     {
@@ -7917,7 +8151,7 @@
       "draft": false,
       "language": "C++",
       "repoDescription": "A modern formatting library",
-      "stars": 26042,
+      "stars": 26043,
       "category": "Developer Tooling & CLI"
     },
     {
@@ -7989,7 +8223,7 @@
       "draft": false,
       "language": "Go",
       "repoDescription": "k0s - The Zero Friction Kubernetes",
-      "stars": 6660,
+      "stars": 6662,
       "category": "Cloud-native infrastructure"
     },
     {
@@ -8007,7 +8241,7 @@
       "draft": false,
       "language": "Python",
       "repoDescription": "Open-source secrets manager for AI agents and teams.",
-      "stars": 972,
+      "stars": 974,
       "category": "AI and observability"
     },
     {
@@ -8043,7 +8277,7 @@
       "draft": false,
       "language": "Rust",
       "repoDescription": "The Feldera Incremental Computation Engine",
-      "stars": 2225,
+      "stars": 2227,
       "category": "Distributed systems"
     },
     {
@@ -8061,7 +8295,7 @@
       "draft": false,
       "language": "TypeScript",
       "repoDescription": "The Valkey and Redis monitor that fixes what it finds. Detects the problem, proposes the fix, and runs it after you approve or on its own within limits you set. Then measures whether it helped. Self-hosted or cloud.",
-      "stars": 2010,
+      "stars": 2011,
       "category": "Databases"
     },
     {
@@ -8097,7 +8331,7 @@
       "draft": false,
       "language": "TypeScript",
       "repoDescription": "Open-source status page, incident response and uptime monitoring",
-      "stars": 9335,
+      "stars": 9338,
       "category": "Web & Runtime Infrastructure"
     },
     {
@@ -8133,7 +8367,7 @@
       "draft": false,
       "language": "TypeScript",
       "repoDescription": "🙌 OpenHands: AI-Driven Development",
-      "stars": 96700,
+      "stars": 96756,
       "category": "AI and observability"
     },
     {
@@ -8205,7 +8439,7 @@
       "draft": false,
       "language": "Rust",
       "repoDescription": "The open source and enterprise-ready webhooks service 🦀",
-      "stars": 3544,
+      "stars": 3545,
       "category": "Distributed systems"
     },
     {
@@ -8223,7 +8457,7 @@
       "draft": false,
       "language": "C",
       "repoDescription": "Zstandard - Fast real-time compression algorithm",
-      "stars": 28601,
+      "stars": 28604,
       "category": "Developer tooling"
     },
     {
@@ -8277,7 +8511,7 @@
       "draft": false,
       "language": "Rust",
       "repoDescription": "Apache DataFusion SQL Query Engine",
-      "stars": 9857,
+      "stars": 9861,
       "category": "Databases"
     },
     {
@@ -8403,7 +8637,7 @@
       "draft": false,
       "language": "TypeScript",
       "repoDescription": "The agent-native LLM router for autonomous agents. Every frontier model behind one wallet, <1ms local routing, USDC payments on Base & Solana via x402.",
-      "stars": 6682,
+      "stars": 6683,
       "category": "DeFi and blockchain"
     },
     {
@@ -8601,7 +8835,7 @@
       "draft": false,
       "language": "Python",
       "repoDescription": "Open-source secrets manager for AI agents and teams.",
-      "stars": 972,
+      "stars": 974,
       "category": "AI and observability"
     },
     {
@@ -8799,7 +9033,7 @@
       "draft": false,
       "language": "TypeScript",
       "repoDescription": "The agent-native LLM router for autonomous agents. Every frontier model behind one wallet, <1ms local routing, USDC payments on Base & Solana via x402.",
-      "stars": 6682,
+      "stars": 6683,
       "category": "DeFi and blockchain"
     },
     {
@@ -8961,7 +9195,7 @@
       "draft": false,
       "language": "Go",
       "repoDescription": "SeaweedFS is a distributed storage system for object storage (S3), file systems, Iceberg table buckets, and Lance vector buckets, designed to handle billions of files with O(1) disk access and effortless horizontal scaling.",
-      "stars": 36848,
+      "stars": 36865,
       "category": "Distributed systems"
     },
     {
@@ -8979,7 +9213,7 @@
       "draft": false,
       "language": "Rust",
       "repoDescription": "Developer-friendly OSS embedded retrieval library for multimodal AI. Search More; Manage Less.",
-      "stars": 12172,
+      "stars": 12178,
       "category": "Databases"
     },
     {
@@ -9015,7 +9249,7 @@
       "draft": true,
       "language": "TypeScript",
       "repoDescription": "🙌 OpenHands: AI-Driven Development",
-      "stars": 96700,
+      "stars": 96756,
       "category": "AI and observability"
     },
     {
@@ -9033,7 +9267,7 @@
       "draft": false,
       "language": "Go",
       "repoDescription": "The toolkit to pack, ship, store, and deliver container content",
-      "stars": 10749,
+      "stars": 10751,
       "category": "Cloud-native infrastructure"
     },
     {
@@ -9051,7 +9285,7 @@
       "draft": false,
       "language": "JavaScript",
       "repoDescription": "Free offline-first open source POS and billing software for retail and restaurants. AGPL-3.0-only source; packages include separately licensed components.",
-      "stars": 69,
+      "stars": 71,
       "category": "Other"
     },
     {
@@ -9123,7 +9357,7 @@
       "draft": false,
       "language": "TypeScript",
       "repoDescription": "Resolve production issues, fast. An open source observability platform unifying session replays, logs, metrics, traces and errors powered by ClickHouse and OpenTelemetry.",
-      "stars": 10197,
+      "stars": 10201,
       "category": "Databases"
     },
     {
@@ -9195,7 +9429,7 @@
       "draft": false,
       "language": "TypeScript",
       "repoDescription": "Database-Backed Durable TypeScript Workflows",
-      "stars": 1489,
+      "stars": 1490,
       "category": "Databases"
     },
     {
@@ -9213,7 +9447,7 @@
       "draft": false,
       "language": "Go",
       "repoDescription": "The task manager you actually own.",
-      "stars": 6510,
+      "stars": 6518,
       "category": "Web & Runtime Infrastructure"
     },
     {
@@ -9231,7 +9465,7 @@
       "draft": false,
       "language": "TypeScript",
       "repoDescription": "Database-Backed Durable TypeScript Workflows",
-      "stars": 1489,
+      "stars": 1490,
       "category": "Databases"
     },
     {
@@ -9249,7 +9483,7 @@
       "draft": false,
       "language": "TypeScript",
       "repoDescription": "Database-Backed Durable TypeScript Workflows",
-      "stars": 1489,
+      "stars": 1490,
       "category": "Databases"
     },
     {
@@ -9285,7 +9519,7 @@
       "draft": false,
       "language": "JavaScript",
       "repoDescription": "Connect APIs, remarkably fast.  Free for developers.",
-      "stars": 11824,
+      "stars": 11828,
       "category": "Web & Runtime Infrastructure"
     },
     {
@@ -9321,7 +9555,7 @@
       "draft": false,
       "language": "Go",
       "repoDescription": "NetBird securely connects people, machines and AI agents across any network with one identity-based Zero Trust platform. Powered by peer-to-peer WireGuard®",
-      "stars": 32358,
+      "stars": 32448,
       "category": "Cloud-native infrastructure"
     },
     {
@@ -9357,7 +9591,7 @@
       "draft": false,
       "language": "Rust",
       "repoDescription": "Developer-friendly OSS embedded retrieval library for multimodal AI. Search More; Manage Less.",
-      "stars": 12172,
+      "stars": 12178,
       "category": "Databases"
     },
     {
@@ -9411,7 +9645,7 @@
       "draft": false,
       "language": "Rust",
       "repoDescription": "Development at the speed of light",
-      "stars": 25636,
+      "stars": 25633,
       "category": "Databases & Storage"
     },
     {
@@ -9483,7 +9717,7 @@
       "draft": false,
       "language": "Rust",
       "repoDescription": "HelixDB is an OLTP graph database with native vector and full-text search built in Rust on Object Storage.",
-      "stars": 6416,
+      "stars": 6420,
       "category": "Databases"
     },
     {
@@ -9537,7 +9771,7 @@
       "draft": false,
       "language": "Go",
       "repoDescription": "The leading workflow orchestration platform.  Run stateful step functions and AI workflows on serverless, servers, or the edge.",
-      "stars": 6172,
+      "stars": 6173,
       "category": "Distributed systems"
     },
     {
@@ -9573,7 +9807,7 @@
       "draft": false,
       "language": "TypeScript",
       "repoDescription": "Open source observability platform for logs, metrics, traces, RUM (web, android, ios), Session replay, pipelines, SLO and LLM observability. A sophisticated, simple and highly performant alternative to Datadog, Splunk, and Elasticsearch with 140x lower storage costs and single binary deployment.",
-      "stars": 23554,
+      "stars": 23567,
       "category": "AI and observability"
     },
     {
@@ -9591,7 +9825,7 @@
       "draft": false,
       "language": "C++",
       "repoDescription": "ClickHouse® is a real-time analytics database management system",
-      "stars": 51825,
+      "stars": 51847,
       "category": "Databases"
     },
     {
@@ -9627,7 +9861,7 @@
       "draft": false,
       "language": "TypeScript",
       "repoDescription": "Open-source reverse proxy and VPN replacement built on WireGuard®. Identity-aware, zero-trust access to private apps, servers, and AI models from anywhere, without opening ports.",
-      "stars": 24451,
+      "stars": 24478,
       "category": "Cloud-native infrastructure"
     },
     {
@@ -9645,7 +9879,7 @@
       "draft": false,
       "language": "Go",
       "repoDescription": "Temporal Go SDK",
-      "stars": 1022,
+      "stars": 1023,
       "category": "Distributed systems"
     },
     {
@@ -9663,7 +9897,7 @@
       "draft": false,
       "language": "Go",
       "repoDescription": "ToolHive is an enterprise-grade platform for running and managing Model Context Protocol (MCP) servers.",
-      "stars": 2423,
+      "stars": 2429,
       "category": "AI and observability"
     },
     {
@@ -9699,7 +9933,7 @@
       "draft": false,
       "language": "C",
       "repoDescription": "Zstandard - Fast real-time compression algorithm",
-      "stars": 28601,
+      "stars": 28604,
       "category": "Developer Tooling & CLI"
     },
     {
@@ -9717,7 +9951,7 @@
       "draft": false,
       "language": "JavaScript",
       "repoDescription": "Connect APIs, remarkably fast.  Free for developers.",
-      "stars": 11824,
+      "stars": 11828,
       "category": "Web & Runtime Infrastructure"
     },
     {
@@ -9789,7 +10023,7 @@
       "draft": false,
       "language": "TypeScript",
       "repoDescription": "🧑‍🚀 Authentication and authorization infrastructure for SaaS and AI apps, built on OIDC and OAuth 2.1 with multi-tenancy, SSO, and RBAC.",
-      "stars": 15102,
+      "stars": 15107,
       "category": "Web & Runtime Infrastructure"
     },
     {
@@ -9933,7 +10167,7 @@
       "draft": false,
       "language": "Go",
       "repoDescription": "NetBird securely connects people, machines and AI agents across any network with one identity-based Zero Trust platform. Powered by peer-to-peer WireGuard®",
-      "stars": 32358,
+      "stars": 32448,
       "category": "Cloud-native infrastructure"
     },
     {
@@ -9951,7 +10185,7 @@
       "draft": false,
       "language": "Go",
       "repoDescription": "☸️ The Testing Platform for the agentic SDLC",
-      "stars": 1697,
+      "stars": 1698,
       "category": "AI and observability"
     },
     {
@@ -9987,7 +10221,7 @@
       "draft": false,
       "language": "Go",
       "repoDescription": "The leading workflow orchestration platform.  Run stateful step functions and AI workflows on serverless, servers, or the edge.",
-      "stars": 6172,
+      "stars": 6173,
       "category": "Distributed systems"
     },
     {
@@ -10023,7 +10257,7 @@
       "draft": false,
       "language": "TypeScript",
       "repoDescription": "Open-source headless commerce platform built with TypeScript, NestJS, React, and GraphQL",
-      "stars": 8673,
+      "stars": 8674,
       "category": "Backend frameworks"
     },
     {
@@ -10041,7 +10275,7 @@
       "draft": false,
       "language": "Go",
       "repoDescription": "The leading workflow orchestration platform.  Run stateful step functions and AI workflows on serverless, servers, or the edge.",
-      "stars": 6172,
+      "stars": 6173,
       "category": "Distributed systems"
     },
     {
@@ -10095,7 +10329,7 @@
       "draft": false,
       "language": "TypeScript",
       "repoDescription": "The agent-native LLM router for autonomous agents. Every frontier model behind one wallet, <1ms local routing, USDC payments on Base & Solana via x402.",
-      "stars": 6682,
+      "stars": 6683,
       "category": "DeFi and blockchain"
     },
     {
@@ -10149,7 +10383,7 @@
       "draft": false,
       "language": "Go",
       "repoDescription": "NetBird securely connects people, machines and AI agents across any network with one identity-based Zero Trust platform. Powered by peer-to-peer WireGuard®",
-      "stars": 32358,
+      "stars": 32448,
       "category": "Cloud-native infrastructure"
     },
     {
@@ -10185,7 +10419,7 @@
       "draft": false,
       "language": "Rust",
       "repoDescription": "A build system and monorepo management tool for the web ecosystem, written in Rust.",
-      "stars": 4256,
+      "stars": 4257,
       "category": "Developer tooling"
     },
     {
@@ -10239,7 +10473,7 @@
       "draft": false,
       "language": "Go",
       "repoDescription": "Temporal Go SDK",
-      "stars": 1022,
+      "stars": 1023,
       "category": "Distributed systems"
     },
     {
@@ -10275,7 +10509,7 @@
       "draft": false,
       "language": "Go",
       "repoDescription": "Temporal Go SDK",
-      "stars": 1022,
+      "stars": 1023,
       "category": "Distributed systems"
     },
     {
@@ -10293,7 +10527,7 @@
       "draft": false,
       "language": "Go",
       "repoDescription": "Temporal Go SDK",
-      "stars": 1022,
+      "stars": 1023,
       "category": "Distributed systems"
     },
     {
@@ -10311,7 +10545,7 @@
       "draft": false,
       "language": "Rust",
       "repoDescription": "Development at the speed of light",
-      "stars": 25636,
+      "stars": 25633,
       "category": "Databases & Storage"
     },
     {
@@ -10329,7 +10563,7 @@
       "draft": false,
       "language": "Go",
       "repoDescription": "A cryptocurrency trading bot and framework supporting multiple exchanges written in Golang.",
-      "stars": 3471,
+      "stars": 3472,
       "category": "Exchange and brokerage infrastructure"
     },
     {
@@ -10365,7 +10599,7 @@
       "draft": false,
       "language": "Go",
       "repoDescription": "SeaweedFS is a distributed storage system for object storage (S3), file systems, Iceberg table buckets, and Lance vector buckets, designed to handle billions of files with O(1) disk access and effortless horizontal scaling.",
-      "stars": 36848,
+      "stars": 36865,
       "category": "Distributed systems"
     },
     {
@@ -10401,7 +10635,7 @@
       "draft": false,
       "language": "TypeScript",
       "repoDescription": "The Open Source Firebase Alternative with GraphQL.",
-      "stars": 9421,
+      "stars": 9423,
       "category": "Web & Runtime Infrastructure"
     },
     {
@@ -10419,7 +10653,7 @@
       "draft": false,
       "language": "Rust",
       "repoDescription": "The open source and enterprise-ready webhooks service 🦀",
-      "stars": 3544,
+      "stars": 3545,
       "category": "Distributed systems"
     },
     {
@@ -10437,7 +10671,7 @@
       "draft": false,
       "language": "Go",
       "repoDescription": "SeaweedFS is a distributed storage system for object storage (S3), file systems, Iceberg table buckets, and Lance vector buckets, designed to handle billions of files with O(1) disk access and effortless horizontal scaling.",
-      "stars": 36848,
+      "stars": 36865,
       "category": "Distributed systems"
     },
     {
@@ -10473,7 +10707,7 @@
       "draft": false,
       "language": "TypeScript",
       "repoDescription": "Open-source status page, incident response and uptime monitoring",
-      "stars": 9335,
+      "stars": 9338,
       "category": "Web & Runtime Infrastructure"
     },
     {
@@ -10509,7 +10743,7 @@
       "draft": false,
       "language": "TypeScript",
       "repoDescription": "Open-source status page, incident response and uptime monitoring",
-      "stars": 9335,
+      "stars": 9338,
       "category": "Web & Runtime Infrastructure"
     },
     {
@@ -10527,7 +10761,7 @@
       "draft": false,
       "language": "TypeScript",
       "repoDescription": "Open-source status page, incident response and uptime monitoring",
-      "stars": 9335,
+      "stars": 9338,
       "category": "Backend frameworks"
     },
     {
@@ -10563,7 +10797,7 @@
       "draft": false,
       "language": "TypeScript",
       "repoDescription": "Open-source status page, incident response and uptime monitoring",
-      "stars": 9335,
+      "stars": 9338,
       "category": "Web & Runtime Infrastructure"
     },
     {
@@ -10581,7 +10815,7 @@
       "draft": false,
       "language": "Rust",
       "repoDescription": "The open source and enterprise-ready webhooks service 🦀",
-      "stars": 3544,
+      "stars": 3545,
       "category": "Distributed systems"
     },
     {
@@ -10689,7 +10923,7 @@
       "draft": false,
       "language": "Rust",
       "repoDescription": "The open-source observability database. One columnar engine for metrics, logs, and traces, on object storage.",
-      "stars": 6935,
+      "stars": 6937,
       "category": "Databases"
     },
     {
@@ -10761,7 +10995,7 @@
       "draft": false,
       "language": "Go",
       "repoDescription": "A cryptocurrency trading bot and framework supporting multiple exchanges written in Golang.",
-      "stars": 3471,
+      "stars": 3472,
       "category": "Exchange and brokerage infrastructure"
     },
     {
@@ -10779,7 +11013,7 @@
       "draft": false,
       "language": "JavaScript",
       "repoDescription": "Free offline-first open source POS and billing software for retail and restaurants. AGPL-3.0-only source; packages include separately licensed components.",
-      "stars": 69,
+      "stars": 71,
       "category": "Other"
     },
     {
@@ -10851,7 +11085,7 @@
       "draft": false,
       "language": "TypeScript",
       "repoDescription": "The AI-Engineering Foundation Framework for business apps: open-source TypeScript, with multi-tenancy, RBAC, events and domain modules already decided as conventions and specs, so Cursor, Claude Code and Codex build features instead of re-deciding architecture. Start with 80% done.",
-      "stars": 2076,
+      "stars": 2081,
       "category": "Quantitative trading"
     },
     {
@@ -10923,7 +11157,7 @@
       "draft": false,
       "language": "TypeScript",
       "repoDescription": "Resolve production issues, fast. An open source observability platform unifying session replays, logs, metrics, traces and errors powered by ClickHouse and OpenTelemetry.",
-      "stars": 10197,
+      "stars": 10201,
       "category": "Databases"
     },
     {
@@ -10941,7 +11175,7 @@
       "draft": false,
       "language": "TypeScript",
       "repoDescription": "The missing UI for Helm - visualize your releases",
-      "stars": 5878,
+      "stars": 5881,
       "category": "Cloud-native infrastructure"
     },
     {
@@ -10959,7 +11193,7 @@
       "draft": false,
       "language": "TypeScript",
       "repoDescription": "The missing UI for Helm - visualize your releases",
-      "stars": 5878,
+      "stars": 5881,
       "category": "Cloud-native infrastructure"
     },
     {
@@ -10977,7 +11211,7 @@
       "draft": false,
       "language": "JavaScript",
       "repoDescription": "Free offline-first open source POS and billing software for retail and restaurants. AGPL-3.0-only source; packages include separately licensed components.",
-      "stars": 69,
+      "stars": 71,
       "category": "Other"
     },
     {
@@ -11013,7 +11247,7 @@
       "draft": false,
       "language": "Rust",
       "repoDescription": "A build system and monorepo management tool for the web ecosystem, written in Rust.",
-      "stars": 4256,
+      "stars": 4257,
       "category": "Developer tooling"
     },
     {
@@ -11233,60 +11467,6 @@
       "category": "Backend frameworks"
     },
     {
-      "id": 6489470139,
-      "number": 2355,
-      "title": "fix(lavaslices): avoid out-of-range panic at percentile rank 1",
-      "repo": "lavanet/lava",
-      "org": "lavanet",
-      "url": "https://github.com/lavanet/lava/pull/2355",
-      "status": "open",
-      "createdAt": "2026-11-19T12:22:05Z",
-      "mergedAt": null,
-      "updatedAt": "2026-11-19T12:23:54Z",
-      "closedAt": null,
-      "draft": false,
-      "language": "Unknown",
-      "repoDescription": "",
-      "stars": 0,
-      "category": "Other"
-    },
-    {
-      "id": 6489373510,
-      "number": 464,
-      "title": "ratelimiter: derive autotune attempt buckets from nanoseconds",
-      "repo": "drpcorg/nodecore",
-      "org": "drpcorg",
-      "url": "https://github.com/drpcorg/nodecore/pull/464",
-      "status": "open",
-      "createdAt": "2026-11-19T12:16:49Z",
-      "mergedAt": null,
-      "updatedAt": "2026-11-19T12:16:49Z",
-      "closedAt": null,
-      "draft": false,
-      "language": "Unknown",
-      "repoDescription": "",
-      "stars": 0,
-      "category": "Web & Runtime Infrastructure"
-    },
-    {
-      "id": 6489362992,
-      "number": 1544,
-      "title": "fix(valid): reject non-finite percentage and IQR boundaries",
-      "repo": "bencherdev/bencher",
-      "org": "bencherdev",
-      "url": "https://github.com/bencherdev/bencher/pull/1544",
-      "status": "open",
-      "createdAt": "2026-11-19T12:16:14Z",
-      "mergedAt": null,
-      "updatedAt": "2026-11-19T12:16:14Z",
-      "closedAt": null,
-      "draft": false,
-      "language": "Unknown",
-      "repoDescription": "",
-      "stars": 0,
-      "category": "Other"
-    },
-    {
       "id": 6486292574,
       "number": 621,
       "title": "fix(compression): dedupe large blocks by full content",
@@ -11301,44 +11481,8 @@
       "draft": false,
       "language": "TypeScript",
       "repoDescription": "The agent-native LLM router for autonomous agents. Every frontier model behind one wallet, <1ms local routing, USDC payments on Base & Solana via x402.",
-      "stars": 6682,
+      "stars": 6683,
       "category": "DeFi and blockchain"
-    },
-    {
-      "id": 6488266222,
-      "number": 3558,
-      "title": "fix(batchprocessor): reject Push after stop instead of panicking",
-      "repo": "wundergraph/cosmo",
-      "org": "wundergraph",
-      "url": "https://github.com/wundergraph/cosmo/pull/3558",
-      "status": "open",
-      "createdAt": "2026-11-19T11:11:32Z",
-      "mergedAt": null,
-      "updatedAt": "2026-11-19T11:17:01Z",
-      "closedAt": null,
-      "draft": false,
-      "language": "TypeScript",
-      "repoDescription": "The open-source solution to building, maintaining, and collaborating on GraphQL Federation at Scale. The alternative to Apollo Studio and GraphOS.",
-      "stars": 1298,
-      "category": "Developer tooling"
-    },
-    {
-      "id": 6487856713,
-      "number": 548,
-      "title": "fix(v2): decode where document filters instead of recursing in UnmarshalJSON",
-      "repo": "amikos-tech/chroma-go",
-      "org": "amikos-tech",
-      "url": "https://github.com/amikos-tech/chroma-go/pull/548",
-      "status": "open",
-      "createdAt": "2026-11-19T10:48:34Z",
-      "mergedAt": null,
-      "updatedAt": "2026-11-19T10:48:35Z",
-      "closedAt": null,
-      "draft": false,
-      "language": "Go",
-      "repoDescription": "The Go client for Chroma vector database",
-      "stars": 213,
-      "category": "Databases"
     },
     {
       "id": 6486385617,
@@ -11355,7 +11499,7 @@
       "draft": false,
       "language": "Go",
       "repoDescription": "☸️ The Testing Platform for the agentic SDLC",
-      "stars": 1697,
+      "stars": 1698,
       "category": "AI and observability"
     },
     {
@@ -11391,7 +11535,7 @@
       "draft": false,
       "language": "Rust",
       "repoDescription": "The open-source observability database. One columnar engine for metrics, logs, and traces, on object storage.",
-      "stars": 6935,
+      "stars": 6937,
       "category": "Databases"
     },
     {
@@ -11409,7 +11553,7 @@
       "draft": false,
       "language": "TypeScript",
       "repoDescription": "The agent-native LLM router for autonomous agents. Every frontier model behind one wallet, <1ms local routing, USDC payments on Base & Solana via x402.",
-      "stars": 6682,
+      "stars": 6683,
       "category": "DeFi and blockchain"
     },
     {
@@ -11427,7 +11571,7 @@
       "draft": false,
       "language": "Rust",
       "repoDescription": "Development at the speed of light",
-      "stars": 25636,
+      "stars": 25633,
       "category": "Distributed systems"
     },
     {
@@ -11445,7 +11589,7 @@
       "draft": false,
       "language": "Go",
       "repoDescription": "k0s - The Zero Friction Kubernetes",
-      "stars": 6660,
+      "stars": 6662,
       "category": "Cloud-native infrastructure"
     },
     {
@@ -11553,7 +11697,7 @@
       "draft": false,
       "language": "TypeScript",
       "repoDescription": "The official JavaScript (Node) library for the ElevenLabs API.",
-      "stars": 458,
+      "stars": 459,
       "category": "Web & Runtime Infrastructure"
     },
     {
@@ -11571,7 +11715,7 @@
       "draft": false,
       "language": "Go",
       "repoDescription": "☸️ The Testing Platform for the agentic SDLC",
-      "stars": 1697,
+      "stars": 1698,
       "category": "AI and observability"
     },
     {
@@ -11589,7 +11733,7 @@
       "draft": false,
       "language": "Go",
       "repoDescription": "SeaweedFS is a distributed storage system for object storage (S3), file systems, Iceberg table buckets, and Lance vector buckets, designed to handle billions of files with O(1) disk access and effortless horizontal scaling.",
-      "stars": 36848,
+      "stars": 36865,
       "category": "Distributed systems"
     },
     {
@@ -11607,7 +11751,7 @@
       "draft": false,
       "language": "TypeScript",
       "repoDescription": "The agent-native LLM router for autonomous agents. Every frontier model behind one wallet, <1ms local routing, USDC payments on Base & Solana via x402.",
-      "stars": 6682,
+      "stars": 6683,
       "category": "DeFi and blockchain"
     },
     {
@@ -11625,7 +11769,7 @@
       "draft": false,
       "language": "TypeScript",
       "repoDescription": "The agent-native LLM router for autonomous agents. Every frontier model behind one wallet, <1ms local routing, USDC payments on Base & Solana via x402.",
-      "stars": 6682,
+      "stars": 6683,
       "category": "DeFi and blockchain"
     },
     {
@@ -11643,7 +11787,7 @@
       "draft": false,
       "language": "TypeScript",
       "repoDescription": "The agent-native LLM router for autonomous agents. Every frontier model behind one wallet, <1ms local routing, USDC payments on Base & Solana via x402.",
-      "stars": 6682,
+      "stars": 6683,
       "category": "DeFi and blockchain"
     },
     {
@@ -11751,7 +11895,7 @@
       "draft": false,
       "language": "Go",
       "repoDescription": "A cryptocurrency trading bot and framework supporting multiple exchanges written in Golang.",
-      "stars": 3471,
+      "stars": 3472,
       "category": "Exchange and brokerage infrastructure"
     },
     {
@@ -11787,7 +11931,7 @@
       "draft": false,
       "language": "Go",
       "repoDescription": "A cryptocurrency trading bot and framework supporting multiple exchanges written in Golang.",
-      "stars": 3471,
+      "stars": 3472,
       "category": "Exchange and brokerage infrastructure"
     },
     {
@@ -11823,7 +11967,7 @@
       "draft": false,
       "language": "C++",
       "repoDescription": "ClickHouse® is a real-time analytics database management system",
-      "stars": 51825,
+      "stars": 51847,
       "category": "Databases"
     },
     {
@@ -11859,7 +12003,7 @@
       "draft": false,
       "language": "C++",
       "repoDescription": "A modern formatting library",
-      "stars": 26042,
+      "stars": 26043,
       "category": "Developer Tooling & CLI"
     },
     {
@@ -11913,7 +12057,7 @@
       "draft": false,
       "language": "Go",
       "repoDescription": "The task manager you actually own.",
-      "stars": 6510,
+      "stars": 6518,
       "category": "Databases & Storage"
     },
     {
@@ -12057,7 +12201,7 @@
       "draft": false,
       "language": "Rust",
       "repoDescription": "Bionic is sovereign Agentic AI for the enterprise — Runs on-premise and can securely work with your sensitive data and systems.",
-      "stars": 2438,
+      "stars": 2440,
       "category": "AI and observability"
     },
     {
@@ -12147,7 +12291,7 @@
       "draft": false,
       "language": "C",
       "repoDescription": "Zstandard - Fast real-time compression algorithm",
-      "stars": 28601,
+      "stars": 28604,
       "category": "Developer Tooling & CLI"
     },
     {
@@ -12165,7 +12309,7 @@
       "draft": false,
       "language": "Go",
       "repoDescription": "SeaweedFS is a distributed storage system for object storage (S3), file systems, Iceberg table buckets, and Lance vector buckets, designed to handle billions of files with O(1) disk access and effortless horizontal scaling.",
-      "stars": 36848,
+      "stars": 36865,
       "category": "Distributed systems"
     },
     {
@@ -12183,7 +12327,7 @@
       "draft": false,
       "language": "Go",
       "repoDescription": "SeaweedFS is a distributed storage system for object storage (S3), file systems, Iceberg table buckets, and Lance vector buckets, designed to handle billions of files with O(1) disk access and effortless horizontal scaling.",
-      "stars": 36848,
+      "stars": 36865,
       "category": "Distributed systems"
     },
     {
@@ -12255,7 +12399,7 @@
       "draft": false,
       "language": "TypeScript",
       "repoDescription": "The missing UI for Helm - visualize your releases",
-      "stars": 5878,
+      "stars": 5881,
       "category": "Cloud-native infrastructure"
     },
     {
@@ -12291,7 +12435,7 @@
       "draft": false,
       "language": "TypeScript",
       "repoDescription": "Open-source headless commerce platform built with TypeScript, NestJS, React, and GraphQL",
-      "stars": 8673,
+      "stars": 8674,
       "category": "Backend frameworks"
     },
     {
@@ -12309,7 +12453,7 @@
       "draft": false,
       "language": "Rust",
       "repoDescription": "HelixDB is an OLTP graph database with native vector and full-text search built in Rust on Object Storage.",
-      "stars": 6416,
+      "stars": 6420,
       "category": "Databases"
     },
     {
@@ -12327,7 +12471,7 @@
       "draft": false,
       "language": "TypeScript",
       "repoDescription": "Open-source headless commerce platform built with TypeScript, NestJS, React, and GraphQL",
-      "stars": 8673,
+      "stars": 8674,
       "category": "Databases"
     },
     {
@@ -12435,7 +12579,7 @@
       "draft": false,
       "language": "TypeScript",
       "repoDescription": "Database-Backed Durable TypeScript Workflows",
-      "stars": 1489,
+      "stars": 1490,
       "category": "Databases"
     },
     {
@@ -12453,7 +12597,7 @@
       "draft": false,
       "language": "Rust",
       "repoDescription": "Development at the speed of light",
-      "stars": 25636,
+      "stars": 25633,
       "category": "Developer tooling"
     },
     {
@@ -12525,7 +12669,7 @@
       "draft": false,
       "language": "Go",
       "repoDescription": "A cryptocurrency trading bot and framework supporting multiple exchanges written in Golang.",
-      "stars": 3471,
+      "stars": 3472,
       "category": "Exchange and brokerage infrastructure"
     },
     {
@@ -12543,7 +12687,7 @@
       "draft": false,
       "language": "Go",
       "repoDescription": "A cryptocurrency trading bot and framework supporting multiple exchanges written in Golang.",
-      "stars": 3471,
+      "stars": 3472,
       "category": "Exchange and brokerage infrastructure"
     },
     {
@@ -12561,7 +12705,7 @@
       "draft": false,
       "language": "Go",
       "repoDescription": "A cryptocurrency trading bot and framework supporting multiple exchanges written in Golang.",
-      "stars": 3471,
+      "stars": 3472,
       "category": "Exchange and brokerage infrastructure"
     },
     {
@@ -12579,7 +12723,7 @@
       "draft": false,
       "language": "Go",
       "repoDescription": "SeaweedFS is a distributed storage system for object storage (S3), file systems, Iceberg table buckets, and Lance vector buckets, designed to handle billions of files with O(1) disk access and effortless horizontal scaling.",
-      "stars": 36848,
+      "stars": 36865,
       "category": "Distributed systems"
     },
     {
@@ -12651,7 +12795,7 @@
       "draft": false,
       "language": "TypeScript",
       "repoDescription": "Open-source status page, incident response and uptime monitoring",
-      "stars": 9335,
+      "stars": 9338,
       "category": "Developer tooling"
     },
     {
@@ -12669,7 +12813,7 @@
       "draft": false,
       "language": "TypeScript",
       "repoDescription": "Open-source status page, incident response and uptime monitoring",
-      "stars": 9335,
+      "stars": 9338,
       "category": "Web & Runtime Infrastructure"
     },
     {
@@ -12687,7 +12831,7 @@
       "draft": false,
       "language": "Rust",
       "repoDescription": "The Feldera Incremental Computation Engine",
-      "stars": 2225,
+      "stars": 2227,
       "category": "Distributed systems"
     },
     {
@@ -12705,7 +12849,7 @@
       "draft": false,
       "language": "TypeScript",
       "repoDescription": "TinaCMS is the leading open-source headless CMS that supports Markdown and Visual Editing. Your content is stored in your own GitHub repo 🦙 ❤️",
-      "stars": 13916,
+      "stars": 13918,
       "category": "Databases & Storage"
     },
     {
@@ -12723,7 +12867,7 @@
       "draft": false,
       "language": "Go",
       "repoDescription": "SeaweedFS is a distributed storage system for object storage (S3), file systems, Iceberg table buckets, and Lance vector buckets, designed to handle billions of files with O(1) disk access and effortless horizontal scaling.",
-      "stars": 36848,
+      "stars": 36865,
       "category": "Distributed systems"
     },
     {
@@ -12759,7 +12903,7 @@
       "draft": false,
       "language": "Go",
       "repoDescription": "SeaweedFS is a distributed storage system for object storage (S3), file systems, Iceberg table buckets, and Lance vector buckets, designed to handle billions of files with O(1) disk access and effortless horizontal scaling.",
-      "stars": 36848,
+      "stars": 36865,
       "category": "Distributed systems"
     },
     {
@@ -12777,7 +12921,7 @@
       "draft": false,
       "language": "Go",
       "repoDescription": "SeaweedFS is a distributed storage system for object storage (S3), file systems, Iceberg table buckets, and Lance vector buckets, designed to handle billions of files with O(1) disk access and effortless horizontal scaling.",
-      "stars": 36848,
+      "stars": 36865,
       "category": "Distributed systems"
     },
     {
@@ -12831,7 +12975,7 @@
       "draft": false,
       "language": "Go",
       "repoDescription": "A cryptocurrency trading bot and framework supporting multiple exchanges written in Golang.",
-      "stars": 3471,
+      "stars": 3472,
       "category": "Exchange and brokerage infrastructure"
     },
     {
@@ -12849,7 +12993,7 @@
       "draft": false,
       "language": "Python",
       "repoDescription": "Prefect is a workflow orchestration framework for building resilient data pipelines in Python.",
-      "stars": 24405,
+      "stars": 24415,
       "category": "AI and observability"
     },
     {
@@ -12867,7 +13011,7 @@
       "draft": false,
       "language": "Go",
       "repoDescription": "SeaweedFS is a distributed storage system for object storage (S3), file systems, Iceberg table buckets, and Lance vector buckets, designed to handle billions of files with O(1) disk access and effortless horizontal scaling.",
-      "stars": 36848,
+      "stars": 36865,
       "category": "Distributed systems"
     },
     {
@@ -12939,7 +13083,7 @@
       "draft": false,
       "language": "TypeScript",
       "repoDescription": "The agent-native LLM router for autonomous agents. Every frontier model behind one wallet, <1ms local routing, USDC payments on Base & Solana via x402.",
-      "stars": 6682,
+      "stars": 6683,
       "category": "DeFi and blockchain"
     },
     {
@@ -13029,7 +13173,7 @@
       "draft": false,
       "language": "Go",
       "repoDescription": "SeaweedFS is a distributed storage system for object storage (S3), file systems, Iceberg table buckets, and Lance vector buckets, designed to handle billions of files with O(1) disk access and effortless horizontal scaling.",
-      "stars": 36848,
+      "stars": 36865,
       "category": "Distributed systems"
     },
     {
@@ -13047,7 +13191,7 @@
       "draft": false,
       "language": "TypeScript",
       "repoDescription": "Resolve production issues, fast. An open source observability platform unifying session replays, logs, metrics, traces and errors powered by ClickHouse and OpenTelemetry.",
-      "stars": 10197,
+      "stars": 10201,
       "category": "Databases"
     },
     {
@@ -13119,7 +13263,7 @@
       "draft": false,
       "language": "TypeScript",
       "repoDescription": "The agent-native LLM router for autonomous agents. Every frontier model behind one wallet, <1ms local routing, USDC payments on Base & Solana via x402.",
-      "stars": 6682,
+      "stars": 6683,
       "category": "DeFi and blockchain"
     },
     {
@@ -13137,7 +13281,7 @@
       "draft": false,
       "language": "TypeScript",
       "repoDescription": "The agent-native LLM router for autonomous agents. Every frontier model behind one wallet, <1ms local routing, USDC payments on Base & Solana via x402.",
-      "stars": 6682,
+      "stars": 6683,
       "category": "DeFi and blockchain"
     },
     {
@@ -13173,7 +13317,7 @@
       "draft": false,
       "language": "Rust",
       "repoDescription": "A SQL database in Rust: SQLite-compatible, now also speaking Postgres (experimental). The LLVM of databases.",
-      "stars": 25745,
+      "stars": 25756,
       "category": "Databases"
     },
     {
@@ -13191,7 +13335,7 @@
       "draft": false,
       "language": "Go",
       "repoDescription": "SeaweedFS is a distributed storage system for object storage (S3), file systems, Iceberg table buckets, and Lance vector buckets, designed to handle billions of files with O(1) disk access and effortless horizontal scaling.",
-      "stars": 36848,
+      "stars": 36865,
       "category": "Distributed systems"
     },
     {
@@ -13209,7 +13353,7 @@
       "draft": false,
       "language": "Go",
       "repoDescription": "SeaweedFS is a distributed storage system for object storage (S3), file systems, Iceberg table buckets, and Lance vector buckets, designed to handle billions of files with O(1) disk access and effortless horizontal scaling.",
-      "stars": 36848,
+      "stars": 36865,
       "category": "Distributed systems"
     },
     {
@@ -13245,7 +13389,7 @@
       "draft": false,
       "language": "C",
       "repoDescription": "A maintained, feature-rich and performance oriented, neofetch like system information tool.",
-      "stars": 25775,
+      "stars": 25783,
       "category": "Developer tooling"
     },
     {
@@ -13317,7 +13461,7 @@
       "draft": false,
       "language": "Python",
       "repoDescription": "Python SQL Parser and Transpiler",
-      "stars": 9915,
+      "stars": 9920,
       "category": "Databases"
     },
     {
@@ -13353,7 +13497,7 @@
       "draft": false,
       "language": "TypeScript",
       "repoDescription": "The Open Source Firebase Alternative with GraphQL.",
-      "stars": 9421,
+      "stars": 9423,
       "category": "Web & Runtime Infrastructure"
     },
     {
@@ -13425,7 +13569,7 @@
       "draft": false,
       "language": "TypeScript",
       "repoDescription": "Open-source headless commerce platform built with TypeScript, NestJS, React, and GraphQL",
-      "stars": 8673,
+      "stars": 8674,
       "category": "Backend frameworks"
     },
     {
@@ -13479,7 +13623,7 @@
       "draft": false,
       "language": "Rust",
       "repoDescription": "Bionic is sovereign Agentic AI for the enterprise — Runs on-premise and can securely work with your sensitive data and systems.",
-      "stars": 2438,
+      "stars": 2440,
       "category": "Exchange and brokerage infrastructure"
     },
     {
@@ -13497,7 +13641,7 @@
       "draft": false,
       "language": "TypeScript",
       "repoDescription": "Open-source reverse proxy and VPN replacement built on WireGuard®. Identity-aware, zero-trust access to private apps, servers, and AI models from anywhere, without opening ports.",
-      "stars": 24451,
+      "stars": 24478,
       "category": "Cloud-native infrastructure"
     },
     {
@@ -13551,7 +13695,7 @@
       "draft": false,
       "language": "C++",
       "repoDescription": "",
-      "stars": 1422,
+      "stars": 1423,
       "category": "Developer Tooling & CLI"
     },
     {
@@ -13569,7 +13713,7 @@
       "draft": false,
       "language": "Python",
       "repoDescription": "Python SQL Parser and Transpiler",
-      "stars": 9915,
+      "stars": 9920,
       "category": "Databases"
     },
     {
@@ -13587,7 +13731,7 @@
       "draft": false,
       "language": "Python",
       "repoDescription": "Open-source secrets manager for AI agents and teams.",
-      "stars": 972,
+      "stars": 974,
       "category": "AI and observability"
     },
     {
@@ -13659,7 +13803,7 @@
       "draft": false,
       "language": "TypeScript",
       "repoDescription": "Database-Backed Durable TypeScript Workflows",
-      "stars": 1489,
+      "stars": 1490,
       "category": "Databases"
     },
     {
@@ -13695,7 +13839,7 @@
       "draft": false,
       "language": "Go",
       "repoDescription": "SeaweedFS is a distributed storage system for object storage (S3), file systems, Iceberg table buckets, and Lance vector buckets, designed to handle billions of files with O(1) disk access and effortless horizontal scaling.",
-      "stars": 36848,
+      "stars": 36865,
       "category": "Distributed systems"
     },
     {
@@ -13731,7 +13875,7 @@
       "draft": false,
       "language": "Rust",
       "repoDescription": "A SQL database in Rust: SQLite-compatible, now also speaking Postgres (experimental). The LLVM of databases.",
-      "stars": 25745,
+      "stars": 25756,
       "category": "Databases"
     },
     {
@@ -13749,7 +13893,7 @@
       "draft": false,
       "language": "TypeScript",
       "repoDescription": "The agent-native LLM router for autonomous agents. Every frontier model behind one wallet, <1ms local routing, USDC payments on Base & Solana via x402.",
-      "stars": 6682,
+      "stars": 6683,
       "category": "DeFi and blockchain"
     },
     {
@@ -13767,7 +13911,7 @@
       "draft": false,
       "language": "Rust",
       "repoDescription": "HelixDB is an OLTP graph database with native vector and full-text search built in Rust on Object Storage.",
-      "stars": 6416,
+      "stars": 6420,
       "category": "Databases"
     },
     {
@@ -13803,7 +13947,7 @@
       "draft": false,
       "language": "Go",
       "repoDescription": "SeaweedFS is a distributed storage system for object storage (S3), file systems, Iceberg table buckets, and Lance vector buckets, designed to handle billions of files with O(1) disk access and effortless horizontal scaling.",
-      "stars": 36848,
+      "stars": 36865,
       "category": "Distributed systems"
     },
     {
@@ -13821,7 +13965,7 @@
       "draft": false,
       "language": "C++",
       "repoDescription": "Fast C++ logging library.",
-      "stars": 29955,
+      "stars": 29959,
       "category": "Backend frameworks"
     },
     {
@@ -13839,7 +13983,7 @@
       "draft": false,
       "language": "Go",
       "repoDescription": "SeaweedFS is a distributed storage system for object storage (S3), file systems, Iceberg table buckets, and Lance vector buckets, designed to handle billions of files with O(1) disk access and effortless horizontal scaling.",
-      "stars": 36848,
+      "stars": 36865,
       "category": "Distributed systems"
     },
     {
@@ -13911,7 +14055,7 @@
       "draft": false,
       "language": "Rust",
       "repoDescription": "A build system and monorepo management tool for the web ecosystem, written in Rust.",
-      "stars": 4256,
+      "stars": 4257,
       "category": "Developer tooling"
     },
     {
@@ -13947,7 +14091,7 @@
       "draft": false,
       "language": "Go",
       "repoDescription": "SeaweedFS is a distributed storage system for object storage (S3), file systems, Iceberg table buckets, and Lance vector buckets, designed to handle billions of files with O(1) disk access and effortless horizontal scaling.",
-      "stars": 36848,
+      "stars": 36865,
       "category": "Distributed systems"
     },
     {
@@ -13965,7 +14109,7 @@
       "draft": false,
       "language": "Rust",
       "repoDescription": "Developer-friendly OSS embedded retrieval library for multimodal AI. Search More; Manage Less.",
-      "stars": 12172,
+      "stars": 12178,
       "category": "Databases"
     },
     {
@@ -14019,7 +14163,7 @@
       "draft": false,
       "language": "TypeScript",
       "repoDescription": "Open-source reverse proxy and VPN replacement built on WireGuard®. Identity-aware, zero-trust access to private apps, servers, and AI models from anywhere, without opening ports.",
-      "stars": 24451,
+      "stars": 24478,
       "category": "Cloud-native infrastructure"
     },
     {
@@ -14109,7 +14253,7 @@
       "draft": false,
       "language": "Go",
       "repoDescription": "SeaweedFS is a distributed storage system for object storage (S3), file systems, Iceberg table buckets, and Lance vector buckets, designed to handle billions of files with O(1) disk access and effortless horizontal scaling.",
-      "stars": 36848,
+      "stars": 36865,
       "category": "Distributed systems"
     },
     {
@@ -14127,7 +14271,7 @@
       "draft": false,
       "language": "Rust",
       "repoDescription": "The open source and enterprise-ready webhooks service 🦀",
-      "stars": 3544,
+      "stars": 3545,
       "category": "Distributed systems"
     },
     {
@@ -14163,7 +14307,7 @@
       "draft": false,
       "language": "Rust",
       "repoDescription": "Apache DataFusion SQL Query Engine",
-      "stars": 9857,
+      "stars": 9861,
       "category": "Databases"
     },
     {
@@ -14217,7 +14361,7 @@
       "draft": false,
       "language": "Go",
       "repoDescription": "Zero-config application builder that automatically analyzes and turns your code into an image",
-      "stars": 1317,
+      "stars": 1318,
       "category": "Developer tooling"
     },
     {
@@ -14235,7 +14379,7 @@
       "draft": false,
       "language": "Go",
       "repoDescription": "The task manager you actually own.",
-      "stars": 6510,
+      "stars": 6518,
       "category": "Web & Runtime Infrastructure"
     },
     {
@@ -14271,7 +14415,7 @@
       "draft": false,
       "language": "Go",
       "repoDescription": "SeaweedFS is a distributed storage system for object storage (S3), file systems, Iceberg table buckets, and Lance vector buckets, designed to handle billions of files with O(1) disk access and effortless horizontal scaling.",
-      "stars": 36848,
+      "stars": 36865,
       "category": "Distributed systems"
     },
     {
@@ -14343,7 +14487,7 @@
       "draft": false,
       "language": "Go",
       "repoDescription": "Altinity Kubernetes Operator for ClickHouse creates, configures and manages ClickHouse® clusters running on Kubernetes",
-      "stars": 2592,
+      "stars": 2593,
       "category": "Databases"
     },
     {
@@ -14361,7 +14505,7 @@
       "draft": false,
       "language": "Go",
       "repoDescription": "The task manager you actually own.",
-      "stars": 6510,
+      "stars": 6518,
       "category": "Web & Runtime Infrastructure"
     },
     {
@@ -14379,7 +14523,7 @@
       "draft": false,
       "language": "Go",
       "repoDescription": "The task manager you actually own.",
-      "stars": 6510,
+      "stars": 6518,
       "category": "Web & Runtime Infrastructure"
     },
     {
@@ -14397,7 +14541,7 @@
       "draft": false,
       "language": "TypeScript",
       "repoDescription": "Production-ready TypeScript for the AI era.",
-      "stars": 18093,
+      "stars": 18109,
       "category": "Other"
     },
     {
@@ -14415,7 +14559,7 @@
       "draft": false,
       "language": "TypeScript",
       "repoDescription": "Database-Backed Durable TypeScript Workflows",
-      "stars": 1489,
+      "stars": 1490,
       "category": "Databases"
     },
     {
@@ -14469,7 +14613,7 @@
       "draft": false,
       "language": "Go",
       "repoDescription": "A cryptocurrency trading bot and framework supporting multiple exchanges written in Golang.",
-      "stars": 3471,
+      "stars": 3472,
       "category": "Exchange and brokerage infrastructure"
     },
     {
@@ -14487,7 +14631,7 @@
       "draft": false,
       "language": "Go",
       "repoDescription": "Zero-config application builder that automatically analyzes and turns your code into an image",
-      "stars": 1317,
+      "stars": 1318,
       "category": "Developer tooling"
     },
     {
@@ -14523,7 +14667,7 @@
       "draft": false,
       "language": "JavaScript",
       "repoDescription": "Connect APIs, remarkably fast.  Free for developers.",
-      "stars": 11824,
+      "stars": 11828,
       "category": "Web & Runtime Infrastructure"
     },
     {
@@ -14541,7 +14685,7 @@
       "draft": false,
       "language": "JavaScript",
       "repoDescription": "Free offline-first open source POS and billing software for retail and restaurants. AGPL-3.0-only source; packages include separately licensed components.",
-      "stars": 69,
+      "stars": 71,
       "category": "Other"
     },
     {
@@ -14595,7 +14739,7 @@
       "draft": false,
       "language": "TypeScript",
       "repoDescription": "Open-source reverse proxy and VPN replacement built on WireGuard®. Identity-aware, zero-trust access to private apps, servers, and AI models from anywhere, without opening ports.",
-      "stars": 24451,
+      "stars": 24478,
       "category": "Cloud-native infrastructure"
     },
     {
@@ -14613,7 +14757,7 @@
       "draft": false,
       "language": "C++",
       "repoDescription": "Fast C++ logging library.",
-      "stars": 29955,
+      "stars": 29959,
       "category": "Backend frameworks"
     },
     {
@@ -14631,7 +14775,7 @@
       "draft": false,
       "language": "TypeScript",
       "repoDescription": "Open-source reverse proxy and VPN replacement built on WireGuard®. Identity-aware, zero-trust access to private apps, servers, and AI models from anywhere, without opening ports.",
-      "stars": 24451,
+      "stars": 24478,
       "category": "Cloud-native infrastructure"
     },
     {
@@ -14703,7 +14847,7 @@
       "draft": false,
       "language": "Go",
       "repoDescription": "SeaweedFS is a distributed storage system for object storage (S3), file systems, Iceberg table buckets, and Lance vector buckets, designed to handle billions of files with O(1) disk access and effortless horizontal scaling.",
-      "stars": 36848,
+      "stars": 36865,
       "category": "Distributed systems"
     },
     {
@@ -14721,7 +14865,7 @@
       "draft": false,
       "language": "Go",
       "repoDescription": "SeaweedFS is a distributed storage system for object storage (S3), file systems, Iceberg table buckets, and Lance vector buckets, designed to handle billions of files with O(1) disk access and effortless horizontal scaling.",
-      "stars": 36848,
+      "stars": 36865,
       "category": "Distributed systems"
     },
     {
@@ -14757,7 +14901,7 @@
       "draft": false,
       "language": "Go",
       "repoDescription": "SeaweedFS is a distributed storage system for object storage (S3), file systems, Iceberg table buckets, and Lance vector buckets, designed to handle billions of files with O(1) disk access and effortless horizontal scaling.",
-      "stars": 36848,
+      "stars": 36865,
       "category": "Distributed systems"
     },
     {
@@ -14865,7 +15009,7 @@
       "draft": false,
       "language": "Rust",
       "repoDescription": "The open source and enterprise-ready webhooks service 🦀",
-      "stars": 3544,
+      "stars": 3545,
       "category": "Distributed systems"
     },
     {
@@ -15063,7 +15207,7 @@
       "draft": false,
       "language": "Rust",
       "repoDescription": "Development at the speed of light",
-      "stars": 25636,
+      "stars": 25633,
       "category": "Developer tooling"
     },
     {
@@ -15081,7 +15225,7 @@
       "draft": false,
       "language": "C++",
       "repoDescription": "",
-      "stars": 1422,
+      "stars": 1423,
       "category": "Developer Tooling & CLI"
     },
     {
@@ -15171,7 +15315,7 @@
       "draft": false,
       "language": "C",
       "repoDescription": "A maintained, feature-rich and performance oriented, neofetch like system information tool.",
-      "stars": 25775,
+      "stars": 25783,
       "category": "Developer tooling"
     },
     {
@@ -15225,7 +15369,7 @@
       "draft": false,
       "language": "TypeScript",
       "repoDescription": "🤖 Type-safe, provider-agnostic TypeScript AI SDK for streaming chat, tool calling, agents, and multimodal apps across OpenAI, Anthropic, Gemini, React, Vue, Svelte, and Solid.",
-      "stars": 3457,
+      "stars": 3459,
       "category": "Distributed systems"
     },
     {
@@ -15261,7 +15405,7 @@
       "draft": false,
       "language": "Rust",
       "repoDescription": "A build system and monorepo management tool for the web ecosystem, written in Rust.",
-      "stars": 4256,
+      "stars": 4257,
       "category": "DeFi and blockchain"
     },
     {
@@ -15297,7 +15441,7 @@
       "draft": false,
       "language": "Go",
       "repoDescription": "SeaweedFS is a distributed storage system for object storage (S3), file systems, Iceberg table buckets, and Lance vector buckets, designed to handle billions of files with O(1) disk access and effortless horizontal scaling.",
-      "stars": 36848,
+      "stars": 36865,
       "category": "Distributed systems"
     },
     {
@@ -15315,7 +15459,7 @@
       "draft": false,
       "language": "C++",
       "repoDescription": "Fast C++ logging library.",
-      "stars": 29955,
+      "stars": 29959,
       "category": "Backend frameworks"
     },
     {
@@ -15351,7 +15495,7 @@
       "draft": false,
       "language": "TypeScript",
       "repoDescription": "Database-Backed Durable TypeScript Workflows",
-      "stars": 1489,
+      "stars": 1490,
       "category": "Databases"
     },
     {
@@ -15513,7 +15657,7 @@
       "draft": false,
       "language": "C++",
       "repoDescription": "A modern replacement for Redis and Memcached",
-      "stars": 32089,
+      "stars": 32092,
       "category": "Databases"
     },
     {
@@ -15549,7 +15693,7 @@
       "draft": false,
       "language": "Go",
       "repoDescription": "The task manager you actually own.",
-      "stars": 6510,
+      "stars": 6518,
       "category": "Web & Runtime Infrastructure"
     },
     {
@@ -15567,7 +15711,7 @@
       "draft": false,
       "language": "Go",
       "repoDescription": "Temporal Go SDK",
-      "stars": 1022,
+      "stars": 1023,
       "category": "Distributed systems"
     },
     {
@@ -15639,7 +15783,7 @@
       "draft": false,
       "language": "Rust",
       "repoDescription": "The open-source observability database. One columnar engine for metrics, logs, and traces, on object storage.",
-      "stars": 6935,
+      "stars": 6937,
       "category": "Databases"
     },
     {
@@ -15657,7 +15801,7 @@
       "draft": false,
       "language": "Rust",
       "repoDescription": "Development at the speed of light",
-      "stars": 25636,
+      "stars": 25633,
       "category": "Databases"
     },
     {
@@ -15675,7 +15819,7 @@
       "draft": false,
       "language": "TypeScript",
       "repoDescription": "TinaCMS is the leading open-source headless CMS that supports Markdown and Visual Editing. Your content is stored in your own GitHub repo 🦙 ❤️",
-      "stars": 13916,
+      "stars": 13918,
       "category": "Databases & Storage"
     },
     {
@@ -15693,7 +15837,7 @@
       "draft": false,
       "language": "Go",
       "repoDescription": "SeaweedFS is a distributed storage system for object storage (S3), file systems, Iceberg table buckets, and Lance vector buckets, designed to handle billions of files with O(1) disk access and effortless horizontal scaling.",
-      "stars": 36848,
+      "stars": 36865,
       "category": "Distributed systems"
     },
     {
@@ -15729,7 +15873,7 @@
       "draft": false,
       "language": "Go",
       "repoDescription": "SeaweedFS is a distributed storage system for object storage (S3), file systems, Iceberg table buckets, and Lance vector buckets, designed to handle billions of files with O(1) disk access and effortless horizontal scaling.",
-      "stars": 36848,
+      "stars": 36865,
       "category": "Distributed systems"
     },
     {
@@ -15747,7 +15891,7 @@
       "draft": false,
       "language": "Rust",
       "repoDescription": "One Postgres for your application data, full-text search, vector retrieval, and aggregations. Home of the pg_search extension.",
-      "stars": 9645,
+      "stars": 9647,
       "category": "Databases"
     },
     {
@@ -15801,7 +15945,7 @@
       "draft": false,
       "language": "Python",
       "repoDescription": "More than a code graph - an open source index that joins your code to its past bugs, related changes, team decisions and production errors. For Claude Code, Codex, Cursor and any MCP client. Runs locally.",
-      "stars": 8720,
+      "stars": 8726,
       "category": "AI and observability"
     },
     {
@@ -15837,7 +15981,7 @@
       "draft": false,
       "language": "TypeScript",
       "repoDescription": "TinaCMS is the leading open-source headless CMS that supports Markdown and Visual Editing. Your content is stored in your own GitHub repo 🦙 ❤️",
-      "stars": 13916,
+      "stars": 13918,
       "category": "Databases & Storage"
     },
     {
@@ -15855,7 +15999,7 @@
       "draft": false,
       "language": "Go",
       "repoDescription": "Zero-config application builder that automatically analyzes and turns your code into an image",
-      "stars": 1317,
+      "stars": 1318,
       "category": "Developer tooling"
     },
     {
@@ -15963,7 +16107,7 @@
       "draft": false,
       "language": "Rust",
       "repoDescription": "The open source and enterprise-ready webhooks service 🦀",
-      "stars": 3544,
+      "stars": 3545,
       "category": "Distributed systems"
     },
     {
@@ -16017,7 +16161,7 @@
       "draft": false,
       "language": "Go",
       "repoDescription": "The toolkit to pack, ship, store, and deliver container content",
-      "stars": 10749,
+      "stars": 10751,
       "category": "Cloud-native infrastructure"
     },
     {
@@ -16035,7 +16179,7 @@
       "draft": false,
       "language": "Rust",
       "repoDescription": "The open source and enterprise-ready webhooks service 🦀",
-      "stars": 3544,
+      "stars": 3545,
       "category": "Distributed systems"
     },
     {
@@ -16053,7 +16197,7 @@
       "draft": false,
       "language": "TypeScript",
       "repoDescription": "Open-source reverse proxy and VPN replacement built on WireGuard®. Identity-aware, zero-trust access to private apps, servers, and AI models from anywhere, without opening ports.",
-      "stars": 24451,
+      "stars": 24478,
       "category": "Databases"
     },
     {
@@ -16089,7 +16233,7 @@
       "draft": false,
       "language": "TypeScript",
       "repoDescription": "Production-ready TypeScript for the AI era.",
-      "stars": 18093,
+      "stars": 18109,
       "category": "Developer tooling"
     },
     {
@@ -16125,7 +16269,7 @@
       "draft": false,
       "language": "TypeScript",
       "repoDescription": "🧑‍🚀 Authentication and authorization infrastructure for SaaS and AI apps, built on OIDC and OAuth 2.1 with multi-tenancy, SSO, and RBAC.",
-      "stars": 15102,
+      "stars": 15107,
       "category": "Web & Runtime Infrastructure"
     },
     {
@@ -16161,7 +16305,7 @@
       "draft": false,
       "language": "Rust",
       "repoDescription": "The open-source observability database. One columnar engine for metrics, logs, and traces, on object storage.",
-      "stars": 6935,
+      "stars": 6937,
       "category": "Databases"
     },
     {
@@ -16179,7 +16323,7 @@
       "draft": false,
       "language": "Rust",
       "repoDescription": "HelixDB is an OLTP graph database with native vector and full-text search built in Rust on Object Storage.",
-      "stars": 6416,
+      "stars": 6420,
       "category": "Databases"
     },
     {
@@ -16197,7 +16341,7 @@
       "draft": false,
       "language": "Rust",
       "repoDescription": "HelixDB is an OLTP graph database with native vector and full-text search built in Rust on Object Storage.",
-      "stars": 6416,
+      "stars": 6420,
       "category": "Databases"
     },
     {
@@ -16341,7 +16485,7 @@
       "draft": false,
       "language": "TypeScript",
       "repoDescription": "🧑‍🚀 Authentication and authorization infrastructure for SaaS and AI apps, built on OIDC and OAuth 2.1 with multi-tenancy, SSO, and RBAC.",
-      "stars": 15102,
+      "stars": 15107,
       "category": "Web & Runtime Infrastructure"
     },
     {
@@ -16359,7 +16503,7 @@
       "draft": false,
       "language": "C++",
       "repoDescription": "A modern replacement for Redis and Memcached",
-      "stars": 32089,
+      "stars": 32092,
       "category": "Databases"
     },
     {
@@ -16395,7 +16539,7 @@
       "draft": false,
       "language": "Go",
       "repoDescription": "Altinity Kubernetes Operator for ClickHouse creates, configures and manages ClickHouse® clusters running on Kubernetes",
-      "stars": 2592,
+      "stars": 2593,
       "category": "Databases"
     },
     {
@@ -16431,7 +16575,7 @@
       "draft": false,
       "language": "TypeScript",
       "repoDescription": "Open-source intelligence layer for AI ROI: OpenTelemetry-native AI agent & LLM observability with evals, guardrails, prompt management, cost & GPU monitoring. Self-host free.",
-      "stars": 3191,
+      "stars": 3192,
       "category": "AI and observability"
     },
     {
@@ -16467,7 +16611,7 @@
       "draft": false,
       "language": "Rust",
       "repoDescription": "A build system and monorepo management tool for the web ecosystem, written in Rust.",
-      "stars": 4256,
+      "stars": 4257,
       "category": "Developer tooling"
     },
     {
@@ -16485,7 +16629,7 @@
       "draft": false,
       "language": "Rust",
       "repoDescription": "One Postgres for your application data, full-text search, vector retrieval, and aggregations. Home of the pg_search extension.",
-      "stars": 9645,
+      "stars": 9647,
       "category": "Databases"
     },
     {
@@ -16503,7 +16647,7 @@
       "draft": false,
       "language": "TypeScript",
       "repoDescription": "Resolve production issues, fast. An open source observability platform unifying session replays, logs, metrics, traces and errors powered by ClickHouse and OpenTelemetry.",
-      "stars": 10197,
+      "stars": 10201,
       "category": "Databases"
     },
     {
@@ -16557,7 +16701,7 @@
       "draft": false,
       "language": "Python",
       "repoDescription": "The authentication glue you need.",
-      "stars": 26848,
+      "stars": 26858,
       "category": "Web & Runtime Infrastructure"
     },
     {
@@ -16575,7 +16719,7 @@
       "draft": false,
       "language": "TypeScript",
       "repoDescription": "🙌 OpenHands: AI-Driven Development",
-      "stars": 96700,
+      "stars": 96756,
       "category": "AI and observability"
     },
     {
@@ -16593,7 +16737,7 @@
       "draft": false,
       "language": "TypeScript",
       "repoDescription": "The missing UI for Helm - visualize your releases",
-      "stars": 5878,
+      "stars": 5881,
       "category": "Cloud-native infrastructure"
     },
     {
@@ -16611,7 +16755,7 @@
       "draft": false,
       "language": "Go",
       "repoDescription": "NetBird securely connects people, machines and AI agents across any network with one identity-based Zero Trust platform. Powered by peer-to-peer WireGuard®",
-      "stars": 32358,
+      "stars": 32448,
       "category": "Cloud-native infrastructure"
     },
     {
@@ -16629,7 +16773,7 @@
       "draft": false,
       "language": "Python",
       "repoDescription": "Prefect is a workflow orchestration framework for building resilient data pipelines in Python.",
-      "stars": 24405,
+      "stars": 24415,
       "category": "AI and observability"
     },
     {
@@ -16647,7 +16791,7 @@
       "draft": false,
       "language": "Rust",
       "repoDescription": "The Feldera Incremental Computation Engine",
-      "stars": 2225,
+      "stars": 2227,
       "category": "Distributed systems"
     },
     {
@@ -16665,7 +16809,7 @@
       "draft": false,
       "language": "JavaScript",
       "repoDescription": "Free offline-first open source POS and billing software for retail and restaurants. AGPL-3.0-only source; packages include separately licensed components.",
-      "stars": 69,
+      "stars": 71,
       "category": "Developer tooling"
     },
     {
@@ -16773,7 +16917,7 @@
       "draft": false,
       "language": "Go",
       "repoDescription": "SeaweedFS is a distributed storage system for object storage (S3), file systems, Iceberg table buckets, and Lance vector buckets, designed to handle billions of files with O(1) disk access and effortless horizontal scaling.",
-      "stars": 36848,
+      "stars": 36865,
       "category": "Distributed systems"
     },
     {
@@ -16809,7 +16953,7 @@
       "draft": false,
       "language": "Rust",
       "repoDescription": "A build system and monorepo management tool for the web ecosystem, written in Rust.",
-      "stars": 4256,
+      "stars": 4257,
       "category": "Developer tooling"
     },
     {
@@ -16827,7 +16971,7 @@
       "draft": false,
       "language": "Rust",
       "repoDescription": "The Feldera Incremental Computation Engine",
-      "stars": 2225,
+      "stars": 2227,
       "category": "Distributed systems"
     },
     {
@@ -16845,7 +16989,7 @@
       "draft": false,
       "language": "Rust",
       "repoDescription": "The open source and enterprise-ready webhooks service 🦀",
-      "stars": 3544,
+      "stars": 3545,
       "category": "Distributed systems"
     },
     {
@@ -16917,7 +17061,7 @@
       "draft": false,
       "language": "Rust",
       "repoDescription": "The open-source observability database. One columnar engine for metrics, logs, and traces, on object storage.",
-      "stars": 6935,
+      "stars": 6937,
       "category": "Databases"
     },
     {
@@ -16953,7 +17097,7 @@
       "draft": false,
       "language": "Go",
       "repoDescription": "☸️ The Testing Platform for the agentic SDLC",
-      "stars": 1697,
+      "stars": 1698,
       "category": "AI and observability"
     },
     {
@@ -17007,7 +17151,7 @@
       "draft": false,
       "language": "TypeScript",
       "repoDescription": "🔥🔥🔥 Open-source Jira, Linear, Monday, and ClickUp alternative. Plane is a modern project management platform to manage tasks, sprints, docs, and triage.",
-      "stars": 64836,
+      "stars": 64879,
       "category": "Backend frameworks"
     },
     {
@@ -17061,7 +17205,7 @@
       "draft": false,
       "language": "Rust",
       "repoDescription": "HelixDB is an OLTP graph database with native vector and full-text search built in Rust on Object Storage.",
-      "stars": 6416,
+      "stars": 6420,
       "category": "Databases"
     },
     {
@@ -17079,7 +17223,7 @@
       "draft": false,
       "language": "Go",
       "repoDescription": "A cryptocurrency trading bot and framework supporting multiple exchanges written in Golang.",
-      "stars": 3471,
+      "stars": 3472,
       "category": "Exchange and brokerage infrastructure"
     },
     {
@@ -17115,7 +17259,7 @@
       "draft": false,
       "language": "TypeScript",
       "repoDescription": "Open source observability platform for logs, metrics, traces, RUM (web, android, ios), Session replay, pipelines, SLO and LLM observability. A sophisticated, simple and highly performant alternative to Datadog, Splunk, and Elasticsearch with 140x lower storage costs and single binary deployment.",
-      "stars": 23554,
+      "stars": 23567,
       "category": "AI and observability"
     },
     {
@@ -17151,7 +17295,7 @@
       "draft": false,
       "language": "Rust",
       "repoDescription": "HelixDB is an OLTP graph database with native vector and full-text search built in Rust on Object Storage.",
-      "stars": 6416,
+      "stars": 6420,
       "category": "Databases"
     },
     {
@@ -17169,7 +17313,7 @@
       "draft": false,
       "language": "Rust",
       "repoDescription": "HelixDB is an OLTP graph database with native vector and full-text search built in Rust on Object Storage.",
-      "stars": 6416,
+      "stars": 6420,
       "category": "Databases"
     },
     {
