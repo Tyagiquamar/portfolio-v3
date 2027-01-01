@@ -13,8 +13,12 @@
   },
   "categories": [
     {
-      "name": "Databases",
-      "count": 96
+      "name": "Databases & Storage",
+      "count": 112
+    },
+    {
+      "name": "Developer Tooling & CLI",
+      "count": 72
     },
     {
       "name": "Distributed systems",
@@ -23,10 +27,6 @@
     {
       "name": "AI and observability",
       "count": 48
-    },
-    {
-      "name": "Developer tooling",
-      "count": 43
     },
     {
       "name": "Exchange and brokerage infrastructure",
@@ -38,10 +38,6 @@
     },
     {
       "name": "DeFi and blockchain",
-      "count": 29
-    },
-    {
-      "name": "Developer Tooling & CLI",
       "count": 29
     },
     {
@@ -59,10 +55,6 @@
     {
       "name": "Backend frameworks",
       "count": 18
-    },
-    {
-      "name": "Databases & Storage",
-      "count": 16
     }
   ],
   "languages": [
@@ -118,7 +110,7 @@
       "language": "C++",
       "description": "LadybugDB: an embedded columnar graph database. Supports cypher over transactional local storage and object storage.",
       "stars": 2050,
-      "category": "Databases",
+      "category": "Databases & Storage",
       "mergedCount": 22,
       "openCount": 1,
       "latestAt": "2026-12-31T15:56:53Z",
@@ -178,7 +170,7 @@
       "language": "Rust",
       "description": "HelixDB is an OLTP graph database with native vector and full-text search built in Rust on Object Storage.",
       "stars": 6420,
-      "category": "Databases",
+      "category": "Databases & Storage",
       "mergedCount": 8,
       "openCount": 0,
       "latestAt": "2026-12-01T12:12:20Z",
@@ -214,7 +206,7 @@
       "language": "Rust",
       "description": "A build system and monorepo management tool for the web ecosystem, written in Rust.",
       "stars": 4256,
-      "category": "Developer tooling",
+      "category": "Developer Tooling & CLI",
       "mergedCount": 7,
       "openCount": 0,
       "latestAt": "2026-12-07T16:36:11Z",
@@ -286,7 +278,7 @@
       "language": "TypeScript",
       "description": "PowerSync Service is the server-side component of the PowerSync sync engine.",
       "stars": 417,
-      "category": "Databases",
+      "category": "Databases & Storage",
       "mergedCount": 6,
       "openCount": 4,
       "latestAt": "2026-12-29T14:33:28Z",
@@ -298,7 +290,7 @@
       "language": "Rust",
       "description": "The open-source observability database. One columnar engine for metrics, logs, and traces, on object storage.",
       "stars": 6939,
-      "category": "Databases",
+      "category": "Databases & Storage",
       "mergedCount": 5,
       "openCount": 2,
       "latestAt": "2026-12-30T21:55:33Z",
@@ -430,7 +422,7 @@
       "language": "TypeScript",
       "description": "Resolve production issues, fast. An open source observability platform unifying session replays, logs, metrics, traces and errors powered by ClickHouse and OpenTelemetry.",
       "stars": 10201,
-      "category": "Databases",
+      "category": "Databases & Storage",
       "mergedCount": 4,
       "openCount": 3,
       "latestAt": "2026-12-17T03:45:13Z",
@@ -478,7 +470,7 @@
       "language": "TypeScript",
       "description": "Database-Backed Durable TypeScript Workflows",
       "stars": 1490,
-      "category": "Databases",
+      "category": "Databases & Storage",
       "mergedCount": 4,
       "openCount": 4,
       "latestAt": "2026-12-26T11:05:39Z",
@@ -562,7 +554,7 @@
       "language": "Rust",
       "description": "A SQL database in Rust: SQLite-compatible, now also speaking Postgres (experimental). The LLVM of databases.",
       "stars": 25764,
-      "category": "Databases",
+      "category": "Databases & Storage",
       "mergedCount": 3,
       "openCount": 0,
       "latestAt": "2026-12-14T17:58:45Z",
@@ -610,7 +602,7 @@
       "language": "Go",
       "description": "Altinity Kubernetes Operator for ClickHouse creates, configures and manages ClickHouse® clusters running on Kubernetes",
       "stars": 2593,
-      "category": "Databases",
+      "category": "Databases & Storage",
       "mergedCount": 3,
       "openCount": 3,
       "latestAt": "2026-12-31T17:17:08Z",
@@ -622,7 +614,7 @@
       "language": "Go",
       "description": "Zero-config application builder that automatically analyzes and turns your code into an image",
       "stars": 1318,
-      "category": "Developer tooling",
+      "category": "Developer Tooling & CLI",
       "mergedCount": 3,
       "openCount": 5,
       "latestAt": "2026-12-31T12:42:00Z",
@@ -646,7 +638,7 @@
       "language": "TypeScript",
       "description": "Bring projects, wikis, and teams together with AI. AppFlowy is the AI collaborative workspace where you achieve more without losing control of your data. The leading open source Notion alternative.",
       "stars": 371,
-      "category": "Developer tooling",
+      "category": "Developer Tooling & CLI",
       "mergedCount": 3,
       "openCount": 1,
       "latestAt": "2026-12-02T05:09:43Z",
@@ -718,7 +710,7 @@
       "language": "C++",
       "description": "ClickHouse® is a real-time analytics database management system",
       "stars": 51868,
-      "category": "Databases",
+      "category": "Databases & Storage",
       "mergedCount": 2,
       "openCount": 0,
       "latestAt": "2026-11-30T20:50:37Z",
@@ -730,7 +722,7 @@
       "language": "C++",
       "description": "A modern replacement for Redis and Memcached",
       "stars": 32090,
-      "category": "Databases",
+      "category": "Databases & Storage",
       "mergedCount": 2,
       "openCount": 3,
       "latestAt": "2026-12-24T21:37:26Z",
@@ -742,7 +734,7 @@
       "language": "C",
       "description": "Zstandard - Fast real-time compression algorithm",
       "stars": 28609,
-      "category": "Developer tooling",
+      "category": "Developer Tooling & CLI",
       "mergedCount": 2,
       "openCount": 1,
       "latestAt": "2026-12-04T20:05:54Z",
@@ -778,7 +770,7 @@
       "language": "C",
       "description": "A maintained, feature-rich and performance oriented, neofetch like system information tool.",
       "stars": 25793,
-      "category": "Developer tooling",
+      "category": "Developer Tooling & CLI",
       "mergedCount": 2,
       "openCount": 1,
       "latestAt": "2026-12-24T07:48:48Z",
@@ -814,7 +806,7 @@
       "language": "Go",
       "description": "An opinionated GoLang framework for accelerated microservice development. Built in support for databases and observability.",
       "stars": 20727,
-      "category": "Databases",
+      "category": "Databases & Storage",
       "mergedCount": 2,
       "openCount": 1,
       "latestAt": "2026-12-31T11:22:54Z",
@@ -826,7 +818,7 @@
       "language": "Rust",
       "description": "Developer-friendly OSS embedded retrieval library for multimodal AI. Search More; Manage Less.",
       "stars": 12180,
-      "category": "Databases",
+      "category": "Databases & Storage",
       "mergedCount": 2,
       "openCount": 1,
       "latestAt": "2026-12-02T09:34:41Z",
@@ -838,7 +830,7 @@
       "language": "Python",
       "description": "Python SQL Parser and Transpiler",
       "stars": 9924,
-      "category": "Databases",
+      "category": "Databases & Storage",
       "mergedCount": 2,
       "openCount": 0,
       "latestAt": "2026-10-29T10:35:24Z",
@@ -850,7 +842,7 @@
       "language": "Rust",
       "description": "One Postgres for your application data, full-text search, vector retrieval, and aggregations. Home of the pg_search extension.",
       "stars": 9649,
-      "category": "Databases",
+      "category": "Databases & Storage",
       "mergedCount": 2,
       "openCount": 1,
       "latestAt": "2026-12-24T13:15:36Z",
@@ -862,7 +854,7 @@
       "language": "C++",
       "description": "The POCO C++ Libraries are powerful cross-platform C++ libraries for building network- and internet-based applications that run on desktop, server, mobile, IoT, and embedded systems.",
       "stars": 9505,
-      "category": "Developer tooling",
+      "category": "Developer Tooling & CLI",
       "mergedCount": 2,
       "openCount": 0,
       "latestAt": "2026-10-19T14:39:01Z",
@@ -1018,7 +1010,7 @@
       "language": "Go",
       "description": "The CLI for PlanetScale Database",
       "stars": 679,
-      "category": "Developer tooling",
+      "category": "Developer Tooling & CLI",
       "mergedCount": 2,
       "openCount": 0,
       "latestAt": "2026-12-28T19:03:53Z",
@@ -1066,7 +1058,7 @@
       "language": "Go",
       "description": "The Go client for Chroma vector database",
       "stars": 213,
-      "category": "Databases",
+      "category": "Databases & Storage",
       "mergedCount": 2,
       "openCount": 0,
       "latestAt": "2026-10-27T18:48:27Z",
@@ -1306,7 +1298,7 @@
       "language": "Rust",
       "description": "Apache DataFusion SQL Query Engine",
       "stars": 9865,
-      "category": "Databases",
+      "category": "Databases & Storage",
       "mergedCount": 1,
       "openCount": 1,
       "latestAt": "2026-12-04T16:21:43Z",
@@ -1318,7 +1310,7 @@
       "language": "TypeScript",
       "description": "The Open Source Firebase Alternative with GraphQL.",
       "stars": 9425,
-      "category": "Developer tooling",
+      "category": "Developer Tooling & CLI",
       "mergedCount": 1,
       "openCount": 2,
       "latestAt": "2026-12-21T18:25:34Z",
@@ -1402,7 +1394,7 @@
       "language": "TypeScript",
       "description": "The AI-Engineering Foundation Framework for business apps: open-source TypeScript, with multi-tenancy, RBAC, events and domain modules already decided as conventions and specs, so Cursor, Claude Code and Codex build features instead of re-deciding architecture. Start with 80% done.",
       "stars": 2079,
-      "category": "Developer tooling",
+      "category": "Developer Tooling & CLI",
       "mergedCount": 1,
       "openCount": 1,
       "latestAt": "2026-12-26T13:10:13Z",
@@ -1414,7 +1406,7 @@
       "language": "TypeScript",
       "description": "The Valkey and Redis monitor that fixes what it finds. Detects the problem, proposes the fix, and runs it after you approve or on its own within limits you set. Then measures whether it helped. Self-hosted or cloud.",
       "stars": 2012,
-      "category": "Databases",
+      "category": "Databases & Storage",
       "mergedCount": 1,
       "openCount": 2,
       "latestAt": "2026-12-31T10:40:58Z",
@@ -1522,7 +1514,7 @@
       "language": "Unknown",
       "description": "",
       "stars": 0,
-      "category": "Developer tooling",
+      "category": "Developer Tooling & CLI",
       "mergedCount": 1,
       "openCount": 1,
       "latestAt": "2026-12-30T08:14:27Z",
@@ -1534,7 +1526,7 @@
       "language": "Unknown",
       "description": "",
       "stars": 0,
-      "category": "Developer tooling",
+      "category": "Developer Tooling & CLI",
       "mergedCount": 1,
       "openCount": 0,
       "latestAt": "2026-12-29T22:53:33Z",
@@ -1546,7 +1538,7 @@
       "language": "Unknown",
       "description": "",
       "stars": 0,
-      "category": "Developer tooling",
+      "category": "Developer Tooling & CLI",
       "mergedCount": 1,
       "openCount": 1,
       "latestAt": "2026-12-29T15:41:26Z",
@@ -1606,7 +1598,7 @@
       "language": "Unknown",
       "description": "",
       "stars": 0,
-      "category": "Developer tooling",
+      "category": "Developer Tooling & CLI",
       "mergedCount": 1,
       "openCount": 0,
       "latestAt": "2026-12-26T12:50:41Z",
@@ -2158,7 +2150,7 @@
       "language": "Unknown",
       "description": "",
       "stars": 0,
-      "category": "Databases",
+      "category": "Databases & Storage",
       "mergedCount": 1,
       "openCount": 0,
       "latestAt": "2026-09-08T13:22:12Z",
@@ -2302,7 +2294,7 @@
       "language": "C++",
       "description": "CLI11 is a command line parser for C++11 and beyond that provides a rich feature set with a simple and intuitive interface.",
       "stars": 4560,
-      "category": "Developer tooling",
+      "category": "Developer Tooling & CLI",
       "mergedCount": 0,
       "openCount": 3,
       "latestAt": "2026-12-29T17:59:28Z",
@@ -2458,7 +2450,7 @@
       "language": "Unknown",
       "description": "",
       "stars": 0,
-      "category": "Developer tooling",
+      "category": "Developer Tooling & CLI",
       "mergedCount": 0,
       "openCount": 1,
       "latestAt": "2026-12-29T11:27:12Z",
@@ -2590,7 +2582,7 @@
       "language": "Unknown",
       "description": "",
       "stars": 0,
-      "category": "Databases",
+      "category": "Databases & Storage",
       "mergedCount": 0,
       "openCount": 1,
       "latestAt": "2026-12-26T16:03:47Z",
@@ -2818,7 +2810,7 @@
       "language": "Unknown",
       "description": "",
       "stars": 0,
-      "category": "Databases",
+      "category": "Databases & Storage",
       "mergedCount": 0,
       "openCount": 2,
       "latestAt": "2026-12-16T15:19:58Z",
@@ -3694,7 +3686,7 @@
       "language": "Go",
       "repoDescription": "Altinity Kubernetes Operator for ClickHouse creates, configures and manages ClickHouse® clusters running on Kubernetes",
       "stars": 2593,
-      "category": "Databases"
+      "category": "Databases & Storage"
     },
     {
       "id": 5956682648,
@@ -3712,7 +3704,7 @@
       "language": "Go",
       "repoDescription": "Altinity Kubernetes Operator for ClickHouse creates, configures and manages ClickHouse® clusters running on Kubernetes",
       "stars": 2593,
-      "category": "Databases"
+      "category": "Databases & Storage"
     },
     {
       "id": 7396498083,
@@ -3730,7 +3722,7 @@
       "language": "C++",
       "repoDescription": "LadybugDB: an embedded columnar graph database. Supports cypher over transactional local storage and object storage.",
       "stars": 2050,
-      "category": "Databases"
+      "category": "Databases & Storage"
     },
     {
       "id": 7070167096,
@@ -3784,7 +3776,7 @@
       "language": "Go",
       "repoDescription": "Zero-config application builder that automatically analyzes and turns your code into an image",
       "stars": 1318,
-      "category": "Developer tooling"
+      "category": "Developer Tooling & CLI"
     },
     {
       "id": 7365458398,
@@ -3838,7 +3830,7 @@
       "language": "Go",
       "repoDescription": "An opinionated GoLang framework for accelerated microservice development. Built in support for databases and observability.",
       "stars": 20727,
-      "category": "Databases"
+      "category": "Databases & Storage"
     },
     {
       "id": 7377169795,
@@ -3856,7 +3848,7 @@
       "language": "TypeScript",
       "repoDescription": "The Valkey and Redis monitor that fixes what it finds. Detects the problem, proposes the fix, and runs it after you approve or on its own within limits you set. Then measures whether it helped. Self-hosted or cloud.",
       "stars": 2012,
-      "category": "Databases"
+      "category": "Databases & Storage"
     },
     {
       "id": 7386517304,
@@ -3946,7 +3938,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Developer tooling"
+      "category": "Developer Tooling & CLI"
     },
     {
       "id": 6794983987,
@@ -4108,7 +4100,7 @@
       "language": "Rust",
       "repoDescription": "The open-source observability database. One columnar engine for metrics, logs, and traces, on object storage.",
       "stars": 6939,
-      "category": "Databases"
+      "category": "Databases & Storage"
     },
     {
       "id": 7386483913,
@@ -4126,7 +4118,7 @@
       "language": "Go",
       "repoDescription": "Go client for Qdrant vector search engine",
       "stars": 350,
-      "category": "Databases"
+      "category": "Databases & Storage"
     },
     {
       "id": 7389913608,
@@ -4216,7 +4208,7 @@
       "language": "Rust",
       "repoDescription": "The open-source observability database. One columnar engine for metrics, logs, and traces, on object storage.",
       "stars": 6939,
-      "category": "Databases"
+      "category": "Databases & Storage"
     },
     {
       "id": 7377500410,
@@ -4306,7 +4298,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Developer tooling"
+      "category": "Developer Tooling & CLI"
     },
     {
       "id": 7265953971,
@@ -4342,7 +4334,7 @@
       "language": "Rust",
       "repoDescription": "A REST API for querying and interacting with Polkadot SDK-based networks.",
       "stars": 5,
-      "category": "Developer tooling"
+      "category": "Developer Tooling & CLI"
     },
     {
       "id": 7290023091,
@@ -4414,7 +4406,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Developer tooling"
+      "category": "Developer Tooling & CLI"
     },
     {
       "id": 6271269710,
@@ -4432,7 +4424,7 @@
       "language": "C++",
       "repoDescription": "CLI11 is a command line parser for C++11 and beyond that provides a rich feature set with a simple and intuitive interface.",
       "stars": 4560,
-      "category": "Developer tooling"
+      "category": "Developer Tooling & CLI"
     },
     {
       "id": 7357025224,
@@ -4504,7 +4496,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Developer tooling"
+      "category": "Developer Tooling & CLI"
     },
     {
       "id": 7068801888,
@@ -4540,7 +4532,7 @@
       "language": "TypeScript",
       "repoDescription": "PowerSync Service is the server-side component of the PowerSync sync engine.",
       "stars": 417,
-      "category": "Databases"
+      "category": "Databases & Storage"
     },
     {
       "id": 7245469716,
@@ -4648,7 +4640,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Developer tooling"
+      "category": "Developer Tooling & CLI"
     },
     {
       "id": 7357092956,
@@ -4792,7 +4784,7 @@
       "language": "Go",
       "repoDescription": "Our Command Line Interface (CLI) for interacting with your Civo resources",
       "stars": 207,
-      "category": "Developer tooling"
+      "category": "Developer Tooling & CLI"
     },
     {
       "id": 7058321597,
@@ -4882,7 +4874,7 @@
       "language": "Go",
       "repoDescription": "The Cloud Native Webhooks Gateway",
       "stars": 2899,
-      "category": "Developer tooling"
+      "category": "Developer Tooling & CLI"
     },
     {
       "id": 5756145814,
@@ -4954,7 +4946,7 @@
       "language": "Rust",
       "repoDescription": "Development at the speed of light",
       "stars": 25636,
-      "category": "Developer tooling"
+      "category": "Developer Tooling & CLI"
     },
     {
       "id": 7245467150,
@@ -4972,7 +4964,7 @@
       "language": "Go",
       "repoDescription": "The CLI for PlanetScale Database",
       "stars": 679,
-      "category": "Developer tooling"
+      "category": "Developer Tooling & CLI"
     },
     {
       "id": 7058348329,
@@ -5044,7 +5036,7 @@
       "language": "C++",
       "repoDescription": "CLI11 is a command line parser for C++11 and beyond that provides a rich feature set with a simple and intuitive interface.",
       "stars": 4560,
-      "category": "Developer tooling"
+      "category": "Developer Tooling & CLI"
     },
     {
       "id": 6729163684,
@@ -5314,7 +5306,7 @@
       "language": "Go",
       "repoDescription": "Zero-config application builder that automatically analyzes and turns your code into an image",
       "stars": 1318,
-      "category": "Developer tooling"
+      "category": "Developer Tooling & CLI"
     },
     {
       "id": 5603020018,
@@ -5332,7 +5324,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Databases"
+      "category": "Databases & Storage"
     },
     {
       "id": 7289797842,
@@ -5386,7 +5378,7 @@
       "language": "TypeScript",
       "repoDescription": "The AI-Engineering Foundation Framework for business apps: open-source TypeScript, with multi-tenancy, RBAC, events and domain modules already decided as conventions and specs, so Cursor, Claude Code and Codex build features instead of re-deciding architecture. Start with 80% done.",
       "stars": 2079,
-      "category": "Developer tooling"
+      "category": "Developer Tooling & CLI"
     },
     {
       "id": 6580976716,
@@ -5404,7 +5396,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Developer tooling"
+      "category": "Developer Tooling & CLI"
     },
     {
       "id": 7289252369,
@@ -5422,7 +5414,7 @@
       "language": "Rust",
       "repoDescription": "A REST API for querying and interacting with Polkadot SDK-based networks.",
       "stars": 5,
-      "category": "Developer tooling"
+      "category": "Developer Tooling & CLI"
     },
     {
       "id": 7289021778,
@@ -5440,7 +5432,7 @@
       "language": "TypeScript",
       "repoDescription": "Database-Backed Durable TypeScript Workflows",
       "stars": 1490,
-      "category": "Databases"
+      "category": "Databases & Storage"
     },
     {
       "id": 7288967150,
@@ -5458,7 +5450,7 @@
       "language": "TypeScript",
       "repoDescription": "PowerSync Service is the server-side component of the PowerSync sync engine.",
       "stars": 417,
-      "category": "Databases"
+      "category": "Databases & Storage"
     },
     {
       "id": 5750402372,
@@ -5584,7 +5576,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Developer tooling"
+      "category": "Developer Tooling & CLI"
     },
     {
       "id": 7215278063,
@@ -5656,7 +5648,7 @@
       "language": "C++",
       "repoDescription": "A modern replacement for Redis and Memcached",
       "stars": 32090,
-      "category": "Databases"
+      "category": "Databases & Storage"
     },
     {
       "id": 7245506691,
@@ -5710,7 +5702,7 @@
       "language": "Rust",
       "repoDescription": "One Postgres for your application data, full-text search, vector retrieval, and aggregations. Home of the pg_search extension.",
       "stars": 9649,
-      "category": "Databases"
+      "category": "Databases & Storage"
     },
     {
       "id": 7245784587,
@@ -5764,7 +5756,7 @@
       "language": "Go",
       "repoDescription": "Our Command Line Interface (CLI) for interacting with your Civo resources",
       "stars": 207,
-      "category": "Developer tooling"
+      "category": "Developer Tooling & CLI"
     },
     {
       "id": 7245245020,
@@ -5800,7 +5792,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Developer tooling"
+      "category": "Developer Tooling & CLI"
     },
     {
       "id": 5595741894,
@@ -5854,7 +5846,7 @@
       "language": "C",
       "repoDescription": "A maintained, feature-rich and performance oriented, neofetch like system information tool.",
       "stars": 25793,
-      "category": "Developer tooling"
+      "category": "Developer Tooling & CLI"
     },
     {
       "id": 6195264933,
@@ -5872,7 +5864,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Developer tooling"
+      "category": "Developer Tooling & CLI"
     },
     {
       "id": 6271621495,
@@ -5890,7 +5882,7 @@
       "language": "Go",
       "repoDescription": "Zero-config application builder that automatically analyzes and turns your code into an image",
       "stars": 1318,
-      "category": "Developer tooling"
+      "category": "Developer Tooling & CLI"
     },
     {
       "id": 6268149507,
@@ -5908,7 +5900,7 @@
       "language": "Go",
       "repoDescription": "Zero-config application builder that automatically analyzes and turns your code into an image",
       "stars": 1318,
-      "category": "Developer tooling"
+      "category": "Developer Tooling & CLI"
     },
     {
       "id": 5975270643,
@@ -5926,7 +5918,7 @@
       "language": "Go",
       "repoDescription": "Zero-config application builder that automatically analyzes and turns your code into an image",
       "stars": 1318,
-      "category": "Developer tooling"
+      "category": "Developer Tooling & CLI"
     },
     {
       "id": 6621116083,
@@ -5980,7 +5972,7 @@
       "language": "Go",
       "repoDescription": "The CLI for PlanetScale Database",
       "stars": 679,
-      "category": "Developer tooling"
+      "category": "Developer Tooling & CLI"
     },
     {
       "id": 7221773344,
@@ -6052,7 +6044,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Developer tooling"
+      "category": "Developer Tooling & CLI"
     },
     {
       "id": 7217692595,
@@ -6124,7 +6116,7 @@
       "language": "Go",
       "repoDescription": "Altinity Kubernetes Operator for ClickHouse creates, configures and manages ClickHouse® clusters running on Kubernetes",
       "stars": 2593,
-      "category": "Databases"
+      "category": "Databases & Storage"
     },
     {
       "id": 6268413872,
@@ -6196,7 +6188,7 @@
       "language": "C++",
       "repoDescription": "A modern replacement for Redis and Memcached",
       "stars": 32090,
-      "category": "Databases"
+      "category": "Databases & Storage"
     },
     {
       "id": 6677359709,
@@ -6250,7 +6242,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Databases"
+      "category": "Databases & Storage"
     },
     {
       "id": 5396842164,
@@ -6304,7 +6296,7 @@
       "language": "TypeScript",
       "repoDescription": "The Open Source Firebase Alternative with GraphQL.",
       "stars": 9425,
-      "category": "Developer tooling"
+      "category": "Developer Tooling & CLI"
     },
     {
       "id": 5716554609,
@@ -6322,7 +6314,7 @@
       "language": "C++",
       "repoDescription": "A modern replacement for Redis and Memcached",
       "stars": 32090,
-      "category": "Databases"
+      "category": "Databases & Storage"
     },
     {
       "id": 6445496889,
@@ -6502,7 +6494,7 @@
       "language": "Go",
       "repoDescription": "Altinity Kubernetes Operator for ClickHouse creates, configures and manages ClickHouse® clusters running on Kubernetes",
       "stars": 2593,
-      "category": "Databases"
+      "category": "Databases & Storage"
     },
     {
       "id": 7069100465,
@@ -6556,7 +6548,7 @@
       "language": "TypeScript",
       "repoDescription": "PowerSync Service is the server-side component of the PowerSync sync engine.",
       "stars": 417,
-      "category": "Databases"
+      "category": "Databases & Storage"
     },
     {
       "id": 7070163990,
@@ -6610,7 +6602,7 @@
       "language": "Go",
       "repoDescription": "ZITADEL Go - The official client library of ZITADEL for an easy integration into your Go project.",
       "stars": 154,
-      "category": "Developer tooling"
+      "category": "Developer Tooling & CLI"
     },
     {
       "id": 7070000711,
@@ -6664,7 +6656,7 @@
       "language": "TypeScript",
       "repoDescription": "PowerSync Service is the server-side component of the PowerSync sync engine.",
       "stars": 417,
-      "category": "Databases"
+      "category": "Databases & Storage"
     },
     {
       "id": 7068926405,
@@ -6682,7 +6674,7 @@
       "language": "TypeScript",
       "repoDescription": "Resolve production issues, fast. An open source observability platform unifying session replays, logs, metrics, traces and errors powered by ClickHouse and OpenTelemetry.",
       "stars": 10201,
-      "category": "Databases"
+      "category": "Databases & Storage"
     },
     {
       "id": 7068908314,
@@ -6736,7 +6728,7 @@
       "language": "TypeScript",
       "repoDescription": "Resolve production issues, fast. An open source observability platform unifying session replays, logs, metrics, traces and errors powered by ClickHouse and OpenTelemetry.",
       "stars": 10201,
-      "category": "Databases"
+      "category": "Databases & Storage"
     },
     {
       "id": 7058140622,
@@ -6826,7 +6818,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Databases"
+      "category": "Databases & Storage"
     },
     {
       "id": 5479912054,
@@ -7024,7 +7016,7 @@
       "language": "Rust",
       "repoDescription": "A SQL database in Rust: SQLite-compatible, now also speaking Postgres (experimental). The LLVM of databases.",
       "stars": 25764,
-      "category": "Databases"
+      "category": "Databases & Storage"
     },
     {
       "id": 6828480749,
@@ -7132,7 +7124,7 @@
       "language": "TypeScript",
       "repoDescription": "TinaCMS is the leading open-source headless CMS that supports Markdown and Visual Editing. Your content is stored in your own GitHub repo 🦙 ❤️",
       "stars": 13918,
-      "category": "Developer tooling"
+      "category": "Developer Tooling & CLI"
     },
     {
       "id": 6960345876,
@@ -7204,7 +7196,7 @@
       "language": "Go",
       "repoDescription": "Fly CLI - Ship any app or agent to Fly.io in minutes.",
       "stars": 1736,
-      "category": "Databases"
+      "category": "Databases & Storage"
     },
     {
       "id": 6977277286,
@@ -7402,7 +7394,7 @@
       "language": "Go",
       "repoDescription": "ZITADEL Go - The official client library of ZITADEL for an easy integration into your Go project.",
       "stars": 154,
-      "category": "Developer tooling"
+      "category": "Developer Tooling & CLI"
     },
     {
       "id": 6698630273,
@@ -7528,7 +7520,7 @@
       "language": "TypeScript",
       "repoDescription": "Resolve production issues, fast. An open source observability platform unifying session replays, logs, metrics, traces and errors powered by ClickHouse and OpenTelemetry.",
       "stars": 10201,
-      "category": "Databases"
+      "category": "Databases & Storage"
     },
     {
       "id": 6943408573,
@@ -7672,7 +7664,7 @@
       "language": "TypeScript",
       "repoDescription": "The Valkey and Redis monitor that fixes what it finds. Detects the problem, proposes the fix, and runs it after you approve or on its own within limits you set. Then measures whether it helped. Self-hosted or cloud.",
       "stars": 2012,
-      "category": "Databases"
+      "category": "Databases & Storage"
     },
     {
       "id": 6734650417,
@@ -8032,7 +8024,7 @@
       "language": "Rust",
       "repoDescription": "A build system and monorepo management tool for the web ecosystem, written in Rust.",
       "stars": 4256,
-      "category": "Developer tooling"
+      "category": "Developer Tooling & CLI"
     },
     {
       "id": 6846958622,
@@ -8212,7 +8204,7 @@
       "language": "Go",
       "repoDescription": "ZITADEL Go - The official client library of ZITADEL for an easy integration into your Go project.",
       "stars": 154,
-      "category": "Developer tooling"
+      "category": "Developer Tooling & CLI"
     },
     {
       "id": 6735496710,
@@ -8320,7 +8312,7 @@
       "language": "TypeScript",
       "repoDescription": "The Valkey and Redis monitor that fixes what it finds. Detects the problem, proposes the fix, and runs it after you approve or on its own within limits you set. Then measures whether it helped. Self-hosted or cloud.",
       "stars": 2012,
-      "category": "Databases"
+      "category": "Databases & Storage"
     },
     {
       "id": 6267918401,
@@ -8482,7 +8474,7 @@
       "language": "C",
       "repoDescription": "Zstandard - Fast real-time compression algorithm",
       "stars": 28609,
-      "category": "Developer tooling"
+      "category": "Developer Tooling & CLI"
     },
     {
       "id": 6735877433,
@@ -8536,7 +8528,7 @@
       "language": "Rust",
       "repoDescription": "Apache DataFusion SQL Query Engine",
       "stars": 9865,
-      "category": "Databases"
+      "category": "Databases & Storage"
     },
     {
       "id": 6626800502,
@@ -8644,7 +8636,7 @@
       "language": "Go",
       "repoDescription": "An opinionated GoLang framework for accelerated microservice development. Built in support for databases and observability.",
       "stars": 20727,
-      "category": "Databases"
+      "category": "Databases & Storage"
     },
     {
       "id": 6763177160,
@@ -8734,7 +8726,7 @@
       "language": "TypeScript",
       "repoDescription": "PowerSync Service is the server-side component of the PowerSync sync engine.",
       "stars": 417,
-      "category": "Databases"
+      "category": "Databases & Storage"
     },
     {
       "id": 6213327472,
@@ -8788,7 +8780,7 @@
       "language": "Rust",
       "repoDescription": "A super fast Graph Database uses GraphBLAS under the hood for its sparse adjacency matrix graph representation. Our goal is to provide the best Knowledge Graph for LLM (GraphRAG).",
       "stars": 10593,
-      "category": "Databases"
+      "category": "Databases & Storage"
     },
     {
       "id": 6511949137,
@@ -8968,7 +8960,7 @@
       "language": "Go",
       "repoDescription": "An opinionated GoLang framework for accelerated microservice development. Built in support for databases and observability.",
       "stars": 20727,
-      "category": "Databases"
+      "category": "Databases & Storage"
     },
     {
       "id": 5595691608,
@@ -9094,7 +9086,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Databases"
+      "category": "Databases & Storage"
     },
     {
       "id": 5351620356,
@@ -9220,7 +9212,7 @@
       "language": "Rust",
       "repoDescription": "Developer-friendly OSS embedded retrieval library for multimodal AI. Search More; Manage Less.",
       "stars": 12180,
-      "category": "Databases"
+      "category": "Databases & Storage"
     },
     {
       "id": 6626909824,
@@ -9310,7 +9302,7 @@
       "language": "TypeScript",
       "repoDescription": "Bring projects, wikis, and teams together with AI. AppFlowy is the AI collaborative workspace where you achieve more without losing control of your data. The leading open source Notion alternative.",
       "stars": 371,
-      "category": "Developer tooling"
+      "category": "Developer Tooling & CLI"
     },
     {
       "id": 6733127390,
@@ -9364,7 +9356,7 @@
       "language": "TypeScript",
       "repoDescription": "Resolve production issues, fast. An open source observability platform unifying session replays, logs, metrics, traces and errors powered by ClickHouse and OpenTelemetry.",
       "stars": 10201,
-      "category": "Databases"
+      "category": "Databases & Storage"
     },
     {
       "id": 6736444229,
@@ -9400,7 +9392,7 @@
       "language": "TypeScript",
       "repoDescription": "Bring projects, wikis, and teams together with AI. AppFlowy is the AI collaborative workspace where you achieve more without losing control of your data. The leading open source Notion alternative.",
       "stars": 371,
-      "category": "Developer tooling"
+      "category": "Developer Tooling & CLI"
     },
     {
       "id": 6735800533,
@@ -9436,7 +9428,7 @@
       "language": "TypeScript",
       "repoDescription": "Database-Backed Durable TypeScript Workflows",
       "stars": 1490,
-      "category": "Databases"
+      "category": "Databases & Storage"
     },
     {
       "id": 6733960218,
@@ -9472,7 +9464,7 @@
       "language": "TypeScript",
       "repoDescription": "Database-Backed Durable TypeScript Workflows",
       "stars": 1490,
-      "category": "Databases"
+      "category": "Databases & Storage"
     },
     {
       "id": 6148654601,
@@ -9490,7 +9482,7 @@
       "language": "TypeScript",
       "repoDescription": "Database-Backed Durable TypeScript Workflows",
       "stars": 1490,
-      "category": "Databases"
+      "category": "Databases & Storage"
     },
     {
       "id": 6733278107,
@@ -9598,7 +9590,7 @@
       "language": "Rust",
       "repoDescription": "Developer-friendly OSS embedded retrieval library for multimodal AI. Search More; Manage Less.",
       "stars": 12180,
-      "category": "Databases"
+      "category": "Databases & Storage"
     },
     {
       "id": 6729306656,
@@ -9706,7 +9698,7 @@
       "language": "Rust",
       "repoDescription": "HelixDB is an OLTP graph database with native vector and full-text search built in Rust on Object Storage.",
       "stars": 6420,
-      "category": "Databases"
+      "category": "Databases & Storage"
     },
     {
       "id": 5345506388,
@@ -9814,7 +9806,7 @@
       "language": "C++",
       "repoDescription": "ClickHouse® is a real-time analytics database management system",
       "stars": 51868,
-      "category": "Databases"
+      "category": "Databases & Storage"
     },
     {
       "id": 6486203181,
@@ -10408,7 +10400,7 @@
       "language": "Rust",
       "repoDescription": "A build system and monorepo management tool for the web ecosystem, written in Rust.",
       "stars": 4256,
-      "category": "Developer tooling"
+      "category": "Developer Tooling & CLI"
     },
     {
       "id": 6463348397,
@@ -10480,7 +10472,7 @@
       "language": "TypeScript",
       "repoDescription": "The open-source solution to building, maintaining, and collaborating on GraphQL Federation at Scale. The alternative to Apollo Studio and GraphOS.",
       "stars": 1298,
-      "category": "Developer tooling"
+      "category": "Developer Tooling & CLI"
     },
     {
       "id": 6442483858,
@@ -10894,7 +10886,7 @@
       "language": "C++",
       "repoDescription": "CLI11 is a command line parser for C++11 and beyond that provides a rich feature set with a simple and intuitive interface.",
       "stars": 4560,
-      "category": "Developer tooling"
+      "category": "Developer Tooling & CLI"
     },
     {
       "id": 6267693531,
@@ -10912,7 +10904,7 @@
       "language": "Rust",
       "repoDescription": "The open-source observability database. One columnar engine for metrics, logs, and traces, on object storage.",
       "stars": 6939,
-      "category": "Databases"
+      "category": "Databases & Storage"
     },
     {
       "id": 6491108434,
@@ -11146,7 +11138,7 @@
       "language": "TypeScript",
       "repoDescription": "Resolve production issues, fast. An open source observability platform unifying session replays, logs, metrics, traces and errors powered by ClickHouse and OpenTelemetry.",
       "stars": 10201,
-      "category": "Databases"
+      "category": "Databases & Storage"
     },
     {
       "id": 6486674856,
@@ -11236,7 +11228,7 @@
       "language": "Rust",
       "repoDescription": "A build system and monorepo management tool for the web ecosystem, written in Rust.",
       "stars": 4256,
-      "category": "Developer tooling"
+      "category": "Developer Tooling & CLI"
     },
     {
       "id": 6510746062,
@@ -11524,7 +11516,7 @@
       "language": "Rust",
       "repoDescription": "The open-source observability database. One columnar engine for metrics, logs, and traces, on object storage.",
       "stars": 6939,
-      "category": "Databases"
+      "category": "Databases & Storage"
     },
     {
       "id": 6462661856,
@@ -11596,7 +11588,7 @@
       "language": "C++",
       "repoDescription": "LadybugDB: an embedded columnar graph database. Supports cypher over transactional local storage and object storage.",
       "stars": 2050,
-      "category": "Databases"
+      "category": "Databases & Storage"
     },
     {
       "id": 6464203551,
@@ -11902,7 +11894,7 @@
       "language": "TypeScript",
       "repoDescription": "PowerSync Service is the server-side component of the PowerSync sync engine.",
       "stars": 417,
-      "category": "Databases"
+      "category": "Databases & Storage"
     },
     {
       "id": 6291378458,
@@ -11938,7 +11930,7 @@
       "language": "C++",
       "repoDescription": "LadybugDB: an embedded columnar graph database. Supports cypher over transactional local storage and object storage.",
       "stars": 2050,
-      "category": "Databases"
+      "category": "Databases & Storage"
     },
     {
       "id": 5548362319,
@@ -11956,7 +11948,7 @@
       "language": "C++",
       "repoDescription": "ClickHouse® is a real-time analytics database management system",
       "stars": 51868,
-      "category": "Databases"
+      "category": "Databases & Storage"
     },
     {
       "id": 6271112629,
@@ -12028,7 +12020,7 @@
       "language": "C++",
       "repoDescription": "LadybugDB: an embedded columnar graph database. Supports cypher over transactional local storage and object storage.",
       "stars": 2050,
-      "category": "Databases"
+      "category": "Databases & Storage"
     },
     {
       "id": 6304687638,
@@ -12172,7 +12164,7 @@
       "language": "C++",
       "repoDescription": "LadybugDB: an embedded columnar graph database. Supports cypher over transactional local storage and object storage.",
       "stars": 2050,
-      "category": "Databases"
+      "category": "Databases & Storage"
     },
     {
       "id": 6329586757,
@@ -12334,7 +12326,7 @@
       "language": "C++",
       "repoDescription": "LadybugDB: an embedded columnar graph database. Supports cypher over transactional local storage and object storage.",
       "stars": 2050,
-      "category": "Databases"
+      "category": "Databases & Storage"
     },
     {
       "id": 5502450687,
@@ -12442,7 +12434,7 @@
       "language": "Rust",
       "repoDescription": "HelixDB is an OLTP graph database with native vector and full-text search built in Rust on Object Storage.",
       "stars": 6420,
-      "category": "Databases"
+      "category": "Databases & Storage"
     },
     {
       "id": 6203745062,
@@ -12460,7 +12452,7 @@
       "language": "TypeScript",
       "repoDescription": "Open-source headless commerce platform built with TypeScript, NestJS, React, and GraphQL",
       "stars": 8676,
-      "category": "Databases"
+      "category": "Databases & Storage"
     },
     {
       "id": 6270311441,
@@ -12514,7 +12506,7 @@
       "language": "C++",
       "repoDescription": "LadybugDB: an embedded columnar graph database. Supports cypher over transactional local storage and object storage.",
       "stars": 2050,
-      "category": "Databases"
+      "category": "Databases & Storage"
     },
     {
       "id": 6272075210,
@@ -12532,7 +12524,7 @@
       "language": "C++",
       "repoDescription": "LadybugDB: an embedded columnar graph database. Supports cypher over transactional local storage and object storage.",
       "stars": 2050,
-      "category": "Databases"
+      "category": "Databases & Storage"
     },
     {
       "id": 6267522684,
@@ -12550,7 +12542,7 @@
       "language": "C++",
       "repoDescription": "LadybugDB: an embedded columnar graph database. Supports cypher over transactional local storage and object storage.",
       "stars": 2050,
-      "category": "Databases"
+      "category": "Databases & Storage"
     },
     {
       "id": 6267956154,
@@ -12568,7 +12560,7 @@
       "language": "TypeScript",
       "repoDescription": "Database-Backed Durable TypeScript Workflows",
       "stars": 1490,
-      "category": "Databases"
+      "category": "Databases & Storage"
     },
     {
       "id": 6158500511,
@@ -12586,7 +12578,7 @@
       "language": "Rust",
       "repoDescription": "Development at the speed of light",
       "stars": 25636,
-      "category": "Developer tooling"
+      "category": "Developer Tooling & CLI"
     },
     {
       "id": 6212884213,
@@ -12730,7 +12722,7 @@
       "language": "C++",
       "repoDescription": "LadybugDB: an embedded columnar graph database. Supports cypher over transactional local storage and object storage.",
       "stars": 2050,
-      "category": "Databases"
+      "category": "Databases & Storage"
     },
     {
       "id": 6183138186,
@@ -12748,7 +12740,7 @@
       "language": "C++",
       "repoDescription": "LadybugDB: an embedded columnar graph database. Supports cypher over transactional local storage and object storage.",
       "stars": 2050,
-      "category": "Databases"
+      "category": "Databases & Storage"
     },
     {
       "id": 6075534419,
@@ -12784,7 +12776,7 @@
       "language": "TypeScript",
       "repoDescription": "Open-source status page, incident response and uptime monitoring",
       "stars": 9341,
-      "category": "Developer tooling"
+      "category": "Developer Tooling & CLI"
     },
     {
       "id": 6037582568,
@@ -13090,7 +13082,7 @@
       "language": "C++",
       "repoDescription": "LadybugDB: an embedded columnar graph database. Supports cypher over transactional local storage and object storage.",
       "stars": 2050,
-      "category": "Databases"
+      "category": "Databases & Storage"
     },
     {
       "id": 6184605210,
@@ -13180,7 +13172,7 @@
       "language": "TypeScript",
       "repoDescription": "Resolve production issues, fast. An open source observability platform unifying session replays, logs, metrics, traces and errors powered by ClickHouse and OpenTelemetry.",
       "stars": 10201,
-      "category": "Databases"
+      "category": "Databases & Storage"
     },
     {
       "id": 6159350697,
@@ -13198,7 +13190,7 @@
       "language": "TypeScript",
       "repoDescription": "PowerSync Service is the server-side component of the PowerSync sync engine.",
       "stars": 417,
-      "category": "Databases"
+      "category": "Databases & Storage"
     },
     {
       "id": 5989878058,
@@ -13288,7 +13280,7 @@
       "language": "C++",
       "repoDescription": "LadybugDB: an embedded columnar graph database. Supports cypher over transactional local storage and object storage.",
       "stars": 2050,
-      "category": "Databases"
+      "category": "Databases & Storage"
     },
     {
       "id": 6134267872,
@@ -13306,7 +13298,7 @@
       "language": "Rust",
       "repoDescription": "A SQL database in Rust: SQLite-compatible, now also speaking Postgres (experimental). The LLVM of databases.",
       "stars": 25764,
-      "category": "Databases"
+      "category": "Databases & Storage"
     },
     {
       "id": 6147366066,
@@ -13360,7 +13352,7 @@
       "language": "C++",
       "repoDescription": "LadybugDB: an embedded columnar graph database. Supports cypher over transactional local storage and object storage.",
       "stars": 2050,
-      "category": "Databases"
+      "category": "Databases & Storage"
     },
     {
       "id": 5801690891,
@@ -13378,7 +13370,7 @@
       "language": "C",
       "repoDescription": "A maintained, feature-rich and performance oriented, neofetch like system information tool.",
       "stars": 25793,
-      "category": "Developer tooling"
+      "category": "Developer Tooling & CLI"
     },
     {
       "id": 5389167192,
@@ -13414,7 +13406,7 @@
       "language": "Python",
       "repoDescription": "🌊 Ocean 🌊 is Port's open source framework for bringing live data from third-party systems into Port, the platform for building your AI software factory.",
       "stars": 205,
-      "category": "Developer tooling"
+      "category": "Developer Tooling & CLI"
     },
     {
       "id": 6027216780,
@@ -13450,7 +13442,7 @@
       "language": "Python",
       "repoDescription": "Python SQL Parser and Transpiler",
       "stars": 9924,
-      "category": "Databases"
+      "category": "Databases & Storage"
     },
     {
       "id": 5459917418,
@@ -13648,7 +13640,7 @@
       "language": "Go",
       "repoDescription": "The Go client for Chroma vector database",
       "stars": 213,
-      "category": "Databases"
+      "category": "Databases & Storage"
     },
     {
       "id": 5246762874,
@@ -13666,7 +13658,7 @@
       "language": "Go",
       "repoDescription": "The Go client for Chroma vector database",
       "stars": 213,
-      "category": "Databases"
+      "category": "Databases & Storage"
     },
     {
       "id": 5745993261,
@@ -13702,7 +13694,7 @@
       "language": "Python",
       "repoDescription": "Python SQL Parser and Transpiler",
       "stars": 9924,
-      "category": "Databases"
+      "category": "Databases & Storage"
     },
     {
       "id": 6024396635,
@@ -13792,7 +13784,7 @@
       "language": "TypeScript",
       "repoDescription": "Database-Backed Durable TypeScript Workflows",
       "stars": 1490,
-      "category": "Databases"
+      "category": "Databases & Storage"
     },
     {
       "id": 5661221984,
@@ -13864,7 +13856,7 @@
       "language": "Rust",
       "repoDescription": "A SQL database in Rust: SQLite-compatible, now also speaking Postgres (experimental). The LLVM of databases.",
       "stars": 25764,
-      "category": "Databases"
+      "category": "Databases & Storage"
     },
     {
       "id": 6015524716,
@@ -13900,7 +13892,7 @@
       "language": "Rust",
       "repoDescription": "HelixDB is an OLTP graph database with native vector and full-text search built in Rust on Object Storage.",
       "stars": 6420,
-      "category": "Databases"
+      "category": "Databases & Storage"
     },
     {
       "id": 6009712546,
@@ -13918,7 +13910,7 @@
       "language": "C++",
       "repoDescription": "LadybugDB: an embedded columnar graph database. Supports cypher over transactional local storage and object storage.",
       "stars": 2050,
-      "category": "Databases"
+      "category": "Databases & Storage"
     },
     {
       "id": 6006064881,
@@ -13990,7 +13982,7 @@
       "language": "C++",
       "repoDescription": "LadybugDB: an embedded columnar graph database. Supports cypher over transactional local storage and object storage.",
       "stars": 2050,
-      "category": "Databases"
+      "category": "Databases & Storage"
     },
     {
       "id": 5989579206,
@@ -14008,7 +14000,7 @@
       "language": "C++",
       "repoDescription": "LadybugDB: an embedded columnar graph database. Supports cypher over transactional local storage and object storage.",
       "stars": 2050,
-      "category": "Databases"
+      "category": "Databases & Storage"
     },
     {
       "id": 5982298887,
@@ -14026,7 +14018,7 @@
       "language": "C++",
       "repoDescription": "LadybugDB: an embedded columnar graph database. Supports cypher over transactional local storage and object storage.",
       "stars": 2050,
-      "category": "Databases"
+      "category": "Databases & Storage"
     },
     {
       "id": 5999234208,
@@ -14044,7 +14036,7 @@
       "language": "Rust",
       "repoDescription": "A build system and monorepo management tool for the web ecosystem, written in Rust.",
       "stars": 4256,
-      "category": "Developer tooling"
+      "category": "Developer Tooling & CLI"
     },
     {
       "id": 5788526448,
@@ -14098,7 +14090,7 @@
       "language": "Rust",
       "repoDescription": "Developer-friendly OSS embedded retrieval library for multimodal AI. Search More; Manage Less.",
       "stars": 12180,
-      "category": "Databases"
+      "category": "Databases & Storage"
     },
     {
       "id": 5912016398,
@@ -14134,7 +14126,7 @@
       "language": "C++",
       "repoDescription": "LadybugDB: an embedded columnar graph database. Supports cypher over transactional local storage and object storage.",
       "stars": 2050,
-      "category": "Databases"
+      "category": "Databases & Storage"
     },
     {
       "id": 5979108042,
@@ -14170,7 +14162,7 @@
       "language": "Python",
       "repoDescription": "🌊 Ocean 🌊 is Port's open source framework for bringing live data from third-party systems into Port, the platform for building your AI software factory.",
       "stars": 205,
-      "category": "Developer tooling"
+      "category": "Developer Tooling & CLI"
     },
     {
       "id": 5701206262,
@@ -14296,7 +14288,7 @@
       "language": "Rust",
       "repoDescription": "Apache DataFusion SQL Query Engine",
       "stars": 9865,
-      "category": "Databases"
+      "category": "Databases & Storage"
     },
     {
       "id": 5813366321,
@@ -14350,7 +14342,7 @@
       "language": "Go",
       "repoDescription": "Zero-config application builder that automatically analyzes and turns your code into an image",
       "stars": 1318,
-      "category": "Developer tooling"
+      "category": "Developer Tooling & CLI"
     },
     {
       "id": 5912063016,
@@ -14386,7 +14378,7 @@
       "language": "C++",
       "repoDescription": "The POCO C++ Libraries are powerful cross-platform C++ libraries for building network- and internet-based applications that run on desktop, server, mobile, IoT, and embedded systems.",
       "stars": 9505,
-      "category": "Developer tooling"
+      "category": "Developer Tooling & CLI"
     },
     {
       "id": 5917248124,
@@ -14476,7 +14468,7 @@
       "language": "Go",
       "repoDescription": "Altinity Kubernetes Operator for ClickHouse creates, configures and manages ClickHouse® clusters running on Kubernetes",
       "stars": 2593,
-      "category": "Databases"
+      "category": "Databases & Storage"
     },
     {
       "id": 5676879075,
@@ -14548,7 +14540,7 @@
       "language": "TypeScript",
       "repoDescription": "Database-Backed Durable TypeScript Workflows",
       "stars": 1490,
-      "category": "Databases"
+      "category": "Databases & Storage"
     },
     {
       "id": 5800827947,
@@ -14620,7 +14612,7 @@
       "language": "Go",
       "repoDescription": "Zero-config application builder that automatically analyzes and turns your code into an image",
       "stars": 1318,
-      "category": "Developer tooling"
+      "category": "Developer Tooling & CLI"
     },
     {
       "id": 5793753520,
@@ -14908,7 +14900,7 @@
       "language": "C++",
       "repoDescription": "LadybugDB: an embedded columnar graph database. Supports cypher over transactional local storage and object storage.",
       "stars": 2050,
-      "category": "Databases"
+      "category": "Databases & Storage"
     },
     {
       "id": 5750843726,
@@ -14944,7 +14936,7 @@
       "language": "C++",
       "repoDescription": "LadybugDB: an embedded columnar graph database. Supports cypher over transactional local storage and object storage.",
       "stars": 2050,
-      "category": "Databases"
+      "category": "Databases & Storage"
     },
     {
       "id": 5490443529,
@@ -15106,7 +15098,7 @@
       "language": "C++",
       "repoDescription": "LadybugDB: an embedded columnar graph database. Supports cypher over transactional local storage and object storage.",
       "stars": 2050,
-      "category": "Databases"
+      "category": "Databases & Storage"
     },
     {
       "id": 5661585644,
@@ -15196,7 +15188,7 @@
       "language": "Rust",
       "repoDescription": "Development at the speed of light",
       "stars": 25636,
-      "category": "Developer tooling"
+      "category": "Developer Tooling & CLI"
     },
     {
       "id": 5701405335,
@@ -15232,7 +15224,7 @@
       "language": "C++",
       "repoDescription": "The POCO C++ Libraries are powerful cross-platform C++ libraries for building network- and internet-based applications that run on desktop, server, mobile, IoT, and embedded systems.",
       "stars": 9505,
-      "category": "Developer tooling"
+      "category": "Developer Tooling & CLI"
     },
     {
       "id": 5716094224,
@@ -15250,7 +15242,7 @@
       "language": "C",
       "repoDescription": "nanomsg-next-generation -- light-weight brokerless messaging",
       "stars": 4723,
-      "category": "Developer tooling"
+      "category": "Developer Tooling & CLI"
     },
     {
       "id": 5595966289,
@@ -15304,7 +15296,7 @@
       "language": "C",
       "repoDescription": "A maintained, feature-rich and performance oriented, neofetch like system information tool.",
       "stars": 25793,
-      "category": "Developer tooling"
+      "category": "Developer Tooling & CLI"
     },
     {
       "id": 5673979009,
@@ -15340,7 +15332,7 @@
       "language": "C++",
       "repoDescription": "LadybugDB: an embedded columnar graph database. Supports cypher over transactional local storage and object storage.",
       "stars": 2050,
-      "category": "Databases"
+      "category": "Databases & Storage"
     },
     {
       "id": 5683061611,
@@ -15484,7 +15476,7 @@
       "language": "TypeScript",
       "repoDescription": "Database-Backed Durable TypeScript Workflows",
       "stars": 1490,
-      "category": "Databases"
+      "category": "Databases & Storage"
     },
     {
       "id": 5679960170,
@@ -15646,7 +15638,7 @@
       "language": "C++",
       "repoDescription": "A modern replacement for Redis and Memcached",
       "stars": 32090,
-      "category": "Databases"
+      "category": "Databases & Storage"
     },
     {
       "id": 5515867632,
@@ -15772,7 +15764,7 @@
       "language": "Rust",
       "repoDescription": "The open-source observability database. One columnar engine for metrics, logs, and traces, on object storage.",
       "stars": 6939,
-      "category": "Databases"
+      "category": "Databases & Storage"
     },
     {
       "id": 5434942701,
@@ -15790,7 +15782,7 @@
       "language": "Rust",
       "repoDescription": "Development at the speed of light",
       "stars": 25636,
-      "category": "Databases"
+      "category": "Databases & Storage"
     },
     {
       "id": 5595035562,
@@ -15880,7 +15872,7 @@
       "language": "Rust",
       "repoDescription": "One Postgres for your application data, full-text search, vector retrieval, and aggregations. Home of the pg_search extension.",
       "stars": 9649,
-      "category": "Databases"
+      "category": "Databases & Storage"
     },
     {
       "id": 5484088273,
@@ -15988,7 +15980,7 @@
       "language": "Go",
       "repoDescription": "Zero-config application builder that automatically analyzes and turns your code into an image",
       "stars": 1318,
-      "category": "Developer tooling"
+      "category": "Developer Tooling & CLI"
     },
     {
       "id": 5557372848,
@@ -16186,7 +16178,7 @@
       "language": "TypeScript",
       "repoDescription": "Open-source reverse proxy and VPN replacement built on WireGuard®. Identity-aware, zero-trust access to private apps, servers, and AI models from anywhere, without opening ports.",
       "stars": 24492,
-      "category": "Databases"
+      "category": "Databases & Storage"
     },
     {
       "id": 5441692251,
@@ -16222,7 +16214,7 @@
       "language": "TypeScript",
       "repoDescription": "Production-ready TypeScript for the AI era.",
       "stars": 18116,
-      "category": "Developer tooling"
+      "category": "Developer Tooling & CLI"
     },
     {
       "id": 5398624934,
@@ -16294,7 +16286,7 @@
       "language": "Rust",
       "repoDescription": "The open-source observability database. One columnar engine for metrics, logs, and traces, on object storage.",
       "stars": 6939,
-      "category": "Databases"
+      "category": "Databases & Storage"
     },
     {
       "id": 5452214969,
@@ -16312,7 +16304,7 @@
       "language": "Rust",
       "repoDescription": "HelixDB is an OLTP graph database with native vector and full-text search built in Rust on Object Storage.",
       "stars": 6420,
-      "category": "Databases"
+      "category": "Databases & Storage"
     },
     {
       "id": 5441789999,
@@ -16330,7 +16322,7 @@
       "language": "Rust",
       "repoDescription": "HelixDB is an OLTP graph database with native vector and full-text search built in Rust on Object Storage.",
       "stars": 6420,
-      "category": "Databases"
+      "category": "Databases & Storage"
     },
     {
       "id": 5497005892,
@@ -16492,7 +16484,7 @@
       "language": "C++",
       "repoDescription": "A modern replacement for Redis and Memcached",
       "stars": 32090,
-      "category": "Databases"
+      "category": "Databases & Storage"
     },
     {
       "id": 5413131739,
@@ -16528,7 +16520,7 @@
       "language": "Go",
       "repoDescription": "Altinity Kubernetes Operator for ClickHouse creates, configures and manages ClickHouse® clusters running on Kubernetes",
       "stars": 2593,
-      "category": "Databases"
+      "category": "Databases & Storage"
     },
     {
       "id": 5323143840,
@@ -16600,7 +16592,7 @@
       "language": "Rust",
       "repoDescription": "A build system and monorepo management tool for the web ecosystem, written in Rust.",
       "stars": 4256,
-      "category": "Developer tooling"
+      "category": "Developer Tooling & CLI"
     },
     {
       "id": 5434928808,
@@ -16618,7 +16610,7 @@
       "language": "Rust",
       "repoDescription": "One Postgres for your application data, full-text search, vector retrieval, and aggregations. Home of the pg_search extension.",
       "stars": 9649,
-      "category": "Databases"
+      "category": "Databases & Storage"
     },
     {
       "id": 5408998808,
@@ -16636,7 +16628,7 @@
       "language": "TypeScript",
       "repoDescription": "Resolve production issues, fast. An open source observability platform unifying session replays, logs, metrics, traces and errors powered by ClickHouse and OpenTelemetry.",
       "stars": 10201,
-      "category": "Databases"
+      "category": "Databases & Storage"
     },
     {
       "id": 5371315509,
@@ -16798,7 +16790,7 @@
       "language": "JavaScript",
       "repoDescription": "Free offline-first open source POS and billing software for retail and restaurants. AGPL-3.0-only source; packages include separately licensed components.",
       "stars": 71,
-      "category": "Developer tooling"
+      "category": "Developer Tooling & CLI"
     },
     {
       "id": 5409646099,
@@ -16942,7 +16934,7 @@
       "language": "Rust",
       "repoDescription": "A build system and monorepo management tool for the web ecosystem, written in Rust.",
       "stars": 4256,
-      "category": "Developer tooling"
+      "category": "Developer Tooling & CLI"
     },
     {
       "id": 5311136167,
@@ -17050,7 +17042,7 @@
       "language": "Rust",
       "repoDescription": "The open-source observability database. One columnar engine for metrics, logs, and traces, on object storage.",
       "stars": 6939,
-      "category": "Databases"
+      "category": "Databases & Storage"
     },
     {
       "id": 5357238626,
@@ -17194,7 +17186,7 @@
       "language": "Rust",
       "repoDescription": "HelixDB is an OLTP graph database with native vector and full-text search built in Rust on Object Storage.",
       "stars": 6420,
-      "category": "Databases"
+      "category": "Databases & Storage"
     },
     {
       "id": 5310455051,
@@ -17284,7 +17276,7 @@
       "language": "Rust",
       "repoDescription": "HelixDB is an OLTP graph database with native vector and full-text search built in Rust on Object Storage.",
       "stars": 6420,
-      "category": "Databases"
+      "category": "Databases & Storage"
     },
     {
       "id": 5244991419,
@@ -17302,7 +17294,7 @@
       "language": "Rust",
       "repoDescription": "HelixDB is an OLTP graph database with native vector and full-text search built in Rust on Object Storage.",
       "stars": 6420,
-      "category": "Databases"
+      "category": "Databases & Storage"
     },
     {
       "id": 5247899822,
