@@ -151,7 +151,7 @@ export const FEATURED_CONTRIBUTIONS: FeaturedContribution[] = [
     url: "https://github.com/dragonflydb/dragonfly/pull/8306",
     title: "Cluster node health config parser validation",
     language: "C++",
-    category: "Databases",
+    category: "Databases & Storage",
     mergedAt: "2026-09-16",
     problem:
       "The C++ cluster config parser could accept invalid node health state tokens.",
@@ -167,7 +167,7 @@ export const FEATURED_CONTRIBUTIONS: FeaturedContribution[] = [
     url: "https://github.com/GreptimeTeam/greptimedb/pull/9032",
     title: "Prometheus remote read timeseries deduplication",
     language: "Rust",
-    category: "Databases",
+    category: "Databases & Storage",
     mergedAt: "2026-09-19",
     problem:
       "Duplicate timeseries could appear across streaming RecordBatches in Prometheus remote-read responses.",
@@ -215,7 +215,7 @@ export const FEATURED_CONTRIBUTIONS: FeaturedContribution[] = [
     url: "https://github.com/qdrant/go-client/pull/151",
     title: "Caller-owned gRPC configuration",
     language: "Go",
-    category: "Databases",
+    category: "Databases & Storage",
     mergedAt: "2026-09-05",
     problem:
       "NewGrpcClient mutated the caller's Config.GrpcOptions slice, accumulating duplicate dial options on reuse.",
@@ -388,10 +388,10 @@ export const QUANT_CONTRIBUTIONS: QuantContributionItem[] = [
     url: "https://github.com/alpacahq/alpaca-py/pull/963",
     title: "fix(trading): raise ValueError on malformed TradingStream auth response",
     language: "Python",
-    status: "open",
-    date: "2026-12-26",
+    status: "merged",
+    date: "2026-12-28",
     domain: "WebSocket reliability & auth",
-    summary: "Open PR: raises an explicit ValueError when TradingStream receives malformed authentication responses.",
+    summary: "Raises an explicit ValueError when TradingStream receives malformed authentication responses.",
   },
   {
     repo: "lifinance/sdk",

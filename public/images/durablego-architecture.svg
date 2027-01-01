@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" fill="none">
+  <rect width="640" height="320" fill="#09090b"/>
+  <rect x="20" y="20" width="600" height="280" rx="6" stroke="#27272a" stroke-width="1.5"/>
+  <text x="40" y="52" fill="#a1a1aa" font-family="monospace" font-size="11" letter-spacing="1.5">DURABLEGO · LEASE &amp; FENCING ARCHITECTURE</text>
+  <rect x="44" y="96" width="128" height="84" rx="4" fill="#18181b" stroke="#52525b" stroke-width="1.5"/>
+  <text x="108" y="132" text-anchor="middle" fill="#fafafa" font-family="monospace" font-size="12" font-weight="600">Client API</text>
+  <text x="108" y="152" text-anchor="middle" fill="#a1a1aa" font-family="monospace" font-size="10">Idempotency Key</text>
+  <line x1="172" y1="138" x2="210" y2="138" stroke="#71717a" stroke-width="1.5"/>
+  <polygon points="210,133 220,138 210,143" fill="#71717a"/>
+  <rect x="220" y="96" width="166" height="84" rx="4" fill="#18181b" stroke="#a1a1aa" stroke-width="1.5"/>
+  <text x="303" y="130" text-anchor="middle" fill="#fafafa" font-family="monospace" font-size="12" font-weight="600">PostgreSQL Store</text>
+  <text x="303" y="149" text-anchor="middle" fill="#a1a1aa" font-family="monospace" font-size="10">Workflows · Leases</text>
+  <text x="303" y="165" text-anchor="middle" fill="#a1a1aa" font-family="monospace" font-size="10">Monotonic Fence Token</text>
+  <line x1="386" y1="138" x2="424" y2="138" stroke="#71717a" stroke-width="1.5"/>
+  <polygon points="424,133 434,138 424,143" fill="#71717a"/>
+  <rect x="434" y="96" width="162" height="84" rx="4" fill="#18181b" stroke="#52525b" stroke-width="1.5"/>
+  <text x="515" y="130" text-anchor="middle" fill="#fafafa" font-family="monospace" font-size="12" font-weight="600">Go Workers</text>
+  <text x="515" y="149" text-anchor="middle" fill="#a1a1aa" font-family="monospace" font-size="10">Heartbeat · Retry</text>
+  <text x="515" y="165" text-anchor="middle" fill="#a1a1aa" font-family="monospace" font-size="10">Stale Claim =&gt; 409</text>
+  <rect x="220" y="214" width="376" height="52" rx="4" fill="#18181b" stroke="#3f3f46" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <text x="408" y="236" text-anchor="middle" fill="#d4d4d8" font-family="monospace" font-size="11">SIGKILL Crash Recovery &amp; Reclaimer</text>
+  <text x="408" y="253" text-anchor="middle" fill="#a1a1aa" font-family="monospace" font-size="10">Re-queues expired leases · Rejects superseded completions</text>
+  <line x1="303" y1="180" x2="303" y2="214" stroke="#52525b" stroke-width="1.2" stroke-dasharray="3 3"/>
+  <line x1="515" y1="180" x2="515" y2="214" stroke="#52525b" stroke-width="1.2" stroke-dasharray="3 3"/>
+</svg>

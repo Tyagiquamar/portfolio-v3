@@ -79,7 +79,7 @@ const CATEGORY_RULES = [
     ],
   },
   {
-    category: "Databases",
+    category: "Databases & Storage",
     match: [
       "dragonflydb/",
       "greptimeteam/greptimedb",
@@ -171,7 +171,7 @@ const CATEGORY_RULES = [
     ],
   },
   {
-    category: "Developer tooling",
+    category: "Developer Tooling & CLI",
     match: [
       "moonrepo/",
       "coder/",

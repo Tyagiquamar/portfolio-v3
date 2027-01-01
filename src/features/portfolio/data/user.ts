@@ -35,9 +35,9 @@ export const USER: User = {
   ],
   about:
     "I'm a software engineer and competitive programmer focused on backend systems, infrastructure and open-source engineering. Previously, I worked on backend services at Zomato and contributed to cloud-native infrastructure through the Linux Foundation's LFX Mentorship program. I'm particularly interested in distributed systems, databases, trading infrastructure and building reliable software that performs well under real-world workloads.",
-  avatar: "/images/profile.jpg?v=2",
-  avatarOutline: "/images/profile.jpg?v=2",
-  avatarMonochrome: "/images/profile.jpg?v=2",
+  avatar: "/images/profile-headshot.jpg",
+  avatarOutline: "/images/profile-headshot.jpg",
+  avatarMonochrome: "/images/profile-headshot.jpg",
   ogImage: "/og/simple?title=Mohd%20Quamar%20Tyagi&description=Backend%20%26%20Systems%20Engineer",
   ogVideo: "",
   namePronunciationUrl: "",

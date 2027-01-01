@@ -225,6 +225,58 @@ export default async function ProjectCaseStudyPage({
           <p className="text-sm text-foreground/90">{project.testing}</p>
         </div>
       </SectionPanel>
+
+      {project.benchmarks && (
+        <>
+          <StripeDivider />
+          <SectionPanel>
+            <SectionHeader
+              title="Reproducible Benchmarks &amp; Proofs"
+              meta={
+                project.benchmarks.sourceUrl ? (
+                  <a
+                    href={project.benchmarks.sourceUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="link-underline text-foreground"
+                  >
+                    Source report &rarr;
+                  </a>
+                ) : undefined
+              }
+            />
+            <div className="space-y-3 px-4 py-4 text-sm">
+              <p className="text-foreground/90">{project.benchmarks.summary}</p>
+              <p className="font-mono text-[11px] text-muted-foreground">
+                {project.benchmarks.environment}
+              </p>
+              {project.benchmarks.command && (
+                <pre className="overflow-x-auto rounded-sm border border-line bg-muted/40 px-3 py-2 font-mono text-xs text-foreground">
+                  <code>{project.benchmarks.command}</code>
+                </pre>
+              )}
+            </div>
+            <div className="screen-line-top divide-y divide-line">
+              {project.benchmarks.rows.map((row) => (
+                <div
+                  key={row.metric}
+                  className="flex flex-wrap items-baseline justify-between gap-2 px-4 py-2.5 text-sm"
+                >
+                  <span className="text-foreground/90">{row.metric}</span>
+                  <div className="flex flex-wrap items-baseline gap-2 font-mono text-xs">
+                    <span className="font-medium text-foreground">
+                      {row.value}
+                    </span>
+                    {row.note && (
+                      <span className="text-muted-foreground">({row.note})</span>
+                    )}
+                  </div>
+                </div>
+              ))}
+            </div>
+          </SectionPanel>
+        </>
+      )}
     </div>
   )
 }

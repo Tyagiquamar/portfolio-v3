@@ -190,7 +190,7 @@
       "language": "Go",
       "description": "",
       "stars": 61,
-      "category": "Databases",
+      "category": "Databases & Storage",
       "mergedCount": 8,
       "openCount": 1,
       "latestAt": "2026-12-26T14:01:07Z",
@@ -238,7 +238,7 @@
       "language": "Go",
       "description": "Go client for Qdrant vector search engine",
       "stars": 350,
-      "category": "Databases",
+      "category": "Databases & Storage",
       "mergedCount": 7,
       "openCount": 1,
       "latestAt": "2026-12-30T17:16:33Z",
@@ -490,7 +490,7 @@
       "language": "TypeScript",
       "description": "Modelence is a managed AWS cloud on autopilot, where you deploy your app with your coding agent and get databases and monitoring built in.",
       "stars": 439,
-      "category": "Databases",
+      "category": "Databases & Storage",
       "mergedCount": 4,
       "openCount": 0,
       "latestAt": "2026-12-17T06:49:42Z",
@@ -994,7 +994,7 @@
       "language": "TypeScript",
       "description": "The open-source solution to building, maintaining, and collaborating on GraphQL Federation at Scale. The alternative to Apollo Studio and GraphOS.",
       "stars": 1298,
-      "category": "Developer tooling",
+      "category": "Developer Tooling & CLI",
       "mergedCount": 2,
       "openCount": 2,
       "latestAt": "2026-12-05T10:07:52Z",
@@ -1078,7 +1078,7 @@
       "language": "Go",
       "description": "Our Command Line Interface (CLI) for interacting with your Civo resources",
       "stars": 207,
-      "category": "Developer tooling",
+      "category": "Developer Tooling & CLI",
       "mergedCount": 2,
       "openCount": 3,
       "latestAt": "2026-12-29T09:47:32Z",
@@ -1210,7 +1210,7 @@
       "language": "Unknown",
       "description": "",
       "stars": 0,
-      "category": "Developer tooling",
+      "category": "Developer Tooling & CLI",
       "mergedCount": 2,
       "openCount": 0,
       "latestAt": "2026-09-17T12:42:15Z",
@@ -1462,7 +1462,7 @@
       "language": "TypeScript",
       "description": "Official JS client for ClickHouse DB",
       "stars": 334,
-      "category": "Databases",
+      "category": "Databases & Storage",
       "mergedCount": 1,
       "openCount": 2,
       "latestAt": "2026-12-03T08:28:14Z",
@@ -1474,7 +1474,7 @@
       "language": "Go",
       "description": "ZITADEL Go - The official client library of ZITADEL for an easy integration into your Go project.",
       "stars": 154,
-      "category": "Developer tooling",
+      "category": "Developer Tooling & CLI",
       "mergedCount": 1,
       "openCount": 5,
       "latestAt": "2026-12-24T12:17:21Z",
@@ -1510,7 +1510,7 @@
       "language": "Rust",
       "description": "A REST API for querying and interacting with Polkadot SDK-based networks.",
       "stars": 5,
-      "category": "Developer tooling",
+      "category": "Developer Tooling & CLI",
       "mergedCount": 1,
       "openCount": 3,
       "latestAt": "2026-12-30T04:29:39Z",
@@ -1690,7 +1690,7 @@
       "language": "Unknown",
       "description": "",
       "stars": 0,
-      "category": "Databases",
+      "category": "Databases & Storage",
       "mergedCount": 1,
       "openCount": 0,
       "latestAt": "2026-12-13T17:34:32Z",
@@ -1762,7 +1762,7 @@
       "language": "Unknown",
       "description": "",
       "stars": 0,
-      "category": "Databases",
+      "category": "Databases & Storage",
       "mergedCount": 1,
       "openCount": 0,
       "latestAt": "2026-12-09T20:31:38Z",
@@ -1810,7 +1810,7 @@
       "language": "Unknown",
       "description": "",
       "stars": 0,
-      "category": "Databases",
+      "category": "Databases & Storage",
       "mergedCount": 1,
       "openCount": 1,
       "latestAt": "2026-12-02T04:23:55Z",
@@ -1846,7 +1846,7 @@
       "language": "Unknown",
       "description": "",
       "stars": 0,
-      "category": "Developer tooling",
+      "category": "Developer Tooling & CLI",
       "mergedCount": 1,
       "openCount": 0,
       "latestAt": "2026-11-22T17:15:49Z",
@@ -1894,7 +1894,7 @@
       "language": "Unknown",
       "description": "",
       "stars": 0,
-      "category": "Developer tooling",
+      "category": "Developer Tooling & CLI",
       "mergedCount": 1,
       "openCount": 0,
       "latestAt": "2026-11-03T23:24:55Z",
@@ -1918,7 +1918,7 @@
       "language": "Unknown",
       "description": "",
       "stars": 0,
-      "category": "Developer tooling",
+      "category": "Developer Tooling & CLI",
       "mergedCount": 1,
       "openCount": 0,
       "latestAt": "2026-10-29T10:08:01Z",
@@ -2014,7 +2014,7 @@
       "language": "Unknown",
       "description": "",
       "stars": 0,
-      "category": "Developer tooling",
+      "category": "Developer Tooling & CLI",
       "mergedCount": 1,
       "openCount": 0,
       "latestAt": "2026-10-02T16:20:02Z",
@@ -2122,7 +2122,7 @@
       "language": "Unknown",
       "description": "",
       "stars": 0,
-      "category": "Databases",
+      "category": "Databases & Storage",
       "mergedCount": 1,
       "openCount": 0,
       "latestAt": "2026-09-22T10:51:33Z",
@@ -2146,7 +2146,7 @@
       "language": "Unknown",
       "description": "",
       "stars": 0,
-      "category": "Developer tooling",
+      "category": "Developer Tooling & CLI",
       "mergedCount": 1,
       "openCount": 0,
       "latestAt": "2026-09-10T11:17:21Z",
@@ -2265,8 +2265,8 @@
       "org": "FalkorDB",
       "language": "Rust",
       "description": "A super fast Graph Database uses GraphBLAS under the hood for its sparse adjacency matrix graph representation. Our goal is to provide the best Knowledge Graph for LLM (GraphRAG).",
-      "stars": 10593,
-      "category": "Databases",
+      "stars": 10592,
+      "category": "Databases & Storage",
       "mergedCount": 0,
       "openCount": 3,
       "latestAt": "2026-12-03T09:22:15Z",
@@ -2362,7 +2362,7 @@
       "language": "Unknown",
       "description": "",
       "stars": 0,
-      "category": "Developer tooling",
+      "category": "Other",
       "mergedCount": 0,
       "openCount": 1,
       "latestAt": "2026-12-31T02:34:00Z",
@@ -2626,7 +2626,7 @@
       "language": "Unknown",
       "description": "",
       "stars": 0,
-      "category": "Developer tooling",
+      "category": "Developer Tooling & CLI",
       "mergedCount": 0,
       "openCount": 1,
       "latestAt": "2026-12-25T07:50:40Z",
@@ -2638,7 +2638,7 @@
       "language": "Unknown",
       "description": "",
       "stars": 0,
-      "category": "Developer tooling",
+      "category": "Developer Tooling & CLI",
       "mergedCount": 0,
       "openCount": 2,
       "latestAt": "2026-12-24T11:56:36Z",
@@ -2650,7 +2650,7 @@
       "language": "Unknown",
       "description": "",
       "stars": 0,
-      "category": "Developer tooling",
+      "category": "Developer Tooling & CLI",
       "mergedCount": 0,
       "openCount": 1,
       "latestAt": "2026-12-24T10:23:11Z",
@@ -2662,7 +2662,7 @@
       "language": "Unknown",
       "description": "",
       "stars": 0,
-      "category": "Developer tooling",
+      "category": "Developer Tooling & CLI",
       "mergedCount": 0,
       "openCount": 1,
       "latestAt": "2026-12-24T01:35:48Z",
@@ -2686,7 +2686,7 @@
       "language": "Unknown",
       "description": "",
       "stars": 0,
-      "category": "Developer tooling",
+      "category": "Developer Tooling & CLI",
       "mergedCount": 0,
       "openCount": 1,
       "latestAt": "2026-12-23T14:11:40Z",
@@ -2734,7 +2734,7 @@
       "language": "Unknown",
       "description": "",
       "stars": 0,
-      "category": "Databases",
+      "category": "Databases & Storage",
       "mergedCount": 0,
       "openCount": 1,
       "latestAt": "2026-12-22T17:17:34Z",
@@ -2854,7 +2854,7 @@
       "language": "Unknown",
       "description": "",
       "stars": 0,
-      "category": "Developer tooling",
+      "category": "Developer Tooling & CLI",
       "mergedCount": 0,
       "openCount": 1,
       "latestAt": "2026-12-16T06:30:59Z",
@@ -2866,7 +2866,7 @@
       "language": "Unknown",
       "description": "",
       "stars": 0,
-      "category": "Databases",
+      "category": "Databases & Storage",
       "mergedCount": 0,
       "openCount": 1,
       "latestAt": "2026-12-15T19:59:24Z",
@@ -2938,7 +2938,7 @@
       "language": "Unknown",
       "description": "",
       "stars": 0,
-      "category": "Developer tooling",
+      "category": "Developer Tooling & CLI",
       "mergedCount": 0,
       "openCount": 1,
       "latestAt": "2026-12-13T07:21:17Z",
@@ -2950,7 +2950,7 @@
       "language": "Unknown",
       "description": "",
       "stars": 0,
-      "category": "Developer tooling",
+      "category": "Developer Tooling & CLI",
       "mergedCount": 0,
       "openCount": 1,
       "latestAt": "2026-12-13T05:07:56Z",
@@ -2974,7 +2974,7 @@
       "language": "Unknown",
       "description": "",
       "stars": 0,
-      "category": "Databases",
+      "category": "Databases & Storage",
       "mergedCount": 0,
       "openCount": 2,
       "latestAt": "2026-12-12T09:06:39Z",
@@ -3010,7 +3010,7 @@
       "language": "Unknown",
       "description": "",
       "stars": 0,
-      "category": "Developer tooling",
+      "category": "Developer Tooling & CLI",
       "mergedCount": 0,
       "openCount": 1,
       "latestAt": "2026-12-11T05:21:24Z",
@@ -3022,7 +3022,7 @@
       "language": "Unknown",
       "description": "",
       "stars": 0,
-      "category": "Developer tooling",
+      "category": "Developer Tooling & CLI",
       "mergedCount": 0,
       "openCount": 1,
       "latestAt": "2026-12-10T13:46:37Z",
@@ -3046,7 +3046,7 @@
       "language": "Unknown",
       "description": "",
       "stars": 0,
-      "category": "Developer tooling",
+      "category": "Developer Tooling & CLI",
       "mergedCount": 0,
       "openCount": 1,
       "latestAt": "2026-12-08T06:32:59Z",
@@ -3178,7 +3178,7 @@
       "language": "Unknown",
       "description": "",
       "stars": 0,
-      "category": "Developer tooling",
+      "category": "Developer Tooling & CLI",
       "mergedCount": 0,
       "openCount": 1,
       "latestAt": "2026-12-04T15:02:35Z",
@@ -3190,7 +3190,7 @@
       "language": "Unknown",
       "description": "",
       "stars": 0,
-      "category": "Developer tooling",
+      "category": "Developer Tooling & CLI",
       "mergedCount": 0,
       "openCount": 1,
       "latestAt": "2026-12-04T13:43:40Z",
@@ -3298,7 +3298,7 @@
       "language": "Unknown",
       "description": "",
       "stars": 0,
-      "category": "Developer tooling",
+      "category": "Developer Tooling & CLI",
       "mergedCount": 0,
       "openCount": 1,
       "latestAt": "2026-11-29T04:08:46Z",
@@ -3418,7 +3418,7 @@
       "language": "Unknown",
       "description": "",
       "stars": 0,
-      "category": "Developer tooling",
+      "category": "Developer Tooling & CLI",
       "mergedCount": 0,
       "openCount": 1,
       "latestAt": "2026-11-20T14:42:51Z",
@@ -3430,7 +3430,7 @@
       "language": "Unknown",
       "description": "",
       "stars": 0,
-      "category": "Databases",
+      "category": "Databases & Storage",
       "mergedCount": 0,
       "openCount": 1,
       "latestAt": "2026-11-20T13:12:07Z",
@@ -3442,7 +3442,7 @@
       "language": "Unknown",
       "description": "",
       "stars": 0,
-      "category": "Developer tooling",
+      "category": "Developer Tooling & CLI",
       "mergedCount": 0,
       "openCount": 1,
       "latestAt": "2026-11-20T13:02:19Z",
@@ -3454,7 +3454,7 @@
       "language": "Unknown",
       "description": "",
       "stars": 0,
-      "category": "Developer tooling",
+      "category": "Developer Tooling & CLI",
       "mergedCount": 0,
       "openCount": 1,
       "latestAt": "2026-11-20T12:59:15Z",
@@ -3490,7 +3490,7 @@
       "language": "Unknown",
       "description": "",
       "stars": 0,
-      "category": "Databases",
+      "category": "Databases & Storage",
       "mergedCount": 0,
       "openCount": 1,
       "latestAt": "2026-11-20T03:41:49Z",
@@ -5350,7 +5350,7 @@
       "language": "Go",
       "repoDescription": "",
       "stars": 61,
-      "category": "Databases"
+      "category": "Databases & Storage"
     },
     {
       "id": 7289088407,
@@ -5746,7 +5746,7 @@
       "language": "Go",
       "repoDescription": "ZITADEL Go - The official client library of ZITADEL for an easy integration into your Go project.",
       "stars": 154,
-      "category": "Developer tooling"
+      "category": "Developer Tooling & CLI"
     },
     {
       "id": 7245523572,
@@ -5818,7 +5818,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Developer tooling"
+      "category": "Developer Tooling & CLI"
     },
     {
       "id": 6443201724,
@@ -6520,7 +6520,7 @@
       "language": "Go",
       "repoDescription": "Our Command Line Interface (CLI) for interacting with your Civo resources",
       "stars": 207,
-      "category": "Developer tooling"
+      "category": "Developer Tooling & CLI"
     },
     {
       "id": 7069162339,
@@ -6538,7 +6538,7 @@
       "language": "Go",
       "repoDescription": "Our Command Line Interface (CLI) for interacting with your Civo resources",
       "stars": 207,
-      "category": "Developer tooling"
+      "category": "Developer Tooling & CLI"
     },
     {
       "id": 7069696242,
@@ -6574,7 +6574,7 @@
       "language": "TypeScript",
       "repoDescription": "Modelence is a managed AWS cloud on autopilot, where you deploy your app with your coding agent and get databases and monitoring built in.",
       "stars": 439,
-      "category": "Databases"
+      "category": "Databases & Storage"
     },
     {
       "id": 7070242517,
@@ -6880,7 +6880,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Developer tooling"
+      "category": "Developer Tooling & CLI"
     },
     {
       "id": 5905711492,
@@ -6898,7 +6898,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Databases"
+      "category": "Databases & Storage"
     },
     {
       "id": 7025102120,
@@ -7168,7 +7168,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Databases"
+      "category": "Databases & Storage"
     },
     {
       "id": 6401029040,
@@ -7222,7 +7222,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Developer tooling"
+      "category": "Developer Tooling & CLI"
     },
     {
       "id": 6977123773,
@@ -7294,7 +7294,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Developer tooling"
+      "category": "Developer Tooling & CLI"
     },
     {
       "id": 6961842720,
@@ -7366,7 +7366,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Databases"
+      "category": "Databases & Storage"
     },
     {
       "id": 5936112448,
@@ -7582,7 +7582,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Developer tooling"
+      "category": "Developer Tooling & CLI"
     },
     {
       "id": 5810738839,
@@ -7618,7 +7618,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Developer tooling"
+      "category": "Developer Tooling & CLI"
     },
     {
       "id": 5396686640,
@@ -7708,7 +7708,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Databases"
+      "category": "Databases & Storage"
     },
     {
       "id": 6733861635,
@@ -7906,7 +7906,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Developer tooling"
+      "category": "Developer Tooling & CLI"
     },
     {
       "id": 6864256535,
@@ -8086,7 +8086,7 @@
       "language": "TypeScript",
       "repoDescription": "Modelence is a managed AWS cloud on autopilot, where you deploy your app with your coding agent and get databases and monitoring built in.",
       "stars": 439,
-      "category": "Databases"
+      "category": "Databases & Storage"
     },
     {
       "id": 6304269421,
@@ -8338,7 +8338,7 @@
       "language": "TypeScript",
       "repoDescription": "The open-source solution to building, maintaining, and collaborating on GraphQL Federation at Scale. The alternative to Apollo Studio and GraphOS.",
       "stars": 1298,
-      "category": "Developer tooling"
+      "category": "Developer Tooling & CLI"
     },
     {
       "id": 6272417983,
@@ -8554,7 +8554,7 @@
       "language": "TypeScript",
       "repoDescription": "Modelence is a managed AWS cloud on autopilot, where you deploy your app with your coding agent and get databases and monitoring built in.",
       "stars": 439,
-      "category": "Databases"
+      "category": "Databases & Storage"
     },
     {
       "id": 6794876504,
@@ -8572,7 +8572,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Developer tooling"
+      "category": "Developer Tooling & CLI"
     },
     {
       "id": 6740554758,
@@ -8608,7 +8608,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Developer tooling"
+      "category": "Developer Tooling & CLI"
     },
     {
       "id": 6392401019,
@@ -8716,7 +8716,7 @@
       "language": "Go",
       "repoDescription": "",
       "stars": 61,
-      "category": "Databases"
+      "category": "Databases & Storage"
     },
     {
       "id": 6734574583,
@@ -8751,8 +8751,8 @@
       "draft": false,
       "language": "Rust",
       "repoDescription": "A super fast Graph Database uses GraphBLAS under the hood for its sparse adjacency matrix graph representation. Our goal is to provide the best Knowledge Graph for LLM (GraphRAG).",
-      "stars": 10593,
-      "category": "Databases"
+      "stars": 10592,
+      "category": "Databases & Storage"
     },
     {
       "id": 6220510032,
@@ -8769,8 +8769,8 @@
       "draft": false,
       "language": "Rust",
       "repoDescription": "A super fast Graph Database uses GraphBLAS under the hood for its sparse adjacency matrix graph representation. Our goal is to provide the best Knowledge Graph for LLM (GraphRAG).",
-      "stars": 10593,
-      "category": "Databases"
+      "stars": 10592,
+      "category": "Databases & Storage"
     },
     {
       "id": 6195658450,
@@ -8842,7 +8842,7 @@
       "language": "TypeScript",
       "repoDescription": "Official JS client for ClickHouse DB",
       "stars": 334,
-      "category": "Databases"
+      "category": "Databases & Storage"
     },
     {
       "id": 6738854979,
@@ -9112,7 +9112,7 @@
       "language": "Go",
       "repoDescription": "Our Command Line Interface (CLI) for interacting with your Civo resources",
       "stars": 207,
-      "category": "Developer tooling"
+      "category": "Developer Tooling & CLI"
     },
     {
       "id": 6442726874,
@@ -9238,7 +9238,7 @@
       "language": "Go",
       "repoDescription": "",
       "stars": 61,
-      "category": "Databases"
+      "category": "Databases & Storage"
     },
     {
       "id": 6739815340,
@@ -9346,7 +9346,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Databases"
+      "category": "Databases & Storage"
     },
     {
       "id": 6024707461,
@@ -9688,7 +9688,7 @@
       "language": "TypeScript",
       "repoDescription": "Official JS client for ClickHouse DB",
       "stars": 334,
-      "category": "Databases"
+      "category": "Databases & Storage"
     },
     {
       "id": 6621407665,
@@ -9832,7 +9832,7 @@
       "language": "Go",
       "repoDescription": "",
       "stars": 61,
-      "category": "Databases"
+      "category": "Databases & Storage"
     },
     {
       "id": 6621097445,
@@ -10102,7 +10102,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Developer tooling"
+      "category": "Developer Tooling & CLI"
     },
     {
       "id": 5779833809,
@@ -10390,7 +10390,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Databases"
+      "category": "Databases & Storage"
     },
     {
       "id": 6161669042,
@@ -10426,7 +10426,7 @@
       "language": "Go",
       "repoDescription": "Go client for Qdrant vector search engine",
       "stars": 350,
-      "category": "Databases"
+      "category": "Databases & Storage"
     },
     {
       "id": 6640154061,
@@ -11056,7 +11056,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Developer tooling"
+      "category": "Developer Tooling & CLI"
     },
     {
       "id": 6532961937,
@@ -11092,7 +11092,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Developer tooling"
+      "category": "Developer Tooling & CLI"
     },
     {
       "id": 6532476204,
@@ -11254,7 +11254,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Developer tooling"
+      "category": "Developer Tooling & CLI"
     },
     {
       "id": 5567793189,
@@ -11272,7 +11272,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Databases"
+      "category": "Databases & Storage"
     },
     {
       "id": 6511938775,
@@ -11290,7 +11290,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Developer tooling"
+      "category": "Developer Tooling & CLI"
     },
     {
       "id": 6511897851,
@@ -11308,7 +11308,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Developer tooling"
+      "category": "Developer Tooling & CLI"
     },
     {
       "id": 6511070774,
@@ -11380,7 +11380,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Databases"
+      "category": "Databases & Storage"
     },
     {
       "id": 6489676414,
@@ -11650,7 +11650,7 @@
       "language": "TypeScript",
       "repoDescription": "The open-source solution to building, maintaining, and collaborating on GraphQL Federation at Scale. The alternative to Apollo Studio and GraphOS.",
       "stars": 1298,
-      "category": "Developer tooling"
+      "category": "Developer Tooling & CLI"
     },
     {
       "id": 6445353196,
@@ -11668,7 +11668,7 @@
       "language": "Go",
       "repoDescription": "Go client for Qdrant vector search engine",
       "stars": 350,
-      "category": "Databases"
+      "category": "Databases & Storage"
     },
     {
       "id": 5684659462,
@@ -11794,7 +11794,7 @@
       "language": "Go",
       "repoDescription": "",
       "stars": 61,
-      "category": "Databases"
+      "category": "Databases & Storage"
     },
     {
       "id": 6393070655,
@@ -11848,7 +11848,7 @@
       "language": "Go",
       "repoDescription": "",
       "stars": 61,
-      "category": "Databases"
+      "category": "Databases & Storage"
     },
     {
       "id": 6181908777,
@@ -11866,7 +11866,7 @@
       "language": "Go",
       "repoDescription": "",
       "stars": 61,
-      "category": "Databases"
+      "category": "Databases & Storage"
     },
     {
       "id": 6400384223,
@@ -12406,7 +12406,7 @@
       "language": "TypeScript",
       "repoDescription": "Modelence is a managed AWS cloud on autopilot, where you deploy your app with your coding agent and get databases and monitoring built in.",
       "stars": 439,
-      "category": "Databases"
+      "category": "Databases & Storage"
     },
     {
       "id": 6039954854,
@@ -12874,7 +12874,7 @@
       "language": "TypeScript",
       "repoDescription": "Official JS client for ClickHouse DB",
       "stars": 334,
-      "category": "Databases"
+      "category": "Databases & Storage"
     },
     {
       "id": 6220089290,
@@ -13126,7 +13126,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Developer tooling"
+      "category": "Developer Tooling & CLI"
     },
     {
       "id": 6184474356,
@@ -13468,7 +13468,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Developer tooling"
+      "category": "Developer Tooling & CLI"
     },
     {
       "id": 6035064675,
@@ -13504,7 +13504,7 @@
       "language": "Go",
       "repoDescription": "Go client for Qdrant vector search engine",
       "stars": 350,
-      "category": "Databases"
+      "category": "Databases & Storage"
     },
     {
       "id": 6076008932,
@@ -13594,7 +13594,7 @@
       "language": "Go",
       "repoDescription": "Go client for Qdrant vector search engine",
       "stars": 350,
-      "category": "Databases"
+      "category": "Databases & Storage"
     },
     {
       "id": 6058713734,
@@ -15088,7 +15088,7 @@
       "language": "Go",
       "repoDescription": "Go client for Qdrant vector search engine",
       "stars": 350,
-      "category": "Databases"
+      "category": "Databases & Storage"
     },
     {
       "id": 5664232021,
@@ -15160,7 +15160,7 @@
       "language": "Go",
       "repoDescription": "",
       "stars": 61,
-      "category": "Databases"
+      "category": "Databases & Storage"
     },
     {
       "id": 5651609722,
@@ -15520,7 +15520,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Developer tooling"
+      "category": "Developer Tooling & CLI"
     },
     {
       "id": 5603023612,
@@ -15754,7 +15754,7 @@
       "language": "Go",
       "repoDescription": "",
       "stars": 61,
-      "category": "Databases"
+      "category": "Databases & Storage"
     },
     {
       "id": 5376910435,
@@ -15844,7 +15844,7 @@
       "language": "Go",
       "repoDescription": "Go client for Qdrant vector search engine",
       "stars": 350,
-      "category": "Databases"
+      "category": "Databases & Storage"
     },
     {
       "id": 5585481685,
@@ -16132,7 +16132,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Databases"
+      "category": "Databases & Storage"
     },
     {
       "id": 5440191761,
@@ -16348,7 +16348,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Developer tooling"
+      "category": "Developer Tooling & CLI"
     },
     {
       "id": 5435035595,
@@ -16402,7 +16402,7 @@
       "language": "Rust",
       "repoDescription": "A REST API for querying and interacting with Polkadot SDK-based networks.",
       "stars": 5,
-      "category": "Developer tooling"
+      "category": "Developer Tooling & CLI"
     },
     {
       "id": 5441279221,
@@ -16420,7 +16420,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Developer tooling"
+      "category": "Developer Tooling & CLI"
     },
     {
       "id": 5439206598,
@@ -16438,7 +16438,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Developer tooling"
+      "category": "Developer Tooling & CLI"
     },
     {
       "id": 5479176911,
@@ -16834,7 +16834,7 @@
       "language": "Go",
       "repoDescription": "ZITADEL Go - The official client library of ZITADEL for an easy integration into your Go project.",
       "stars": 154,
-      "category": "Developer tooling"
+      "category": "Developer Tooling & CLI"
     },
     {
       "id": 5414826939,
@@ -16870,7 +16870,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Developer tooling"
+      "category": "Developer Tooling & CLI"
     },
     {
       "id": 5405417808,
@@ -16888,7 +16888,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Developer tooling"
+      "category": "Developer Tooling & CLI"
     },
     {
       "id": 5403627475,
@@ -17068,7 +17068,7 @@
       "language": "Unknown",
       "repoDescription": "",
       "stars": 0,
-      "category": "Databases"
+      "category": "Databases & Storage"
     },
     {
       "id": 5357192813,
@@ -17176,7 +17176,7 @@
       "language": "Go",
       "repoDescription": "Go client for Qdrant vector search engine",
       "stars": 350,
-      "category": "Databases"
+      "category": "Databases & Storage"
     },
     {
       "id": 5325709503,

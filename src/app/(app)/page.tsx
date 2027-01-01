@@ -139,6 +139,34 @@ export default function HomePage() {
               </div>
             </div>
           </div>
+          <div className="screen-line-top grid grid-cols-1 gap-px bg-line sm:grid-cols-2">
+            <a
+              href="#experience"
+              className="group bg-background px-4 py-3 transition-colors hover:bg-muted/40"
+            >
+              <div className="font-mono text-[10px] font-medium uppercase tracking-wider text-muted-foreground">
+                Zomato · SDE-1 Backend
+              </div>
+              <p className="mt-0.5 text-sm text-foreground">
+                <span className="font-mono font-semibold">~5×</span> p90 latency
+                improvement ·{" "}
+                <span className="font-mono font-semibold">~80%</span> manual
+                ticket ops automated
+              </p>
+            </a>
+            <a
+              href="#experience"
+              className="group bg-background px-4 py-3 transition-colors hover:bg-muted/40"
+            >
+              <div className="font-mono text-[10px] font-medium uppercase tracking-wider text-muted-foreground">
+                Takkada · Founding Engineer
+              </div>
+              <p className="mt-0.5 text-sm text-foreground">
+                Sole developer owning production SMB accounting &amp; ERP
+                platform (PaySaathi)
+              </p>
+            </a>
+          </div>
         </SectionPanel>
 
         <StripeDivider />

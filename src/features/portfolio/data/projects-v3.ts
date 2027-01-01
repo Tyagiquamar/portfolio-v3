@@ -1,6 +1,14 @@
 export type ProjectStatus = "Production" | "Completed" | "Phase 1 / WIP" | "Experimental"
 export type ProjectTrack = "Systems" | "Quant & DeFi" | "Full-Stack & AI"
 
+export interface ProjectBenchmarks {
+  summary: string
+  environment: string
+  command?: string
+  rows: { metric: string; value: string; note?: string }[]
+  sourceUrl?: string
+}
+
 export interface PortfolioProject {
   slug: string
   title: string
@@ -23,56 +31,10 @@ export interface PortfolioProject {
   challenges: string[]
   tradeoffs: string[]
   testing: string
-  performance?: string
+  benchmarks?: ProjectBenchmarks
 }
 
 export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
-  {
-    slug: "liquidityforge",
-    title: "LiquidityForge",
-    track: "Quant & DeFi",
-    status: "Phase 1 / WIP",
-    tagline: "DeFi liquidity discovery, swap routing, and simulation monorepo",
-    summary:
-      "Multi-language monorepo combining a Rust/Axum quote engine, Fastify/Zod API gateway, Next.js trading terminal, and Foundry Solidity executor contracts.",
-    tech: ["Rust", "Axum", "TypeScript", "Fastify", "Next.js", "Solidity", "Foundry", "Docker"],
-    githubUrl: "https://github.com/Tyagiquamar/liquidityforge",
-    featured: true,
-    architectureImage: "/images/liquidityforge-architecture.svg",
-    overview:
-      "LiquidityForge is a portfolio-grade DeFi liquidity discovery, swap routing, and simulation monorepo structured cleanly around Docker Compose. Phase 1 runs end-to-end against deterministic offline pool fixtures labeled SYNTHETIC_DEMO (not live chain data).",
-    problem:
-      "Exploring swap routing across multi-hop pools requires keeping math correctness, API schema validation, and contract execution boundaries clean and reproducible without relying on flaky external RPC providers.",
-    architecture: [
-      "fixtures/demo_snapshot.json provides deterministic offline pool state.",
-      "crates/ (Rust workspace: math, state, routing, engine) serves quotes over HTTP via Axum.",
-      "apps/api (Fastify + Zod) exposes the public HTTP gateway with shared TypeScript schemas.",
-      "apps/web (Next.js) renders the landing page and trading terminal.",
-      "contracts/ holds Foundry executor contracts and Solidity tests.",
-      "packages/shared-types and packages/sdk share Zod contracts and client helpers.",
-    ],
-    techChoices: [
-      { name: "Rust / Axum", reason: "Predictable numeric handling and strict typing for routing and quote computation." },
-      { name: "Fastify + Zod", reason: "Runtime validation at the public API boundary shared with the UI and SDK." },
-      { name: "Foundry", reason: "Fast, scriptable Solidity contract testing inside Docker." },
-      { name: "Docker Compose", reason: "Single-command reproducible build and test profiles for Rust, TypeScript, and Solidity." },
-    ],
-    implementation: [
-      "Separated routing math, pool state, and HTTP serving into dedicated Rust workspace crates.",
-      "Exposed POST /v1/quote accepting token_in, token_out, amount_in, and max_hops.",
-      "Marked demo snapshots explicitly as SYNTHETIC_DEMO so simulated data is never confused with live chain liquidity.",
-    ],
-    challenges: [
-      "Coordinating Rust, Node/TypeScript, and Foundry toolchains cleanly without requiring local host installs.",
-      "Keeping request and response contracts consistent across Rust structs, Zod schemas, and the web terminal.",
-    ],
-    tradeoffs: [
-      "Live Viem ingestion, Uniswap V3 math, split routing, Anvil simulation, and gRPC remain on the roadmap and are intentionally not claimed as implemented.",
-      "In-memory fixture state trades live market freshness for deterministic reproducibility.",
-    ],
-    testing:
-      "Dedicated Docker test profiles execute Rust crate tests (`rust-test`), TypeScript tests (`ts-test`), and Foundry contract tests (`contracts-test`).",
-  },
   {
     slug: "durablego",
     title: "DurableGo",
@@ -87,6 +49,7 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
     liveLabel: "Live dashboard",
     featured: true,
     image: "/images/durablego-dashboard.png",
+    architectureImage: "/images/durablego-architecture.svg",
     overview:
       "DurableGo is a small, inspectable durable-workflow engine demonstrating how background execution stays safe when workers crash, stall, or race against reclaimed leases.",
     problem:
@@ -118,6 +81,125 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
     ],
     testing:
       "Unit tests and PostgreSQL-backed integration tests via testcontainers covering lease expiry, stale fencing token rejection (409), retries, and idempotent starts.",
+    benchmarks: {
+      summary: "Correctness & failure-recovery proof suite (no synthetic throughput claims published).",
+      environment: "Runs locally with Docker + Go + testcontainers against real PostgreSQL.",
+      command: "go test -race ./...",
+      rows: [
+        { metric: "Stale worker completion", value: "HTTP 409 Rejected", note: "Enforced by monotonic fencing token" },
+        { metric: "Duplicate workflow start", value: "Idempotent return", note: "Scoped by namespace + idempotency key" },
+        { metric: "SIGKILL mid-activity", value: "Reclaimed & resumed", note: "Expired lease re-queued by scheduler" },
+      ],
+      sourceUrl: "https://github.com/Tyagiquamar/durablego",
+    },
+  },
+  {
+    slug: "relaydb",
+    title: "RelayDB",
+    track: "Systems",
+    status: "Completed",
+    tagline: "PostgreSQL Change Data Capture (CDC) platform in Go",
+    summary:
+      "Logical replication CDC platform using PostgreSQL pgoutput WAL decoding with fenced checkpoints, replay controls, and honest dashboard state.",
+    tech: ["Go", "PostgreSQL", "WAL / pgoutput", "Docker"],
+    githubUrl: "https://github.com/Tyagiquamar/relaydb",
+    liveUrl: "https://relaydb-dashboard.vercel.app",
+    liveLabel: "Live dashboard",
+    featured: true,
+    image: "/images/relaydb-architecture.svg",
+    architectureImage: "/images/relaydb-architecture.svg",
+    overview:
+      "RelayDB captures row-level changes directly from PostgreSQL's logical replication stream (pgoutput) and delivers them downstream with fenced consumer checkpoints.",
+    problem:
+      "Dual-writing to a database and a message broker leads to silent drift. Reading the Write-Ahead Log directly captures committed database mutations in order.",
+    architecture: [
+      "PostgreSQL logical replication slot streams changes via pgoutput.",
+      "Go ingestion worker decodes WAL messages and persists fenced checkpoints.",
+      "Consumer delivery surface supports replay and lag inspection.",
+    ],
+    techChoices: [
+      { name: "Go", reason: "Strong standard library and clean streaming concurrency primitives." },
+      { name: "pgoutput", reason: "Built-in PostgreSQL logical decoding plugin requiring no third-party DB extensions." },
+    ],
+    implementation: [
+      "Handled WAL decoding, relation caching, and transaction boundary tracking.",
+      "Persisted checkpoints safely so restarts resume cleanly without dropping committed events.",
+    ],
+    challenges: [
+      "Maintaining capture invariants across disconnects and slot restarts.",
+      "Avoiding premature LSN acknowledgment before downstream persistence succeeds.",
+    ],
+    tradeoffs: [
+      "At-least-once ingestion semantics are documented explicitly; downstream consumers should handle idempotency.",
+    ],
+    testing:
+      "Integration checks against PostgreSQL logical replication slots validating checkpoint advancement and replay.",
+    benchmarks: {
+      summary: "Correctness invariants validated via replication slot restart & replay checks.",
+      environment: "PostgreSQL logical replication (wal_level=logical, pgoutput plugin).",
+      command: "go test ./...",
+      rows: [
+        { metric: "LSN acknowledgment", value: "After persist", note: "Prevents premature checkpoint advance" },
+        { metric: "Disconnect recovery", value: "Resume from checkpoint", note: "At-least-once delivery semantics" },
+        { metric: "External DB extensions", value: "None required", note: "Uses built-in pgoutput decoder" },
+      ],
+      sourceUrl: "https://github.com/Tyagiquamar/relaydb",
+    },
+  },
+  {
+    slug: "oxidedock",
+    title: "OxideDock",
+    track: "Systems",
+    status: "Phase 1 / WIP",
+    tagline: "Native GPU-accelerated container desktop app in Rust (GPUI)",
+    summary:
+      "Lightweight container management UI built with Zed's GPUI framework and Bollard (Docker API), with no Electron, Chromium, or WebView.",
+    tech: ["Rust", "GPUI", "Bollard", "Docker API"],
+    githubUrl: "https://github.com/Tyagiquamar/oxidedock",
+    featured: true,
+    architectureImage: "/images/oxidedock-architecture.svg",
+    overview:
+      "OxideDock is a Phase 1 vertical slice for a native container desktop application powered by GPUI and the Docker/Podman-compatible engine API via Bollard.",
+    problem:
+      "Web-based container GUIs carry heavy memory footprints. OxideDock explores a native GPU-rendered alternative with a clean engine abstraction.",
+    architecture: [
+      "crates/oxidedock-core defines domain types, typed errors, and secret masking.",
+      "crates/oxidedock-engine wraps Bollard with a background event watcher and periodic reconciliation.",
+      "crates/oxidedock-desktop renders the native GPUI window.",
+      "apps/oxidedock-cli provides a headless proof and smoke tool.",
+    ],
+    techChoices: [
+      { name: "Rust + GPUI", reason: "Native rendering performance with zero WebView/Electron overhead." },
+      { name: "Bollard", reason: "Async Docker API client respecting standard contexts, named pipes, and Unix sockets." },
+    ],
+    implementation: [
+      "Implemented container listing and lifecycle actions (start, stop, restart, pause/unpause, remove).",
+      "Coalesced live Docker event stream updates with periodic reconciliation.",
+    ],
+    challenges: [
+      "Cross-toolchain Windows build setup requiring the Windows SDK shader compiler (`fxc.exe`) and `dlltool`.",
+    ],
+    tradeoffs: [
+      "Currently Layer A (management-only over an existing engine); standalone WSL2 runtime mode is a future milestone.",
+    ],
+    testing:
+      "Headless CLI smoke test (`oxidedock-cli -- smoke`) validates container lifecycle operations against a real engine, alongside Track A benchmarks against Docker Desktop.",
+    benchmarks: {
+      summary: "Track A measured comparison against Docker Desktop 4.102.0.247973 (same running Docker engine, management-only mode).",
+      environment:
+        "Windows 11 (10.0.26300), i3-1315U (6C/8T), 15.64 GiB RAM, Intel UHD, Balanced (AC). Built on GitHub Actions windows-latest (rustc 1.101.0, --release).",
+      command: "cargo run -p oxidedock-cli -- smoke",
+      rows: [
+        { metric: "GUI frontend size", value: "14.79 MiB vs 419.82 MiB", note: "96.5% smaller" },
+        { metric: "Window visible (warm med)", value: "73.64 ms (n=30) vs 687.53 ms (n=10)", note: "9.34x faster" },
+        { metric: "Interactive (warm med)", value: "163.23 ms (n=30) vs 961.62 ms (n=10)", note: "5.89x faster" },
+        { metric: "Idle working set (med)", value: "73.85 MiB (1 proc) vs 555.27 MiB (4 procs)", note: "86.7% lower" },
+        { metric: "Idle private memory (med)", value: "68.52 MiB vs 376.06 MiB", note: "81.8% lower" },
+        { metric: "Shutdown time (med)", value: "178.72 ms vs 11,042.78 ms", note: "Clean exit (0 lingering)" },
+        { metric: "1,000-container RSS (opt)", value: "77.69 MiB vs 166.68 MiB baseline", note: "53.4% lower" },
+      ],
+      sourceUrl: "https://github.com/Tyagiquamar/oxidedock/blob/main/BENCHMARKS.md",
+    },
   },
   {
     slug: "quantxecute",
@@ -164,48 +246,6 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
       "Verified against live/recorded OKX L2 streams and edge cases in depth traversal.",
   },
   {
-    slug: "relaydb",
-    title: "RelayDB",
-    track: "Systems",
-    status: "Completed",
-    tagline: "PostgreSQL Change Data Capture (CDC) platform in Go",
-    summary:
-      "Logical replication CDC platform using PostgreSQL pgoutput WAL decoding with fenced checkpoints, replay controls, and honest dashboard state.",
-    tech: ["Go", "PostgreSQL", "WAL / pgoutput", "Docker"],
-    githubUrl: "https://github.com/Tyagiquamar/relaydb",
-    liveUrl: "https://relaydb-dashboard.vercel.app",
-    liveLabel: "Live dashboard",
-    featured: true,
-    image: "/images/relaydb-architecture.svg",
-    architectureImage: "/images/relaydb-architecture.svg",
-    overview:
-      "RelayDB captures row-level changes directly from PostgreSQL's logical replication stream (pgoutput) and delivers them downstream with fenced consumer checkpoints.",
-    problem:
-      "Dual-writing to a database and a message broker leads to silent drift. Reading the Write-Ahead Log directly captures committed database mutations in order.",
-    architecture: [
-      "PostgreSQL logical replication slot streams changes via pgoutput.",
-      "Go ingestion worker decodes WAL messages and persists fenced checkpoints.",
-      "Consumer delivery surface supports replay and lag inspection.",
-    ],
-    techChoices: [
-      { name: "Go", reason: "Strong standard library and clean streaming concurrency primitives." },
-      { name: "pgoutput", reason: "Built-in PostgreSQL logical decoding plugin requiring no third-party DB extensions." },
-    ],
-    implementation: [
-      "Handled WAL decoding, relation caching, and transaction boundary tracking.",
-      "Persisted checkpoints safely so restarts resume cleanly without dropping committed events.",
-    ],
-    challenges: [
-      "Maintaining capture invariants across disconnects and slot restarts.",
-      "Avoiding premature LSN acknowledgment before downstream persistence succeeds.",
-    ],
-    tradeoffs: [
-      "At-least-once ingestion semantics are documented explicitly; downstream consumers should handle idempotency.",
-    ],
-    testing:
-      "Integration checks against PostgreSQL logical replication slots validating checkpoint advancement and replay.",
-  },
-  {
     slug: "parseflow-ai",
     title: "ParseFlow AI",
     track: "Full-Stack & AI",
@@ -249,46 +289,6 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
       "36-document synthetic eval corpus plus Vitest unit and integration suites covering prompt injection and cross-tenant isolation.",
   },
   {
-    slug: "oxidedock",
-    title: "OxideDock",
-    track: "Systems",
-    status: "Phase 1 / WIP",
-    tagline: "Native GPU-accelerated container desktop app in Rust (GPUI)",
-    summary:
-      "Lightweight container management UI built with Zed's GPUI framework and Bollard (Docker API), with no Electron, Chromium, or WebView.",
-    tech: ["Rust", "GPUI", "Bollard", "Docker API"],
-    githubUrl: "https://github.com/Tyagiquamar/oxidedock",
-    featured: false,
-    architectureImage: "/images/oxidedock-architecture.svg",
-    overview:
-      "OxideDock is a Phase 1 vertical slice for a native container desktop application powered by GPUI and the Docker/Podman-compatible engine API via Bollard.",
-    problem:
-      "Web-based container GUIs carry heavy memory footprints. OxideDock explores a native GPU-rendered alternative with a clean engine abstraction.",
-    architecture: [
-      "crates/oxidedock-core defines domain types, typed errors, and secret masking.",
-      "crates/oxidedock-engine wraps Bollard with a background event watcher and periodic reconciliation.",
-      "crates/oxidedock-desktop renders the native GPUI window.",
-      "apps/oxidedock-cli provides a headless proof and smoke tool.",
-    ],
-    techChoices: [
-      { name: "Rust + GPUI", reason: "Native rendering performance with zero WebView/Electron overhead." },
-      { name: "Bollard", reason: "Async Docker API client respecting standard contexts, named pipes, and Unix sockets." },
-    ],
-    implementation: [
-      "Implemented container listing and lifecycle actions (start, stop, restart, pause/unpause, remove).",
-      "Coalesced live Docker event stream updates with periodic reconciliation.",
-    ],
-    challenges: [
-      "Cross-toolchain Windows build setup requiring the Windows SDK shader compiler (`fxc.exe`) and `dlltool`.",
-    ],
-    tradeoffs: [
-      "Currently Layer A (management-only over an existing engine); standalone WSL2 runtime mode is a future milestone.",
-      "Performance benchmarks are explicitly omitted until formally measured.",
-    ],
-    testing:
-      "Headless CLI smoke test (`oxidedock-cli -- smoke`) validates container lifecycle operations against a real engine.",
-  },
-  {
     slug: "supportpilot-ai",
     title: "SupportPilot AI",
     track: "Full-Stack & AI",
@@ -325,5 +325,51 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
     ],
     testing:
       "Evaluated against adversarial prompt-injection test tickets and RBAC permission boundaries.",
+  },
+  {
+    slug: "liquidityforge",
+    title: "LiquidityForge",
+    track: "Quant & DeFi",
+    status: "Phase 1 / WIP",
+    tagline: "DeFi liquidity discovery, swap routing, and simulation monorepo",
+    summary:
+      "Multi-language monorepo combining a Rust/Axum quote engine, Fastify/Zod API gateway, Next.js trading terminal, and Foundry Solidity executor contracts.",
+    tech: ["Rust", "Axum", "TypeScript", "Fastify", "Next.js", "Solidity", "Foundry", "Docker"],
+    githubUrl: "https://github.com/Tyagiquamar/liquidityforge",
+    featured: false,
+    architectureImage: "/images/liquidityforge-architecture.svg",
+    overview:
+      "LiquidityForge is a portfolio-grade DeFi liquidity discovery, swap routing, and simulation monorepo structured cleanly around Docker Compose. Phase 1 runs end-to-end against deterministic offline pool fixtures labeled SYNTHETIC_DEMO (not live chain data).",
+    problem:
+      "Exploring swap routing across multi-hop pools requires keeping math correctness, API schema validation, and contract execution boundaries clean and reproducible without relying on flaky external RPC providers.",
+    architecture: [
+      "fixtures/demo_snapshot.json provides deterministic offline pool state.",
+      "crates/ (Rust workspace: math, state, routing, engine) serves quotes over HTTP via Axum.",
+      "apps/api (Fastify + Zod) exposes the public HTTP gateway with shared TypeScript schemas.",
+      "apps/web (Next.js) renders the landing page and trading terminal.",
+      "contracts/ holds Foundry executor contracts and Solidity tests.",
+      "packages/shared-types and packages/sdk share Zod contracts and client helpers.",
+    ],
+    techChoices: [
+      { name: "Rust / Axum", reason: "Predictable numeric handling and strict typing for routing and quote computation." },
+      { name: "Fastify + Zod", reason: "Runtime validation at the public API boundary shared with the UI and SDK." },
+      { name: "Foundry", reason: "Fast, scriptable Solidity contract testing inside Docker." },
+      { name: "Docker Compose", reason: "Single-command reproducible build and test profiles for Rust, TypeScript, and Solidity." },
+    ],
+    implementation: [
+      "Separated routing math, pool state, and HTTP serving into dedicated Rust workspace crates.",
+      "Exposed POST /v1/quote accepting token_in, token_out, amount_in, and max_hops.",
+      "Marked demo snapshots explicitly as SYNTHETIC_DEMO so simulated data is never confused with live chain liquidity.",
+    ],
+    challenges: [
+      "Coordinating Rust, Node/TypeScript, and Foundry toolchains cleanly without requiring local host installs.",
+      "Keeping request and response contracts consistent across Rust structs, Zod schemas, and the web terminal.",
+    ],
+    tradeoffs: [
+      "Live Viem ingestion, Uniswap V3 math, split routing, Anvil simulation, and gRPC remain on the roadmap and are intentionally not claimed as implemented.",
+      "In-memory fixture state trades live market freshness for deterministic reproducibility.",
+    ],
+    testing:
+      "Dedicated Docker test profiles execute Rust crate tests (`rust-test`), TypeScript tests (`ts-test`), and Foundry contract tests (`contracts-test`).",
   },
 ]
